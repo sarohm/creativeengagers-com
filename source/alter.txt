@@ -1,0 +1,204 @@
+Quotes
+  Eliot quote | We shall not cease from exploration, and the end of all our exploring will be to arrive where we started and know the place for the first time. (T. S. Eliot)
+  Ferneyhough quote | Questioning the nature and implications of liminal instances necessarily involves failure, if only in the specifically technical sense of entering spaces where prevailing criteria of success scarcely apply. (Brian Ferneyhough)
+Expedition
+Experience
+  Active
+    Active object
+  Passive
+    Passive object
+  Creative
+Story
+  Future: the before story
+    Active
+    Passive
+    Creative
+    Expectation
+  Present: the during story
+    Experience
+  Past: the after story
+    Active
+    Passive
+    Creative
+    Memory
+  News
+  Fashion
+  History
+  Science fiction
+Parts
+  QualifiedSelf
+    WellBeing
+  HumanReCentered
+    Animatronics
+  DesignTinkering
+    Makers
+Experience + story
+  Passive | Actual / Virtual × Mental, Sensual, Social
+  Active | Actual / Virtual × Mental, Sensual, Social
+  Creative | Actual / Virtual × Mental, Sensual, Social
+  Before
+  During
+  After
+Alternative
+  Active
+    Simulators
+    Drugs
+    Games
+    VR
+    Video games
+    Religion and worship
+  Creative
+    Action figures
+    Gambling
+    Dressing up
+  Passive
+    Ideas
+    Models
+    Superstar fan club
+    AR
+    Movies, books, fairy tales
+    Logos, symbols
+Lectures
+  Challenges for advertisement industry
+Experiments
+  Religion experiment
+  AR experiment
+  Experiment experiment
+  The interaction experiment
+  Brain experiment
+Media
+  The cube
+  The platform
+  The labyrinth
+Culture
+  Arts
+    Performing arts
+    New media
+    Multipotentialites
+  Museums
+    Art museums
+    Science museums
+    Historical museums
+Economics
+  Retail
+  Work environment
+  Public sphere
+  Tourism
+    Memorabilia
+    Postcards
+    Selfies
+  Health
+    Drugs
+    Treatment
+      Alternative
+      Conventional
+  Advertisement
+    No Logo
+    Media ads
+    PR
+  Professionals
+    Designers
+    Creatives
+    All others
+Society
+  Post truth
+  History
+  Religion
+    Tradition
+    Artifacts
+    Fate
+    Ceremonies
+  Education
+    Schools
+    Know how
+    Play & game
+    Maker movement
+    Apprentice
+    Tinkering
+  Psychology
+    Growing up stages
+    Behavior psychology
+    Consciousness
+    Mind & body & mind
+    Self awareness
+    Empathy
+    Imagination
+    Alter Ego
+    Experiential psychology
+Innovation
+MakeSense: transform an experience
+  Verbally
+  Writing
+    Literature
+  Visual
+  Music
+  Motion picture
+Technology
+  Virtual vs actual
+  VR
+  AR
+  AI
+  IoT
+  HCI
+  Machine learning
+  Haptic feedback
+  Physi Digi
+  Makers movement
+Bibliography
+  Unknown
+    Feedback loop
+    Haptic feedback
+    Behavior psychology
+    Escapism
+    Creating a valid scientific experiment
+    Buddhism
+    Philosophy of ideas
+    Uncanny valley
+    Fetishism
+    Anthropology of objects
+    Embodied knowledge
+    Phenomenology
+    Skinner box
+    John Dewey
+    Winnicott: Playing and Reality
+    Liminal states
+    Pema Chödrön: Outside Your Comfort Zone
+    Zombie companies
+    Technological Darwinism
+    Openness to experience
+    Thomas Nagel: What is it like to be a bat
+    Csikszentmihalyi: Optimal Experience
+    Sense of place
+    Gap theory (תורת הפערים)
+    Lewin's equation
+    Flourishing
+    Theory of change
+    The Blind Watchmaker
+    VUCA
+    I Ching
+    Staying with the Trouble
+    Epigenetics
+    Margaret Mahler
+    Evolvability
+    Action research
+    Ship of Theseus
+    Natural experiments
+    Death of the author
+  Known
+    Guy Debord: The Society of the Spectacle
+    Placebo
+    McLuhan: The medium is the massage
+    Hakim Bey: T.A.Z.
+    Viktor Frankl: Man's Search for Meaning
+    Naomi Klein: No Logo
+    Howard S. Becker: Becoming a Marihuana User
+    Daniel Kahneman: memory & experience
+    Liad Mudrik: the twins disaster memory
+    Noam Toran
+    Bialik: Language, Closing and Disclosing
+    Yuval Noah Harari: Homo Deus
+    Situationists
+    Pavlov experiment
+    Plato: the allegory of the cave
+    Herbert Marcuse: One-Dimensional Man
+List

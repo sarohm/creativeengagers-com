@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CreativeEngagers</title>
+<meta name="description" content="A journey through the ideas, quotes, sources, people and works behind Saron Paz's PhD research, Alter.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+<style>
+/* VOICE a slow walk through a mind: one thing at a time, room to read and to interpret
+   IDEA a 1980s green-screen terminal: you stand on one screen, typed signposts point to the screens around it
+   PICTURE the screen itself, set large, arrows on every side naming where they lead
+   COLOUR phosphor green on black in every theme; tags like [QUOTE] instead of colours
+   TYPE VT323 only, the look of an old terminal
+   LAYOUT laptop: 3 by 3 compass, room in the middle; phone: room, then the signposts as a list */
+:root{color-scheme:dark;--bg:#071007;--ink:#39ff6a;--mute:#22a845;--line:#145c26;--card:#0c1d0e;--red:#39ff6a;--blue:#39ff6a;--yellow:#39ff6a;--blend:normal}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:22px/1.35 VT323,"Courier New",monospace;text-shadow:0 0 4px rgba(57,255,106,.45);background-image:repeating-linear-gradient(0deg,rgba(0,0,0,.22) 0 1px,transparent 1px 3px);background-attachment:fixed;min-height:100vh;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{font-family:inherit;font-weight:700;letter-spacing:0;line-height:1.15;margin:0;text-wrap:balance}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px dashed var(--ink);outline-offset:3px}
+.blob{mix-blend-mode:var(--blend)}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px;padding:12px max(16px,4vw);border-bottom:2px solid var(--ink)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;cursor:pointer;background:none;border:0;padding:0}
+.logo svg{width:44px;height:30px;flex:none}
+.logo h1{font-size:30px}
+.logo h1::after{content:"_";animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.btn{border:2px solid var(--ink);background:var(--ink);color:var(--bg);text-shadow:none;padding:9px 20px;min-height:46px;font-weight:700;cursor:pointer;justify-self:start;text-decoration:none;display:inline-flex;align-items:center}
+.ghost{background:var(--bg);color:var(--ink)}
+.hdr{margin-inline-start:auto;display:flex;flex-wrap:wrap;gap:8px}
+.walk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.1fr) minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto;gap:14px;padding:18px max(16px,3vw);min-height:0}
+.exit{display:flex;flex-direction:column;justify-content:center;gap:4px;border:2px solid var(--ink);background:var(--bg);border-radius:0;padding:12px 16px;cursor:pointer;text-align:start;min-height:84px;opacity:0;transform:translate(calc(var(--dx)*-10px),calc(var(--dy)*-10px));transition:opacity .5s ease,transform .5s ease,background .2s}
+.exit.in{opacity:1;transform:none}
+.exit:hover,.exit:focus-visible{background:var(--ink);color:var(--bg);text-shadow:none}
+.exit:hover small,.exit:focus-visible small{color:var(--bg)}
+.exit .arr{font-size:30px;line-height:1;font-weight:700}
+.exit b{font-weight:400;font-size:26px;line-height:1.1}
+.exit small{font-size:19px;color:var(--mute);display:flex;gap:6px;align-items:center}
+.exit small i{display:none;width:10px;height:10px;border-radius:50%;outline:1.5px solid var(--ink);flex:none}
+.exit.empty{visibility:hidden}
+.exit.up{grid-area:1/2}.exit.down{grid-area:3/2}.exit.left{grid-area:2/1}.exit.right{grid-area:2/3}
+.exit.ul{grid-area:1/1}.exit.ur{grid-area:1/3}.exit.dl{grid-area:3/1}.exit.dr{grid-area:3/3}
+.exit.up,.exit.down{align-items:center;text-align:center}
+.exit.left,.exit.right{align-self:center}
+.exit.right,.exit.ur,.exit.dr{align-items:flex-end;text-align:end}
+.room{grid-area:2/2;border:2px solid var(--ink);border-radius:0;padding:clamp(22px,3.4vw,52px);display:flex;flex-direction:column;justify-content:center;gap:16px;background:var(--fieldbg,var(--bg));color:var(--fieldink,var(--ink));overflow:auto;min-height:44vh;max-height:66vh}
+.room.go{animation:enter .55s ease both}
+@keyframes enter{from{opacity:0;transform:translate(calc(var(--fx)*40px),calc(var(--fy)*40px))}to{opacity:1;transform:none}}
+.mark{display:none}
+.room .kind{font-size:22px;margin:0;color:var(--mute)}
+.room h2{font-size:clamp(40px,4.4vw,64px);overflow-wrap:anywhere;font-weight:400}
+.room p{margin:0;max-width:62ch;font-size:clamp(22px,1.8vw,26px)}
+.room blockquote{margin:0;font-style:italic;font-weight:400;font-size:clamp(24px,2.6vw,36px);line-height:1.2;max-width:30ch}
+.room img{max-height:36vh;max-width:100%;object-fit:cover;border:2px solid currentColor;border-radius:0;align-self:flex-start}
+.room a{font-weight:600}
+.more{align-self:flex-start;background:none;border:2px solid currentColor;color:inherit;border-radius:0;padding:6px 14px;min-height:40px;font-weight:600;cursor:pointer}
+.trail{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:12px max(16px,3vw);border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);font-size:20px}
+.trail span{color:var(--mute);margin-inline-end:4px}
+.trail button{border:1.5px solid var(--ink);background:var(--bg);border-radius:0;padding:3px 12px;min-height:36px;cursor:pointer;font-size:20px}
+.trail button[aria-current]{background:var(--ink);color:var(--bg)}
+.small{font-size:19px;color:var(--mute)}
+.join,.add{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:24px 48px;padding:clamp(28px,4vw,56px) max(16px,4vw);border-bottom:2px solid var(--ink)}
+.join h2,.add h2,.grow h2{font-size:clamp(28px,3vw,40px);margin-bottom:12px}
+.join p,.add p{margin:0 0 10px;max-width:60ch}
+.kind{font-size:19px;color:var(--mute);margin:0}
+form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+form label{display:grid;gap:4px;font-size:20px}
+form .wide{grid-column:1/-1}
+form input,form select,form textarea{font-size:20px;font-weight:400;border:2px solid var(--ink);border-radius:0;background:var(--bg);padding:9px 12px;min-height:46px;width:100%}
+form textarea{min-height:96px;resize:vertical}
+.paths{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;grid-column:1/-1}
+.paths label{border:2px solid var(--line);border-radius:0;padding:12px 14px;cursor:pointer;display:flex;gap:10px;align-items:flex-start;font-weight:400}
+.paths label:has(input:checked){border-color:var(--ink)}
+.paths input,.agree input{width:20px;height:20px;min-height:0;margin-top:3px;accent-color:#39ff6a;flex:none}
+.agree{display:flex!important;gap:10px;align-items:flex-start;font-weight:400!important}
+#out,#jout{grid-column:1/-1;display:none;gap:8px}
+#out.on,#jout.on{display:grid}
+pre{overflow-x:auto;margin:0;background:var(--card);border-inline-start:6px solid var(--ink);padding:16px;font:19px/1.3 VT323,monospace;white-space:pre-wrap}
+.grow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:24px 48px;padding:clamp(28px,4vw,56px) max(16px,4vw);border-bottom:2px solid var(--ink)}
+.grow ol{margin:0;padding-inline-start:20px}
+.grow li{margin-bottom:8px}
+
+footer{padding:18px max(16px,4vw);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;font-size:20px;color:var(--mute)}
+@media(max-width:860px){
+ .walk{grid-template-columns:minmax(0,1fr);grid-template-rows:none;min-height:0}
+ .room{grid-area:auto;order:0;max-height:none}
+ .exit{grid-area:auto!important;order:1;min-height:60px;flex-direction:row;align-items:center!important;text-align:start!important;gap:12px}
+ .exit .arr{font-size:22px;width:26px;text-align:center;flex:none}
+ .exit .t{display:flex;flex-direction:column}
+ .exit.up{order:-1}
+ .join,.add,.grow{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){form,.paths{grid-template-columns:minmax(0,1fr)}.hdr{margin-inline-start:0}}
+@media(prefers-reduced-motion:reduce){.logo h1::after{animation:none}.exit{transition:none;opacity:1;transform:none}.room.go{animation:none}}
+</style>
+</head>
+<body>
+<header>
+  <button class="logo" id="home" aria-label="Back to the start">
+    <h1>CreativeEngagers</h1>
+  </button>
+  <div class="hdr">
+    <button class="btn ghost" id="surprise">Somewhere random</button>
+    <a class="btn" href="#join" id="joinbtn">Join the community</a>
+  </div>
+</header>
+
+<main class="walk" id="walk" aria-live="polite">
+  <article class="room" id="room"><p class="kind">Loading…</p></article>
+</main>
+<nav class="trail" id="trail" aria-label="Your path"></nav>
+
+<section class="join" id="join">
+  <div>
+    <h2>Join the community</h2>
+    <p>You join with a project. It can be something you already made, or something you imagine and have not made yet.</p>
+    <p>Either way it becomes a work on the map, near the ideas it touches, so others wandering here can find you.</p>
+    <p class="kind">We read every project before it appears. Your name and email are never shown unless you say so.</p>
+  </div>
+  <form id="joinform">
+    <div class="paths" role="radiogroup" aria-label="Which project">
+      <label><input type="radio" name="kind" value="made" checked><span><b>A project I made</b><br><span class="small kind">Something that exists, even as a prototype.</span></span></label>
+      <label><input type="radio" name="kind" value="future"><span><b>A project I imagine</b><br><span class="small kind">An idea for a project, not made yet.</span></span></label>
+    </div>
+    <label>Project name<input id="j-title" required></label>
+    <label>Your name<input id="j-name" autocomplete="name" required></label>
+    <label class="wide"><span id="j-desc-label">What is it, and how did you make it</span><textarea id="j-desc" required></textarea></label>
+    <label class="wide">Which idea on the map is it close to (optional)<input id="j-near" list="titles" placeholder="Start typing, e.g. Human and machine"></label>
+    <label>Email<input id="j-email" type="email" autocomplete="email" required></label>
+    <label>Link (optional)<input id="j-link" inputmode="url"></label>
+    <label class="wide agree"><input type="checkbox" id="j-public"><span>Show my name with the project on the map.</span></label>
+    <button class="btn">Prepare my request</button>
+    <div id="jout" role="status">
+      <p class="kind">Copy this and send it to creativeengagers@gmail.com. A direct send button comes with the live site.</p>
+      <pre id="jout-text"></pre>
+      <button class="btn" type="button" id="jcopy">Copy</button>
+    </div>
+  </form>
+</section>
+
+<section class="add" id="add">
+  <div>
+    <h2>Suggest an idea</h2>
+    <p>Most of this space is the ground of one research project. A small part grows from others: an idea, a quote, a source or a work that belongs near something already here.</p>
+    <p>A good addition sits in the in-between: it links two fields that rarely meet, it was made or thought through by doing, and it puts people at the centre.</p>
+    <p class="kind">Suggestions are read before they appear, and your name shows only if you give it.</p>
+  </div>
+  <form id="suggest">
+    <label>What is it<input id="s-title" required placeholder="A title, a name, a book"></label>
+    <label>Kind<select id="s-type"><option value="idea">Idea</option><option value="quote">Quote</option><option value="source">Source</option><option value="work">Work or project</option></select></label>
+    <label class="wide">Near which entry<input id="s-near" list="titles" required placeholder="Start typing, e.g. Liminal states"><datalist id="titles"></datalist></label>
+    <label class="wide">Why does it belong there<textarea id="s-why" required placeholder="One or two sentences on the connection"></textarea></label>
+    <label>Your name (optional)<input id="s-name" autocomplete="name"></label>
+    <label>Link (optional)<input id="s-link" inputmode="url"></label>
+    <button class="btn">Prepare my suggestion</button>
+    <div id="out" role="status">
+      <p class="kind">Copy this and send it to creativeengagers@gmail.com. A direct send button comes with the live site.</p>
+      <pre id="out-text"></pre>
+      <button class="btn" type="button" id="copy">Copy</button>
+    </div>
+  </form>
+</section>
+
+<section class="grow">
+  <div>
+    <h2>How this space grows</h2>
+    <ol>
+      <li>Every idea, quote, source or work is one entry in <b>ideas.json</b>.</li>
+      <li><b>parent</b> sets its branch. <b>links</b> connects it to anything else on the map, and the line shows both ways.</li>
+      <li>Entries with the same name connect by themselves, like VR under Technology and VR under Alternative.</li>
+      <li>Saron can also just send a thought, a quote or a link in the chat, and it goes onto the map with its connections.</li>
+    </ol>
+  </div>
+  <pre id="sample"></pre>
+</section>
+
+<footer>
+  <span>CreativeEngagers · a research space by Saron Paz</span>
+  <span>creativeengagers@gmail.com · <a href="https://saronpaz.com">saronpaz.com</a></span>
+</footer>
+
+<script>
+{
+const TYPES={root:"START",circle:"CIRCLE",idea:"IDEA",quote:"QUOTE",source:"SOURCE",note:"NOTE",work:"WORK",person:"PERSON"};
+const DOT={quote:"var(--red)",source:"var(--blue)",work:"var(--yellow)",person:"var(--ink)",note:"var(--ink)",idea:"var(--bg)",root:"var(--ink)"};
+const COL={red:"var(--red)",blue:"var(--blue)",yellow:"var(--yellow)"};
+const FIELD={quote:["var(--red)","#111"],source:["var(--blue)","#fff"],work:["var(--yellow)","#111"],person:["var(--ink)","var(--bg)"],root:["var(--ink)","var(--bg)"]};
+const DIRS=[["up","↑",0,-1],["right","→",1,0],["down","↓",0,1],["left","←",-1,0],["ur","↗",1,-1],["dr","↘",1,1],["dl","↙",-1,1],["ul","↖",-1,-1]];
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const norm=s=>s.toLowerCase().replace(/\(.*?\)/g,"").replace(/[^a-z0-9]+/g," ").trim();
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const $=id=>document.getElementById(id);
+let N=[],byId={},kids={},cross={},cur="creativeengagers",page=0,trail=[],arrivedFrom=null,timers=[];
+const dotOf=n=>n.type==="circle"?COL[n.color]:DOT[n.type]||"var(--bg)";
+const whyOf=(a,b)=>(byId[a]?.why||{})[b]||(byId[b]?.why||{})[a]||"";
+
+function build(data){
+  N=data.nodes;N.forEach(n=>{byId[n.id]=n;cross[n.id]=new Set()});
+  N.forEach(n=>{if(n.parent&&byId[n.parent])(kids[n.parent]=kids[n.parent]||[]).push(n.id);(n.links||[]).forEach(l=>{if(byId[l]&&l!==n.id){cross[n.id].add(l);cross[l].add(n.id)}})});
+  const same={};N.forEach(n=>{if(n.type==="root")return;const k=norm(n.title);if(k.length<2)return;(same[k]=same[k]||[]).push(n.id)});
+  Object.values(same).forEach(ids=>{if(ids.length>1&&ids.length<8)ids.forEach(a=>ids.forEach(b=>{if(a!==b)cross[a].add(b)}))});
+  for(const k in cross)cross[k]=[...cross[k]].filter(x=>x!==byId[k].parent&&!(kids[k]||[]).includes(x));
+  $("titles").innerHTML=[...new Set(N.map(n=>n.title))].sort().map(t=>`<option value="${esc(t)}">`).join("");
+  $("sample").textContent=JSON.stringify({id:"liminality",title:"Liminality",type:"idea",parent:"notes",text:"A few sentences about the idea.",links:["the-in-between","liminal-states"]},null,2);
+  const h=location.hash.replace(/^#n-/,"");go(byId[h]?h:"creativeengagers",null);
+}
+
+function exitsOf(id){
+  const others=[...(kids[id]||[]).map(k=>({id:k,rel:"inside"})),...cross[id].map(k=>({id:k,rel:"linked"}))];
+  const per=7,pages=Math.max(1,Math.ceil(others.length/per));
+  return{list:others.slice((page%pages)*per,(page%pages)*per+per),pages,total:others.length};
+}
+
+function go(id,dir){
+  const n=byId[id];if(!n)return;
+  if(id!==cur)page=0;
+  arrivedFrom=dir?{from:cur,dir}:null;cur=id;
+  const i=trail.indexOf(id);if(i>=0)trail=trail.slice(0,i+1);else trail.push(id);if(trail.length>14)trail=trail.slice(-14);
+  if(location.hash!=="#n-"+id)history.replaceState(null,"","#n-"+id);
+  render(dir);
+}
+
+function render(dir){
+  timers.forEach(clearTimeout);timers=[];
+  const n=byId[cur],room=$("room"),walk=$("walk");
+  const [bg,fg]=["var(--bg)","var(--ink)"];
+  room.style.setProperty("--fieldbg",bg);room.style.setProperty("--fieldink",fg);
+  const d=DIRS.find(x=>x[0]===dir);room.style.setProperty("--fx",d?d[2]:0);room.style.setProperty("--fy",d?d[3]:0);
+  const q=n.type==="quote"&&(n.text||"").match(/^(.*)\((.*)\)\s*$/);
+  const why=arrivedFrom&&whyOf(arrivedFrom.from,cur);
+  const ex=exitsOf(cur);
+  room.innerHTML=`<p class="kind">[${esc(TYPES[n.type]||"")}]${n.year?" · "+esc(n.year):""}${n.by?" · "+esc(n.by):""}${n.draft?" · draft":""}</p>
+    <h2>${esc(n.title)}</h2>
+    ${n.img?`<img src="${esc(n.img)}" alt="${esc(n.title)}">`:""}
+    ${q?`<blockquote>${esc(q[1])}</blockquote><p>${esc(q[2])}</p>`:n.text?`<p>${esc(n.text)}</p>`:n.type==="person"?`<p>From the people Saron lists on saronpaz.com. Their projects can join this space as works.</p>`:`<p>No words here yet. A branch of the Alter mind map, waiting to be written.</p>`}
+    ${why?`<p class="small" style="color:inherit;opacity:.85">Why you came here: ${esc(why)}</p>`:""}
+    ${n.url?`<a href="${esc(n.url)}">${n.type==="person"?"Visit their site":"See the work"} ↗</a>`:""}
+    ${ex.pages>1?`<button class="more" id="more">Other paths (${ex.total-ex.list.length} more)</button>`:""}`;
+  room.classList.remove("go");void room.offsetWidth;room.classList.add("go");
+  walk.querySelectorAll(".exit").forEach(e=>e.remove());
+  const slots=[];
+  if(n.parent&&byId[n.parent])slots.push({id:n.parent,rel:"back"});else slots.push(null);
+  ex.list.forEach(x=>slots.push(x));
+  DIRS.forEach(([name,arr,dx,dy],k)=>{
+    const s=slots[k],b=document.createElement("button");
+    b.className="exit "+name+(s?"":" empty");b.style.setProperty("--dx",dx);b.style.setProperty("--dy",dy);
+    if(s){const m=byId[s.id];b.dataset.go=s.id;b.dataset.dir=name;
+      b.setAttribute("aria-label",`${s.rel==="back"?"Back to":"Go to"} ${m.title}`);
+      b.innerHTML=`<span class="arr" aria-hidden="true">${arr}</span><span class="t"><b>${esc(m.title)}</b><small><i style="background:${dotOf(m)}"></i>${s.rel==="back"?"[BACK]":s.rel==="inside"?"["+esc(TYPES[m.type]||"")+"] inside":"["+esc(TYPES[m.type]||"")+"] linked"}</small></span>`;}
+    else b.tabIndex=-1;
+    walk.appendChild(b);
+    if(s)timers.push(setTimeout(()=>b.classList.add("in"),reduce?0:350+k*140));
+  });
+  $("trail").innerHTML=`<span>PATH&gt;</span>`+trail.map(t=>`<button data-trail="${esc(t)}"${t===cur?' aria-current="step"':""}>${esc(byId[t].title)}</button>`).join("");
+  const m=$("more");if(m)m.onclick=()=>{page++;render(null)};
+}
+
+document.addEventListener("click",e=>{
+  const x=e.target.closest("[data-go]");if(x){go(x.dataset.go,x.dataset.dir);return}
+  const t=e.target.closest("[data-trail]");if(t){go(t.dataset.trail,null)}
+});
+document.addEventListener("keydown",e=>{
+  if(e.target.closest("input,textarea,select"))return;
+  const map={ArrowUp:"up",ArrowDown:"down",ArrowLeft:"left",ArrowRight:"right"}[e.key];if(!map)return;
+  const b=document.querySelector(`.exit.${map}[data-go]`);if(b){e.preventDefault();go(b.dataset.go,map)}
+});
+$("home").onclick=()=>go("creativeengagers",null);
+$("surprise").onclick=()=>{const pool=N.filter(n=>n.type!=="root"&&(n.text||n.type==="person"||n.type==="source"));go(pool[Math.floor(Math.random()*pool.length)].id,"down")};
+window.addEventListener("hashchange",()=>{const h=location.hash.replace(/^#n-/,"");if(byId[h]&&h!==cur)go(h,null)});
+document.querySelectorAll("input[name=kind]").forEach(r=>r.addEventListener("change",()=>{const f=document.querySelector("input[name=kind]:checked").value==="future";$("j-desc-label").textContent=f?"What would it be, and what would it take to make it":"What is it, and how did you make it"}));
+$("joinbtn").addEventListener("click",e=>{e.preventDefault();$("join").scrollIntoView({behavior:reduce?"auto":"smooth"});setTimeout(()=>$("j-title").focus({preventScroll:true}),reduce?0:500)});
+$("joinform").addEventListener("submit",e=>{
+  e.preventDefault();
+  const v=id=>$(id).value.trim(),f=document.querySelector("input[name=kind]:checked").value==="future";
+  const text=`Joining CreativeEngagers\n\nProject: ${v("j-title")} (${f?"imagined, not made yet":"made"})\nBy: ${v("j-name")} (${$("j-public").checked?"show my name":"keep my name private"})\nEmail: ${v("j-email")}\nNear: ${v("j-near")||"-"}\nLink: ${v("j-link")||"-"}\n\n${v("j-desc")}`;
+  $("jout-text").textContent=text;$("jout").classList.add("on");
+  $("jcopy").onclick=()=>navigator.clipboard.writeText(text).then(()=>$("jcopy").textContent="Copied").catch(()=>$("jcopy").textContent="Copy was blocked, select the text instead");
+});
+$("suggest").addEventListener("submit",e=>{
+  e.preventDefault();
+  const v=id=>$(id).value.trim();
+  const text=`Suggestion for the CreativeEngagers map\n\nWhat: ${v("s-title")}\nKind: ${$("s-type").selectedOptions[0].text}\nNear: ${v("s-near")}\nWhy: ${v("s-why")}\nName: ${v("s-name")||"(anonymous)"}\nLink: ${v("s-link")||"-"}`;
+  $("out-text").textContent=text;$("out").classList.add("on");
+  $("copy").onclick=()=>navigator.clipboard.writeText(text).then(()=>$("copy").textContent="Copied").catch(()=>$("copy").textContent="Copy was blocked, select the text instead");
+});
+
+fetch("ideas.json").then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(build).catch(err=>{$("room").innerHTML="<p>Could not load the space.</p>";console.error(err)});
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,2230 @@
+{
+ "nodes": [
+  {
+   "id": "creativeengagers",
+   "title": "CreativeEngagers",
+   "type": "root",
+   "parent": null,
+   "text": "A research space to wander: the ideas, quotes, sources and works behind Saron Paz's PhD, Alter, and the CreativeEngagers community. People from different fields who look for similar patterns in different places, and try to make new links, contexts and interfaces between them."
+  },
+  {
+   "id": "circles",
+   "title": "Three circles",
+   "type": "idea",
+   "parent": "creativeengagers",
+   "text": "Three circles of research and discussion that organise the community."
+  },
+  {
+   "id": "qualifiedself",
+   "title": "QualifiedSelf",
+   "type": "circle",
+   "parent": "circles",
+   "text": "The texture between data and consciousness: using human insight, machine learning and AI to offer a new value proposition for human patterns. A meeting place for scientists, therapists and information people.",
+   "color": "red"
+  },
+  {
+   "id": "designtinkering",
+   "title": "DesignTinkering",
+   "type": "circle",
+   "parent": "circles",
+   "text": "An interface between creation, experience and technology for learning, development and breakthrough innovation, through an experimental method inspired by maker culture. A meeting place for makers, technologists and strategists.",
+   "color": "blue"
+  },
+  {
+   "id": "humanrecentered",
+   "title": "HumanReCentered",
+   "type": "circle",
+   "parent": "circles",
+   "text": "A fresh look at how people relate to themselves and to others, through reflection, communication and interaction between people and machines. A meeting place for designers, technologists, social scientists and performing artists.",
+   "color": "yellow"
+  },
+  {
+   "id": "principles",
+   "title": "Four principles",
+   "type": "idea",
+   "parent": "creativeengagers",
+   "text": "The founding principles of the meetups."
+  },
+  {
+   "id": "dealing-with-the-in-between",
+   "title": "Dealing with the in-between",
+   "type": "idea",
+   "parent": "principles"
+  },
+  {
+   "id": "people-from-different-disciplines",
+   "title": "People from different disciplines",
+   "type": "idea",
+   "parent": "principles"
+  },
+  {
+   "id": "discussion-and-hands-on-experience",
+   "title": "Discussion and hands-on experience",
+   "type": "idea",
+   "parent": "principles"
+  },
+  {
+   "id": "a-call-to-action-or-an-experiment-to-try-at-home",
+   "title": "A call to action or an experiment to try at home",
+   "type": "idea",
+   "parent": "principles"
+  },
+  {
+   "id": "pairs",
+   "title": "Between pairs",
+   "type": "idea",
+   "parent": "creativeengagers",
+   "text": "Each meetup pairs two ideas that pull against each other, with talks, a demo and an experiment to take home."
+  },
+  {
+   "id": "nature-and-nurture",
+   "title": "Nature and nurture",
+   "type": "idea",
+   "parent": "pairs",
+   "text": "What tools let us look at nature, intervene in it and teach our children about it? How does technology change what feels natural to us?",
+   "links": [
+    "designtinkering"
+   ]
+  },
+  {
+   "id": "private-and-public",
+   "title": "Private and public",
+   "type": "idea",
+   "parent": "pairs",
+   "text": "What is a public today, which public spaces are still open to us, and how can one person stand out, have influence or gather a community?",
+   "links": [
+    "humanrecentered"
+   ]
+  },
+  {
+   "id": "physical-and-digital",
+   "title": "Physical and digital",
+   "type": "idea",
+   "parent": "pairs",
+   "text": "Between sensory experience and a screen: which new interfaces are coming, and how will IoT, VR and AR change our experience of reality?",
+   "links": [
+    "designtinkering"
+   ]
+  },
+  {
+   "id": "order-and-chaos",
+   "title": "Order and chaos",
+   "type": "idea",
+   "parent": "pairs",
+   "text": "The old tension between change and preservation. Does creation come from an ordered process or from the chaos of the unknown?"
+  },
+  {
+   "id": "medium-and-message",
+   "title": "Medium and message",
+   "type": "idea",
+   "parent": "pairs",
+   "text": "What changes minds and behaviour today? Are we independent in forming our opinions, and do we use our media wisely?"
+  },
+  {
+   "id": "data-and-consciousness",
+   "title": "Data and consciousness",
+   "type": "idea",
+   "parent": "pairs",
+   "text": "How data reaches us, how well we read patterns, and what value the numbers around us hold for individuals, communities and the public.",
+   "links": [
+    "qualifiedself"
+   ]
+  },
+  {
+   "id": "human-and-machine",
+   "title": "Human and machine",
+   "type": "idea",
+   "parent": "pairs",
+   "text": "What is left of our human definitions, and how will feelings and insights travel between the human and the striving-to-be-human?",
+   "links": [
+    "humanrecentered"
+   ]
+  },
+  {
+   "id": "cycles-and-innovation",
+   "title": "Cycles and innovation",
+   "type": "idea",
+   "parent": "pairs",
+   "text": "Which traditions survive our time, what must they adapt, and what separates preservation from change?"
+  },
+  {
+   "id": "senses-and-sensors",
+   "title": "Senses and sensors",
+   "type": "idea",
+   "parent": "pairs",
+   "text": "Urges and desires in the age of dark patterns: the seduction game between technology, its designers and its users."
+  },
+  {
+   "id": "observation-and-interpretation",
+   "title": "Observation and interpretation",
+   "type": "idea",
+   "parent": "pairs",
+   "text": "The patterns, rhythms and harmonies of our time, and how sampling distortions shape the way we live."
+  },
+  {
+   "id": "notes",
+   "title": "Notes",
+   "type": "idea",
+   "parent": "creativeengagers",
+   "text": "Open thoughts and opinion pieces."
+  },
+  {
+   "id": "the-missing-language",
+   "title": "The missing language",
+   "type": "note",
+   "parent": "notes",
+   "text": "Technology and data now fill every part of life, yet many professionals don't speak its language. Meanwhile the people who drive technology rarely meet its human, social and cultural sides in depth. Most of all, we lack a deep conversation about how new developments reach everyday life.",
+   "links": [
+    "humanrecentered",
+    "designtinkering"
+   ],
+   "draft": true
+  },
+  {
+   "id": "from-quantified-to-qualified",
+   "title": "From Quantified to Qualified",
+   "type": "note",
+   "parent": "notes",
+   "text": "The Quantified Self movement measures. QualifiedSelf asks what the measuring does to us: how data turns into awareness, and how machine learning might offer new value to human patterns instead of only counting them.",
+   "links": [
+    "qualifiedself",
+    "data-and-consciousness"
+   ],
+   "draft": true
+  },
+  {
+   "id": "the-in-between",
+   "title": "The in-between",
+   "type": "note",
+   "parent": "notes",
+   "text": "Liminal spaces, frayed edges, encounters between the different, crossovers between worlds. No goal, no product, no problem solving: staying in the process. Action that leads to discussion that leads to action.",
+   "links": [
+    "principles"
+   ],
+   "draft": true
+  },
+  {
+   "id": "quotes",
+   "title": "Quotes",
+   "type": "idea",
+   "parent": "creativeengagers",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "eliot-quote",
+   "title": "Eliot quote",
+   "type": "quote",
+   "parent": "quotes",
+   "text": "We shall not cease from exploration, and the end of all our exploring will be to arrive where we started and know the place for the first time. (T. S. Eliot)",
+   "links": [
+    "expedition"
+   ],
+   "src": "Alter mind map"
+  },
+  {
+   "id": "ferneyhough-quote",
+   "title": "Ferneyhough quote",
+   "type": "quote",
+   "parent": "quotes",
+   "text": "Questioning the nature and implications of liminal instances necessarily involves failure, if only in the specifically technical sense of entering spaces where prevailing criteria of success scarcely apply. (Brian Ferneyhough)",
+   "links": [
+    "liminal-states",
+    "the-in-between"
+   ],
+   "src": "Alter mind map"
+  },
+  {
+   "id": "expedition",
+   "title": "Expedition",
+   "type": "idea",
+   "parent": "creativeengagers",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "experience",
+   "title": "Experience",
+   "type": "idea",
+   "parent": "creativeengagers",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "active",
+   "title": "Active",
+   "type": "idea",
+   "parent": "experience",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "active-object",
+   "title": "Active object",
+   "type": "idea",
+   "parent": "active",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "passive",
+   "title": "Passive",
+   "type": "idea",
+   "parent": "experience",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "passive-object",
+   "title": "Passive object",
+   "type": "idea",
+   "parent": "passive",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "creative",
+   "title": "Creative",
+   "type": "idea",
+   "parent": "experience",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "story",
+   "title": "Story",
+   "type": "idea",
+   "parent": "creativeengagers",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "future-the-before-story",
+   "title": "Future: the before story",
+   "type": "idea",
+   "parent": "story",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "active-2",
+   "title": "Active",
+   "type": "idea",
+   "parent": "future-the-before-story",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "passive-2",
+   "title": "Passive",
+   "type": "idea",
+   "parent": "future-the-before-story",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "creative-2",
+   "title": "Creative",
+   "type": "idea",
+   "parent": "future-the-before-story",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "expectation",
+   "title": "Expectation",
+   "type": "idea",
+   "parent": "future-the-before-story",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "present-the-during-story",
+   "title": "Present: the during story",
+   "type": "idea",
+   "parent": "story",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "experience-2",
+   "title": "Experience",
+   "type": "idea",
+   "parent": "present-the-during-story",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "past-the-after-story",
+   "title": "Past: the after story",
+   "type": "idea",
+   "parent": "story",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "active-3",
+   "title": "Active",
+   "type": "idea",
+   "parent": "past-the-after-story",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "passive-3",
+   "title": "Passive",
+   "type": "idea",
+   "parent": "past-the-after-story",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "creative-3",
+   "title": "Creative",
+   "type": "idea",
+   "parent": "past-the-after-story",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "memory",
+   "title": "Memory",
+   "type": "idea",
+   "parent": "past-the-after-story",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "news",
+   "title": "News",
+   "type": "idea",
+   "parent": "story",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "fashion",
+   "title": "Fashion",
+   "type": "idea",
+   "parent": "story",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "history",
+   "title": "History",
+   "type": "idea",
+   "parent": "story",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "science-fiction",
+   "title": "Science fiction",
+   "type": "idea",
+   "parent": "story",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "parts-of-alter",
+   "title": "Parts of Alter",
+   "type": "idea",
+   "parent": "creativeengagers",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "qualifiedself-2",
+   "title": "QualifiedSelf",
+   "type": "idea",
+   "parent": "parts-of-alter",
+   "links": [
+    "qualifiedself"
+   ],
+   "src": "Alter mind map"
+  },
+  {
+   "id": "wellbeing",
+   "title": "WellBeing",
+   "type": "idea",
+   "parent": "qualifiedself-2",
+   "links": [
+    "qualifiedself"
+   ],
+   "src": "Alter mind map"
+  },
+  {
+   "id": "humanrecentered-2",
+   "title": "HumanReCentered",
+   "type": "idea",
+   "parent": "parts-of-alter",
+   "links": [
+    "humanrecentered"
+   ],
+   "src": "Alter mind map"
+  },
+  {
+   "id": "animatronics",
+   "title": "Animatronics",
+   "type": "idea",
+   "parent": "humanrecentered-2",
+   "links": [
+    "humanrecentered",
+    "w-doppelganger"
+   ],
+   "src": "Alter mind map"
+  },
+  {
+   "id": "designtinkering-2",
+   "title": "DesignTinkering",
+   "type": "idea",
+   "parent": "parts-of-alter",
+   "links": [
+    "designtinkering"
+   ],
+   "src": "Alter mind map"
+  },
+  {
+   "id": "makers",
+   "title": "Makers",
+   "type": "idea",
+   "parent": "designtinkering-2",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "experience-story",
+   "title": "Experience + story",
+   "type": "idea",
+   "parent": "creativeengagers",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "passive-4",
+   "title": "Passive",
+   "type": "idea",
+   "parent": "experience-story",
+   "text": "Actual / Virtual × Mental, Sensual, Social",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "active-4",
+   "title": "Active",
+   "type": "idea",
+   "parent": "experience-story",
+   "text": "Actual / Virtual × Mental, Sensual, Social",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "creative-4",
+   "title": "Creative",
+   "type": "idea",
+   "parent": "experience-story",
+   "text": "Actual / Virtual × Mental, Sensual, Social",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "before",
+   "title": "Before",
+   "type": "idea",
+   "parent": "experience-story",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "during",
+   "title": "During",
+   "type": "idea",
+   "parent": "experience-story",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "after",
+   "title": "After",
+   "type": "idea",
+   "parent": "experience-story",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "alternative",
+   "title": "Alternative",
+   "type": "idea",
+   "parent": "creativeengagers",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "active-5",
+   "title": "Active",
+   "type": "idea",
+   "parent": "alternative",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "simulators",
+   "title": "Simulators",
+   "type": "idea",
+   "parent": "active-5",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "drugs",
+   "title": "Drugs",
+   "type": "idea",
+   "parent": "active-5",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "games",
+   "title": "Games",
+   "type": "idea",
+   "parent": "active-5",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "vr",
+   "title": "VR",
+   "type": "idea",
+   "parent": "active-5",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "video-games",
+   "title": "Video games",
+   "type": "idea",
+   "parent": "active-5",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "religion-and-worship",
+   "title": "Religion and worship",
+   "type": "idea",
+   "parent": "active-5",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "creative-5",
+   "title": "Creative",
+   "type": "idea",
+   "parent": "alternative",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "action-figures",
+   "title": "Action figures",
+   "type": "idea",
+   "parent": "creative-5",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "gambling",
+   "title": "Gambling",
+   "type": "idea",
+   "parent": "creative-5",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "dressing-up",
+   "title": "Dressing up",
+   "type": "idea",
+   "parent": "creative-5",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "passive-5",
+   "title": "Passive",
+   "type": "idea",
+   "parent": "alternative",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "ideas",
+   "title": "Ideas",
+   "type": "idea",
+   "parent": "passive-5",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "models",
+   "title": "Models",
+   "type": "idea",
+   "parent": "passive-5",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "superstar-fan-club",
+   "title": "Superstar fan club",
+   "type": "idea",
+   "parent": "passive-5",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "ar",
+   "title": "AR",
+   "type": "idea",
+   "parent": "passive-5",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "movies-books-fairy-tales",
+   "title": "Movies, books, fairy tales",
+   "type": "idea",
+   "parent": "passive-5",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "logos-symbols",
+   "title": "Logos, symbols",
+   "type": "idea",
+   "parent": "passive-5",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "lectures",
+   "title": "Lectures",
+   "type": "idea",
+   "parent": "creativeengagers",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "challenges-for-advertisement-industry",
+   "title": "Challenges for advertisement industry",
+   "type": "idea",
+   "parent": "lectures",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "experiments",
+   "title": "Experiments",
+   "type": "idea",
+   "parent": "creativeengagers",
+   "links": [
+    "works"
+   ],
+   "src": "Alter mind map"
+  },
+  {
+   "id": "religion-experiment",
+   "title": "Religion experiment",
+   "type": "idea",
+   "parent": "experiments",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "ar-experiment",
+   "title": "AR experiment",
+   "type": "idea",
+   "parent": "experiments",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "experiment-experiment",
+   "title": "Experiment experiment",
+   "type": "idea",
+   "parent": "experiments",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "the-interaction-experiment",
+   "title": "The interaction experiment",
+   "type": "idea",
+   "parent": "experiments",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "brain-experiment",
+   "title": "Brain experiment",
+   "type": "idea",
+   "parent": "experiments",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "media",
+   "title": "Media",
+   "type": "idea",
+   "parent": "creativeengagers",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "the-cube",
+   "title": "The cube",
+   "type": "idea",
+   "parent": "media",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "the-platform",
+   "title": "The platform",
+   "type": "idea",
+   "parent": "media",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "the-labyrinth",
+   "title": "The labyrinth",
+   "type": "idea",
+   "parent": "media",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "culture",
+   "title": "Culture",
+   "type": "idea",
+   "parent": "creativeengagers",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "arts",
+   "title": "Arts",
+   "type": "idea",
+   "parent": "culture",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "performing-arts",
+   "title": "Performing arts",
+   "type": "idea",
+   "parent": "arts",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "new-media",
+   "title": "New media",
+   "type": "idea",
+   "parent": "arts",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "multipotentialites",
+   "title": "Multipotentialites",
+   "type": "idea",
+   "parent": "arts",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "museums",
+   "title": "Museums",
+   "type": "idea",
+   "parent": "culture",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "art-museums",
+   "title": "Art museums",
+   "type": "idea",
+   "parent": "museums",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "science-museums",
+   "title": "Science museums",
+   "type": "idea",
+   "parent": "museums",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "historical-museums",
+   "title": "Historical museums",
+   "type": "idea",
+   "parent": "museums",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "economics",
+   "title": "Economics",
+   "type": "idea",
+   "parent": "creativeengagers",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "retail",
+   "title": "Retail",
+   "type": "idea",
+   "parent": "economics",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "work-environment",
+   "title": "Work environment",
+   "type": "idea",
+   "parent": "economics",
+   "links": [
+    "w-backoffice"
+   ],
+   "src": "Alter mind map"
+  },
+  {
+   "id": "public-sphere",
+   "title": "Public sphere",
+   "type": "idea",
+   "parent": "economics",
+   "links": [
+    "private-and-public"
+   ],
+   "src": "Alter mind map"
+  },
+  {
+   "id": "tourism",
+   "title": "Tourism",
+   "type": "idea",
+   "parent": "economics",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "memorabilia",
+   "title": "Memorabilia",
+   "type": "idea",
+   "parent": "tourism",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "postcards",
+   "title": "Postcards",
+   "type": "idea",
+   "parent": "tourism",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "selfies",
+   "title": "Selfies",
+   "type": "idea",
+   "parent": "tourism",
+   "links": [
+    "w-face2face",
+    "w-solidsilhouette"
+   ],
+   "src": "Alter mind map"
+  },
+  {
+   "id": "health",
+   "title": "Health",
+   "type": "idea",
+   "parent": "economics",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "drugs-2",
+   "title": "Drugs",
+   "type": "idea",
+   "parent": "health",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "treatment",
+   "title": "Treatment",
+   "type": "idea",
+   "parent": "health",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "alternative-2",
+   "title": "Alternative",
+   "type": "idea",
+   "parent": "treatment",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "conventional",
+   "title": "Conventional",
+   "type": "idea",
+   "parent": "treatment",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "advertisement",
+   "title": "Advertisement",
+   "type": "idea",
+   "parent": "economics",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "no-logo",
+   "title": "No Logo",
+   "type": "idea",
+   "parent": "advertisement",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "media-ads",
+   "title": "Media ads",
+   "type": "idea",
+   "parent": "advertisement",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "pr",
+   "title": "PR",
+   "type": "idea",
+   "parent": "advertisement",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "professionals",
+   "title": "Professionals",
+   "type": "idea",
+   "parent": "economics",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "designers",
+   "title": "Designers",
+   "type": "idea",
+   "parent": "professionals",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "creatives",
+   "title": "Creatives",
+   "type": "idea",
+   "parent": "professionals",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "all-others",
+   "title": "All others",
+   "type": "idea",
+   "parent": "professionals",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "society",
+   "title": "Society",
+   "type": "idea",
+   "parent": "creativeengagers",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "post-truth",
+   "title": "Post truth",
+   "type": "idea",
+   "parent": "society",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "history-2",
+   "title": "History",
+   "type": "idea",
+   "parent": "society",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "religion",
+   "title": "Religion",
+   "type": "idea",
+   "parent": "society",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "tradition",
+   "title": "Tradition",
+   "type": "idea",
+   "parent": "religion",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "artifacts",
+   "title": "Artifacts",
+   "type": "idea",
+   "parent": "religion",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "fate",
+   "title": "Fate",
+   "type": "idea",
+   "parent": "religion",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "ceremonies",
+   "title": "Ceremonies",
+   "type": "idea",
+   "parent": "religion",
+   "links": [
+    "w-intercourse"
+   ],
+   "src": "Alter mind map"
+  },
+  {
+   "id": "education",
+   "title": "Education",
+   "type": "idea",
+   "parent": "society",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "schools",
+   "title": "Schools",
+   "type": "idea",
+   "parent": "education",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "know-how",
+   "title": "Know how",
+   "type": "idea",
+   "parent": "education",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "play-game",
+   "title": "Play & game",
+   "type": "idea",
+   "parent": "education",
+   "links": [
+    "designtinkering"
+   ],
+   "src": "Alter mind map"
+  },
+  {
+   "id": "maker-movement",
+   "title": "Maker movement",
+   "type": "idea",
+   "parent": "education",
+   "links": [
+    "designtinkering"
+   ],
+   "src": "Alter mind map"
+  },
+  {
+   "id": "apprentice",
+   "title": "Apprentice",
+   "type": "idea",
+   "parent": "education",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "tinkering",
+   "title": "Tinkering",
+   "type": "idea",
+   "parent": "education",
+   "links": [
+    "designtinkering"
+   ],
+   "src": "Alter mind map"
+  },
+  {
+   "id": "psychology",
+   "title": "Psychology",
+   "type": "idea",
+   "parent": "society",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "growing-up-stages",
+   "title": "Growing up stages",
+   "type": "idea",
+   "parent": "psychology",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "behavior-psychology",
+   "title": "Behavior psychology",
+   "type": "idea",
+   "parent": "psychology",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "consciousness",
+   "title": "Consciousness",
+   "type": "idea",
+   "parent": "psychology",
+   "links": [
+    "data-and-consciousness"
+   ],
+   "src": "Alter mind map"
+  },
+  {
+   "id": "mind-body-mind",
+   "title": "Mind & body & mind",
+   "type": "idea",
+   "parent": "psychology",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "self-awareness",
+   "title": "Self awareness",
+   "type": "idea",
+   "parent": "psychology",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "empathy",
+   "title": "Empathy",
+   "type": "idea",
+   "parent": "psychology",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "imagination",
+   "title": "Imagination",
+   "type": "idea",
+   "parent": "psychology",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "alter-ego",
+   "title": "Alter Ego",
+   "type": "idea",
+   "parent": "psychology",
+   "links": [
+    "w-doppelganger",
+    "w-face2face"
+   ],
+   "src": "Alter mind map"
+  },
+  {
+   "id": "experiential-psychology",
+   "title": "Experiential psychology",
+   "type": "idea",
+   "parent": "psychology",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "innovation",
+   "title": "Innovation",
+   "type": "idea",
+   "parent": "creativeengagers",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "makesense-transform-an-experience",
+   "title": "MakeSense: transform an experience",
+   "type": "idea",
+   "parent": "creativeengagers",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "verbally",
+   "title": "Verbally",
+   "type": "idea",
+   "parent": "makesense-transform-an-experience",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "writing",
+   "title": "Writing",
+   "type": "idea",
+   "parent": "makesense-transform-an-experience",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "literature",
+   "title": "Literature",
+   "type": "idea",
+   "parent": "writing",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "visual",
+   "title": "Visual",
+   "type": "idea",
+   "parent": "makesense-transform-an-experience",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "music",
+   "title": "Music",
+   "type": "idea",
+   "parent": "makesense-transform-an-experience",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "motion-picture",
+   "title": "Motion picture",
+   "type": "idea",
+   "parent": "makesense-transform-an-experience",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "technology",
+   "title": "Technology",
+   "type": "idea",
+   "parent": "creativeengagers",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "virtual-vs-actual",
+   "title": "Virtual vs actual",
+   "type": "idea",
+   "parent": "technology",
+   "links": [
+    "physical-and-digital"
+   ],
+   "src": "Alter mind map"
+  },
+  {
+   "id": "vr-2",
+   "title": "VR",
+   "type": "idea",
+   "parent": "technology",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "ar-2",
+   "title": "AR",
+   "type": "idea",
+   "parent": "technology",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "ai",
+   "title": "AI",
+   "type": "idea",
+   "parent": "technology",
+   "links": [
+    "human-and-machine"
+   ],
+   "src": "Alter mind map"
+  },
+  {
+   "id": "iot",
+   "title": "IoT",
+   "type": "idea",
+   "parent": "technology",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "hci",
+   "title": "HCI",
+   "type": "idea",
+   "parent": "technology",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "machine-learning",
+   "title": "Machine learning",
+   "type": "idea",
+   "parent": "technology",
+   "links": [
+    "qualifiedself"
+   ],
+   "src": "Alter mind map"
+  },
+  {
+   "id": "haptic-feedback",
+   "title": "Haptic feedback",
+   "type": "idea",
+   "parent": "technology",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "physi-digi",
+   "title": "Physi Digi",
+   "type": "idea",
+   "parent": "technology",
+   "links": [
+    "physical-and-digital"
+   ],
+   "src": "Alter mind map"
+  },
+  {
+   "id": "makers-movement",
+   "title": "Makers movement",
+   "type": "idea",
+   "parent": "technology",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "sources",
+   "title": "Sources",
+   "type": "idea",
+   "parent": "creativeengagers",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "unknown",
+   "title": "Unknown",
+   "type": "idea",
+   "parent": "sources",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "feedback-loop",
+   "title": "Feedback loop",
+   "type": "source",
+   "parent": "unknown",
+   "links": [
+    "w-doppelganger"
+   ],
+   "src": "Alter mind map"
+  },
+  {
+   "id": "haptic-feedback-2",
+   "title": "Haptic feedback",
+   "type": "source",
+   "parent": "unknown",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "behavior-psychology-2",
+   "title": "Behavior psychology",
+   "type": "source",
+   "parent": "unknown",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "escapism",
+   "title": "Escapism",
+   "type": "source",
+   "parent": "unknown",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "creating-a-valid-scientific-experiment",
+   "title": "Creating a valid scientific experiment",
+   "type": "source",
+   "parent": "unknown",
+   "links": [
+    "a-call-to-action-or-an-experiment-to-try-at-home"
+   ],
+   "src": "Alter mind map"
+  },
+  {
+   "id": "buddhism",
+   "title": "Buddhism",
+   "type": "source",
+   "parent": "unknown",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "philosophy-of-ideas",
+   "title": "Philosophy of ideas",
+   "type": "source",
+   "parent": "unknown",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "uncanny-valley",
+   "title": "Uncanny valley",
+   "type": "source",
+   "parent": "unknown",
+   "links": [
+    "w-doppelganger"
+   ],
+   "src": "Alter mind map"
+  },
+  {
+   "id": "fetishism",
+   "title": "Fetishism",
+   "type": "source",
+   "parent": "unknown",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "anthropology-of-objects",
+   "title": "Anthropology of objects",
+   "type": "source",
+   "parent": "unknown",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "embodied-knowledge",
+   "title": "Embodied knowledge",
+   "type": "source",
+   "parent": "unknown",
+   "links": [
+    "w-doppelganger"
+   ],
+   "src": "Alter mind map"
+  },
+  {
+   "id": "phenomenology",
+   "title": "Phenomenology",
+   "type": "source",
+   "parent": "unknown",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "skinner-box",
+   "title": "Skinner box",
+   "type": "source",
+   "parent": "unknown",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "john-dewey",
+   "title": "John Dewey",
+   "type": "source",
+   "parent": "unknown",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "winnicott-playing-and-reality",
+   "title": "Winnicott: Playing and Reality",
+   "type": "source",
+   "parent": "unknown",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "liminal-states",
+   "title": "Liminal states",
+   "type": "source",
+   "parent": "unknown",
+   "links": [
+    "the-in-between"
+   ],
+   "src": "Alter mind map"
+  },
+  {
+   "id": "pema-ch-dr-n-outside-your-comfort-zone",
+   "title": "Pema Chödrön: Outside Your Comfort Zone",
+   "type": "source",
+   "parent": "unknown",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "zombie-companies",
+   "title": "Zombie companies",
+   "type": "source",
+   "parent": "unknown",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "technological-darwinism",
+   "title": "Technological Darwinism",
+   "type": "source",
+   "parent": "unknown",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "openness-to-experience",
+   "title": "Openness to experience",
+   "type": "source",
+   "parent": "unknown",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "thomas-nagel-what-is-it-like-to-be-a-bat",
+   "title": "Thomas Nagel: What is it like to be a bat",
+   "type": "source",
+   "parent": "unknown",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "csikszentmihalyi-optimal-experience",
+   "title": "Csikszentmihalyi: Optimal Experience",
+   "type": "source",
+   "parent": "unknown",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "sense-of-place",
+   "title": "Sense of place",
+   "type": "source",
+   "parent": "unknown",
+   "links": [
+    "private-and-public"
+   ],
+   "src": "Alter mind map"
+  },
+  {
+   "id": "gap-theory",
+   "title": "Gap theory (תורת הפערים)",
+   "type": "source",
+   "parent": "unknown",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "lewin-s-equation",
+   "title": "Lewin's equation",
+   "type": "source",
+   "parent": "unknown",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "flourishing",
+   "title": "Flourishing",
+   "type": "source",
+   "parent": "unknown",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "theory-of-change",
+   "title": "Theory of change",
+   "type": "source",
+   "parent": "unknown",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "the-blind-watchmaker",
+   "title": "The Blind Watchmaker",
+   "type": "source",
+   "parent": "unknown",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "vuca",
+   "title": "VUCA",
+   "type": "source",
+   "parent": "unknown",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "i-ching",
+   "title": "I Ching",
+   "type": "source",
+   "parent": "unknown",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "staying-with-the-trouble",
+   "title": "Staying with the Trouble",
+   "type": "source",
+   "parent": "unknown",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "epigenetics",
+   "title": "Epigenetics",
+   "type": "source",
+   "parent": "unknown",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "margaret-mahler",
+   "title": "Margaret Mahler",
+   "type": "source",
+   "parent": "unknown",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "evolvability",
+   "title": "Evolvability",
+   "type": "source",
+   "parent": "unknown",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "action-research",
+   "title": "Action research",
+   "type": "source",
+   "parent": "unknown",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "ship-of-theseus",
+   "title": "Ship of Theseus",
+   "type": "source",
+   "parent": "unknown",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "natural-experiments",
+   "title": "Natural experiments",
+   "type": "source",
+   "parent": "unknown",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "death-of-the-author",
+   "title": "Death of the author",
+   "type": "source",
+   "parent": "unknown",
+   "links": [
+    "w-solidsilhouette"
+   ],
+   "src": "Alter mind map"
+  },
+  {
+   "id": "known",
+   "title": "Known",
+   "type": "idea",
+   "parent": "sources",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "guy-debord-the-society-of-the-spectacle",
+   "title": "Guy Debord: The Society of the Spectacle",
+   "type": "source",
+   "parent": "known",
+   "links": [
+    "medium-and-message"
+   ],
+   "src": "Alter mind map"
+  },
+  {
+   "id": "placebo",
+   "title": "Placebo",
+   "type": "source",
+   "parent": "known",
+   "links": [
+    "drugs"
+   ],
+   "src": "Alter mind map"
+  },
+  {
+   "id": "mcluhan-the-medium-is-the-massage",
+   "title": "McLuhan: The medium is the massage",
+   "type": "source",
+   "parent": "known",
+   "links": [
+    "medium-and-message"
+   ],
+   "src": "Alter mind map"
+  },
+  {
+   "id": "hakim-bey-t-a-z",
+   "title": "Hakim Bey: T.A.Z.",
+   "type": "source",
+   "parent": "known",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "viktor-frankl-man-s-search-for-meaning",
+   "title": "Viktor Frankl: Man's Search for Meaning",
+   "type": "source",
+   "parent": "known",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "naomi-klein-no-logo",
+   "title": "Naomi Klein: No Logo",
+   "type": "source",
+   "parent": "known",
+   "links": [
+    "no-logo"
+   ],
+   "src": "Alter mind map"
+  },
+  {
+   "id": "howard-s-becker-becoming-a-marihuana-user",
+   "title": "Howard S. Becker: Becoming a Marihuana User",
+   "type": "source",
+   "parent": "known",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "daniel-kahneman-memory-experience",
+   "title": "Daniel Kahneman: memory & experience",
+   "type": "source",
+   "parent": "known",
+   "links": [
+    "memory"
+   ],
+   "src": "Alter mind map"
+  },
+  {
+   "id": "liad-mudrik-the-twins-disaster-memory",
+   "title": "Liad Mudrik: the twins disaster memory",
+   "type": "source",
+   "parent": "known",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "noam-toran",
+   "title": "Noam Toran",
+   "type": "source",
+   "parent": "known",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "bialik-language-closing-and-disclosing",
+   "title": "Bialik: Language, Closing and Disclosing",
+   "type": "source",
+   "parent": "known",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "yuval-noah-harari-homo-deus",
+   "title": "Yuval Noah Harari: Homo Deus",
+   "type": "source",
+   "parent": "known",
+   "links": [
+    "human-and-machine"
+   ],
+   "src": "Alter mind map"
+  },
+  {
+   "id": "situationists",
+   "title": "Situationists",
+   "type": "source",
+   "parent": "known",
+   "links": [
+    "w-guerillagreen",
+    "w-letraset"
+   ],
+   "src": "Alter mind map"
+  },
+  {
+   "id": "pavlov-experiment",
+   "title": "Pavlov experiment",
+   "type": "source",
+   "parent": "known",
+   "links": [
+    "skinner-box"
+   ],
+   "src": "Alter mind map"
+  },
+  {
+   "id": "plato-the-allegory-of-the-cave",
+   "title": "Plato: the allegory of the cave",
+   "type": "source",
+   "parent": "known",
+   "links": [
+    "virtual-vs-actual"
+   ],
+   "src": "Alter mind map"
+  },
+  {
+   "id": "herbert-marcuse-one-dimensional-man",
+   "title": "Herbert Marcuse: One-Dimensional Man",
+   "type": "source",
+   "parent": "known",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "list",
+   "title": "List",
+   "type": "idea",
+   "parent": "creativeengagers",
+   "src": "Alter mind map"
+  },
+  {
+   "id": "people",
+   "title": "People",
+   "type": "idea",
+   "parent": "creativeengagers",
+   "text": "Makers whose work belongs in this space, from Saron Paz's website. Their projects can join the map too."
+  },
+  {
+   "id": "talented-friends",
+   "title": "Talented friends",
+   "type": "idea",
+   "parent": "people",
+   "text": "Talented friends: people Saron knows and has worked or thought with."
+  },
+  {
+   "id": "zvika-markfeld",
+   "title": "Zvika Markfeld",
+   "type": "person",
+   "parent": "talented-friends",
+   "url": "https://www.instagram.com/zvika.markfeld/"
+  },
+  {
+   "id": "nienke-sybrandy",
+   "title": "Nienke Sybrandy",
+   "type": "person",
+   "parent": "talented-friends",
+   "url": "https://studiosybrandy.nl/"
+  },
+  {
+   "id": "rachel-griffin",
+   "title": "Rachel Griffin",
+   "type": "person",
+   "parent": "talented-friends",
+   "url": "https://www.instagram.com/earnest_studio/"
+  },
+  {
+   "id": "formafantasma",
+   "title": "Formafantasma",
+   "type": "person",
+   "parent": "talented-friends",
+   "url": "https://formafantasma.com/"
+  },
+  {
+   "id": "sonja-b-umel",
+   "title": "Sonja Bäumel",
+   "type": "person",
+   "parent": "talented-friends",
+   "url": "https://sonjabaeumel.at/"
+  },
+  {
+   "id": "ulrike-rehm",
+   "title": "Ulrike Rehm",
+   "type": "person",
+   "parent": "talented-friends",
+   "url": "https://ulrikerehm.nl/"
+  },
+  {
+   "id": "tal-erez",
+   "title": "Tal Erez",
+   "type": "person",
+   "parent": "talented-friends",
+   "url": "https://www.talerez.com/"
+  },
+  {
+   "id": "pinar-viola",
+   "title": "Pinar&Viola",
+   "type": "person",
+   "parent": "talented-friends",
+   "url": "https://www.instagram.com/pinar_viola/"
+  },
+  {
+   "id": "ira-eduardovna",
+   "title": "Ira Eduardovna",
+   "type": "person",
+   "parent": "talented-friends",
+   "url": "https://www.iraeduardovna.com/"
+  },
+  {
+   "id": "yonatan-h-mishal",
+   "title": "Yonatan H. Mishal",
+   "type": "person",
+   "parent": "talented-friends",
+   "url": "https://yonatanmishal.com/"
+  },
+  {
+   "id": "heela-harel",
+   "title": "Heela Harel",
+   "type": "person",
+   "parent": "talented-friends",
+   "url": "https://helloheela.tumblr.com/"
+  },
+  {
+   "id": "jennifer-de-jonge",
+   "title": "Jennifer de Jonge",
+   "type": "person",
+   "parent": "talented-friends",
+   "url": "https://www.jenniferdejonge.nl/"
+  },
+  {
+   "id": "andrea-bandoni",
+   "title": "Andrea Bandoni",
+   "type": "person",
+   "parent": "talented-friends",
+   "url": "https://www.andreabandoni.com/"
+  },
+  {
+   "id": "mischertraxler",
+   "title": "mischertraxler",
+   "type": "person",
+   "parent": "talented-friends",
+   "url": "https://mischertraxler.com/"
+  },
+  {
+   "id": "inbal-hoffman",
+   "title": "Inbal Hoffman",
+   "type": "person",
+   "parent": "talented-friends",
+   "url": "https://www.inbalhoffman.com/"
+  },
+  {
+   "id": "omer-tal-golan",
+   "title": "Omer & Tal Golan",
+   "type": "person",
+   "parent": "talented-friends"
+  },
+  {
+   "id": "anneke-jakobs",
+   "title": "Anneke Jakobs",
+   "type": "person",
+   "parent": "talented-friends",
+   "url": "https://www.designdiorama.com/jakobs-anneke/"
+  },
+  {
+   "id": "ayala-moses",
+   "title": "Ayala Moses",
+   "type": "person",
+   "parent": "talented-friends",
+   "url": "http://www.ayala-moses.com/index.asp"
+  },
+  {
+   "id": "just-talented",
+   "title": "Just talented",
+   "type": "idea",
+   "parent": "people",
+   "text": "Just talented: makers whose work Saron admires."
+  },
+  {
+   "id": "dunne-raby",
+   "title": "Dunne & Raby",
+   "type": "person",
+   "parent": "just-talented",
+   "url": "https://dunneandraby.co.uk/"
+  },
+  {
+   "id": "glithero",
+   "title": "Glithero",
+   "type": "person",
+   "parent": "just-talented",
+   "url": "https://www.glithero.com/"
+  },
+  {
+   "id": "random-international",
+   "title": "Random International",
+   "type": "person",
+   "parent": "just-talented",
+   "url": "https://www.random-international.com/"
+  },
+  {
+   "id": "roman-signer",
+   "title": "Roman Signer",
+   "type": "person",
+   "parent": "just-talented",
+   "url": "https://www.romansigner.ch/"
+  },
+  {
+   "id": "noam-toran-2",
+   "title": "Noam Toran",
+   "type": "person",
+   "parent": "just-talented",
+   "url": "http://www.noamtoran.com/"
+  },
+  {
+   "id": "nelly-ben-hayoun",
+   "title": "Nelly Ben Hayoun",
+   "type": "person",
+   "parent": "just-talented",
+   "url": "https://nellyben.com/"
+  },
+  {
+   "id": "michael-sailstorfer",
+   "title": "Michael Sailstorfer",
+   "type": "person",
+   "parent": "just-talented",
+   "url": "https://sailstorfer.com/"
+  },
+  {
+   "id": "maywa-denki",
+   "title": "Maywa Denki",
+   "type": "person",
+   "parent": "just-talented",
+   "url": "https://www.maywadenki.com/"
+  },
+  {
+   "id": "marti-guixe",
+   "title": "Marti Guixe",
+   "type": "person",
+   "parent": "just-talented",
+   "url": "https://www.guixe.com/"
+  },
+  {
+   "id": "maarten-baas",
+   "title": "Maarten Baas",
+   "type": "person",
+   "parent": "just-talented",
+   "url": "https://maartenbaas.com/"
+  },
+  {
+   "id": "graffiti-research-lab",
+   "title": "Graffiti Research Lab",
+   "type": "person",
+   "parent": "just-talented",
+   "links": [
+    "physical-and-digital"
+   ],
+   "url": "https://graffitiresearchlab.com/"
+  },
+  {
+   "id": "olafur-eliasson",
+   "title": "Olafur Eliasson",
+   "type": "person",
+   "parent": "just-talented",
+   "url": "https://olafureliasson.net/"
+  },
+  {
+   "id": "domestic-data-streamers",
+   "title": "Domestic Data Streamers",
+   "type": "person",
+   "parent": "just-talented",
+   "links": [
+    "data-and-consciousness"
+   ],
+   "url": "https://www.domesticstreamers.com/"
+  },
+  {
+   "id": "zach-gage",
+   "title": "Zach Gage",
+   "type": "person",
+   "parent": "just-talented",
+   "url": "https://stfj.net/"
+  },
+  {
+   "id": "tim-hunkin",
+   "title": "Tim Hunkin",
+   "type": "person",
+   "parent": "just-talented",
+   "url": "https://www.timhunkin.com/"
+  },
+  {
+   "id": "jason-eppink",
+   "title": "Jason Eppink",
+   "type": "person",
+   "parent": "just-talented",
+   "url": "https://jasoneppink.com/"
+  },
+  {
+   "id": "sophie-calle",
+   "title": "Sophie Calle",
+   "type": "person",
+   "parent": "just-talented",
+   "url": "https://www.perrotin.com/en/artists/sophie-calle"
+  },
+  {
+   "id": "extrapolation-factory",
+   "title": "Extrapolation Factory",
+   "type": "person",
+   "parent": "just-talented",
+   "links": [
+    "cycles-and-innovation"
+   ],
+   "url": "https://extrapolationfactory.com/"
+  },
+  {
+   "id": "works",
+   "title": "Works",
+   "type": "idea",
+   "parent": "creativeengagers",
+   "text": "Works by Saron Paz and others that test these ideas in the world."
+  },
+  {
+   "id": "w-piece-de-resistance",
+   "title": "PièceDeRésistance",
+   "type": "work",
+   "parent": "works",
+   "text": "An experience of objects and stories about human resistance: an archive of artefacts, each linked to its own story, where the audience did the cranking themselves.",
+   "by": "Saron Paz",
+   "year": "2011",
+   "place": "Mediamatic, Amsterdam",
+   "url": "https://saronpaz.com/portfolio/piecederesistance/"
+  },
+  {
+   "id": "w-letraset",
+   "title": "LetraSet",
+   "type": "work",
+   "parent": "works",
+   "text": "An interactive installation that gives control of public space back to the public: text messages from passers-by appear on a billboard in central Jerusalem.",
+   "links": [
+    "w-houseproud"
+   ],
+   "by": "Saron Paz",
+   "year": "2014",
+   "place": "Hansen House, Jerusalem",
+   "url": "https://saronpaz.com/portfolio/letraset/",
+   "why": {
+    "w-houseproud": "Both open a crack between private and public and let the person in the street speak."
+   }
+  },
+  {
+   "id": "w-storystore",
+   "title": "StoryStore",
+   "type": "work",
+   "parent": "works",
+   "text": "Designers make objects that fit in a numbered box. The only clue to what is inside is a short story from the designer: you buy the story, and the object comes free.",
+   "links": [
+    "w-piece-de-resistance"
+   ],
+   "by": "Saron Paz",
+   "year": "2007",
+   "place": "Dutch Design Week, Van Abbe Museum, Mediamatic",
+   "url": "https://saronpaz.com/portfolio/storystore/",
+   "why": {
+    "w-piece-de-resistance": "In both, the story is the value and the object only carries it."
+   }
+  },
+  {
+   "id": "w-houseproud",
+   "title": "HouseProud",
+   "type": "work",
+   "parent": "works",
+   "text": "Designers and families redesign street-facing windows as a threshold between private and public. The project ends in an urban exhibition.",
+   "links": [
+    "w-intercourse"
+   ],
+   "by": "Saron Paz",
+   "year": "2008",
+   "place": "Eindhoven",
+   "url": "https://saronpaz.com/portfolio/houseproud/",
+   "why": {
+    "w-intercourse": "The window and the plate: two thresholds where home meets whoever is outside."
+   }
+  },
+  {
+   "id": "w-guerillagreen",
+   "title": "GuerillaGreen",
+   "type": "work",
+   "parent": "works",
+   "text": "An open call to join forces with nature: the public scattered seed balls across urban spaces.",
+   "links": [
+    "w-letraset"
+   ],
+   "by": "Saron Paz",
+   "year": "2009",
+   "place": "Tolhuistuin Amsterdam, Zaandam",
+   "url": "https://saronpaz.com/portfolio/guerillagreen/",
+   "why": {
+    "w-letraset": "Both invite the public to change a city space without asking permission."
+   }
+  },
+  {
+   "id": "w-solidsilhouette",
+   "title": "SolidSilhouette",
+   "type": "work",
+   "parent": "works",
+   "text": "A collective sculpture made of silhouettes. Each participant has their picture taken, and their silhouette is laser cut on the spot and joins the pile.",
+   "links": [
+    "w-face2face",
+    "w-doppelganger"
+   ],
+   "by": "Saron Paz",
+   "year": "2013",
+   "place": "MusraraMix festival, Jerusalem",
+   "img": "img/solidsilhouette.jpg",
+   "url": "https://saronpaz.com/portfolio/solidsilhouette/",
+   "why": {
+    "w-face2face": "In both, a person's outline becomes an object you can hold.",
+    "w-doppelganger": "In both, a machine hands visitors back a version of their own body."
+   }
+  },
+  {
+   "id": "w-doppelganger",
+   "title": "DoppelGänger",
+   "type": "work",
+   "parent": "works",
+   "text": "A group of robots mirrors each visitor, every robot with its own way of moving: a loop of human and machine, physical and virtual, scripted and improvised.",
+   "links": [
+    "w-piece-de-resistance"
+   ],
+   "by": "Saron Paz",
+   "year": "2017",
+   "place": "Science Gallery Dublin",
+   "img": "img/doppelganger.jpg",
+   "url": "https://saronpaz.com/portfolio/doppelganger/",
+   "why": {
+    "w-piece-de-resistance": "In both, the audience drives the machine, and their movement is part of the work."
+   }
+  },
+  {
+   "id": "w-intercourse",
+   "title": "InterCourse",
+   "type": "work",
+   "parent": "works",
+   "text": "A dining experience and a series of plates. The plate as private or public space, part of the ritual of the table.",
+   "links": [
+    "w-storystore"
+   ],
+   "by": "Saron Paz",
+   "year": "2006",
+   "place": "Eretz Israel Museum, 4th Ceramics Biennale",
+   "img": "img/intercourse.jpg",
+   "url": "https://saronpaz.com/portfolio/intercourse/",
+   "why": {
+    "w-storystore": "Both are about the ritual around an everyday object, not the object itself."
+   }
+  },
+  {
+   "id": "w-face2face",
+   "title": "Face2Face",
+   "type": "work",
+   "parent": "works",
+   "text": "A tool that turns two profile photos into a 3D-printed vessel, after Rubin's vase illusion: the space between two faces becomes the object.",
+   "links": [
+    "w-intercourse"
+   ],
+   "by": "Saron Paz",
+   "year": "2026",
+   "img": "img/face2face.jpg",
+   "why": {
+    "w-intercourse": "Two objects for the table, born from a meeting between people."
+   }
+  },
+  {
+   "id": "w-backoffice",
+   "title": "BackOffice",
+   "type": "work",
+   "parent": "works",
+   "text": "Multidisciplinary creatives move into workplaces and bring in new forms of human engagement and new ways of experiencing work.",
+   "links": [
+    "w-storystore"
+   ],
+   "by": "ForReal",
+   "url": "https://saronpaz.com/portfolio/backoffice/",
+   "why": {
+    "w-storystore": "Both bring an experience into a place where people usually only buy, sell or work."
+   }
+  },
+  {
+   "id": "w-oneliner",
+   "title": "OneLiner",
+   "type": "work",
+   "parent": "works",
+   "text": "Description coming.",
+   "by": "Saron Paz",
+   "status": "prototype exists",
+   "draft": true
+  },
+  {
+   "id": "w-subtext",
+   "title": "SubText",
+   "type": "work",
+   "parent": "works",
+   "text": "Description coming.",
+   "by": "Saron Paz",
+   "status": "to be submitted in Amsterdam",
+   "draft": true
+  }
+ ]
+}
