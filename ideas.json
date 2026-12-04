@@ -20,7 +20,10 @@
    "type": "circle",
    "parent": "circles",
    "text": "The texture between data and consciousness: using human insight, machine learning and AI to offer a new value proposition for human patterns. A meeting place for scientists, therapists and information people.",
-   "color": "red"
+   "color": "red",
+   "links": [
+    "qualified-not-quantified"
+   ]
   },
   {
    "id": "designtinkering",
@@ -36,7 +39,10 @@
    "type": "circle",
    "parent": "circles",
    "text": "A fresh look at how people relate to themselves and to others, through reflection, communication and interaction between people and machines. A meeting place for designers, technologists, social scientists and performing artists.",
-   "color": "yellow"
+   "color": "yellow",
+   "links": [
+    "robots-as-mirrors"
+   ]
   },
   {
    "id": "principles",
@@ -160,7 +166,10 @@
    "title": "Senses and sensors",
    "type": "idea",
    "parent": "pairs",
-   "text": "Urges and desires in the age of dark patterns: the seduction game between technology, its designers and its users."
+   "text": "Urges and desires in the age of dark patterns: the seduction game between technology, its designers and its users.",
+   "links": [
+    "senses-as-advantage"
+   ]
   },
   {
    "id": "observation-and-interpretation",
@@ -310,7 +319,10 @@
    "parent": "creativeengagers",
    "src": "Alter mind map",
    "text": "Every experience is surrounded by stories: the one told before it, the one lived during it, and the one told after.",
-   "draft": true
+   "draft": true,
+   "links": [
+    "stories-are-what-we-keep"
+   ]
   },
   {
    "id": "future-the-before-story",
@@ -911,7 +923,10 @@
    "parent": "arts",
    "src": "Alter mind map",
    "text": "People with many interests and skills, who connect fields instead of choosing one.",
-   "draft": true
+   "draft": true,
+   "links": [
+    "jack-of-all-trades"
+   ]
   },
   {
    "id": "museums",
@@ -1238,7 +1253,10 @@
    "parent": "education",
    "src": "Alter mind map",
    "text": "Knowing how, not only knowing that: knowledge held in practice.",
-   "draft": true
+   "draft": true,
+   "links": [
+    "learning-by-doing"
+   ]
   },
   {
    "id": "play-game",
@@ -1386,7 +1404,10 @@
    "type": "idea",
    "parent": "creativeengagers",
    "src": "Alter mind map",
-   "text": "The difference between innovation and improvement\n\nthe story of innovation"
+   "text": "The difference between innovation and improvement\n\nthe story of innovation",
+   "links": [
+    "failure-is-the-model"
+   ]
   },
   {
    "id": "makesense-transform-an-experience",
@@ -1545,7 +1566,8 @@
    "type": "idea",
    "parent": "technology",
    "links": [
-    "physical-and-digital"
+    "physical-and-digital",
+    "physi-digi-liminal"
    ],
    "src": "Alter mind map",
    "text": "A smooth move between the physical and the digital, in both directions.",
@@ -3397,7 +3419,8 @@
     "martin-buber-i-and-thou",
     "winnicott-playing-and-reality",
     "the-in-between",
-    "dealing-with-the-in-between"
+    "dealing-with-the-in-between",
+    "the-encounter-itself"
    ]
   },
   {
@@ -3553,7 +3576,8 @@
    "text": "When does an artificial object become an Entity, and potentially an Other?",
    "links": [
     "the-space-between",
-    "humanrecentered"
+    "humanrecentered",
+    "everyone-a-ceo"
    ]
   },
   {
@@ -3806,7 +3830,8 @@
    "text": "Our work environment shapes our everyday experience, productivity and well-being. mondayMakers is the makers team at monday.com: a team of multi-talented, multi-skilled creators who turn workspaces into dynamic, human-centred environments that foster creativity, focus and collaboration. We blend the physical and digital realms to create smart-office devices that translate company culture into real-life experiences…",
    "links": [
     "work-environment",
-    "inspire-build-tweak-invent"
+    "inspire-build-tweak-invent",
+    "live-lab"
    ],
    "by": "Saron Paz",
    "year": "2024–2026",
@@ -4360,7 +4385,8 @@
    "place": "Dana Halevy",
    "img": "https://saronpaz.com/images/leapoffaith/001.webp",
    "links": [
-    "human-and-machine"
+    "human-and-machine",
+    "the-itch"
    ]
   },
   {
@@ -4657,7 +4683,10 @@
    "by": "Saron Paz",
    "url": "https://saronpaz.com/portfolio/two-works-one-thought/",
    "year": "2026",
-   "place": "Facebook"
+   "place": "Facebook",
+   "links": [
+    "posts"
+   ]
   },
   {
    "id": "w-userfriendly",
@@ -4672,6 +4701,574 @@
    "img": "https://saronpaz.com/images/userfriendly/thumb.webp",
    "links": [
     "human-and-machine"
+   ]
+  },
+  {
+   "id": "posts",
+   "title": "From the posts",
+   "type": "idea",
+   "parent": "creativeengagers",
+   "text": "Ideas I keep working out in public: English posts on LinkedIn and Hebrew posts on Facebook. Each post here is cut down to its main thought and tied to the rest of the map. New posts get added as they come.",
+   "links": [
+    "notes",
+    "w-two-works-one-thought"
+   ]
+  },
+  {
+   "id": "psychological-safety",
+   "title": "Amy Edmondson / Google: psychological safety",
+   "type": "source",
+   "parent": "sources",
+   "text": "Google studied 180 teams and found that feeling safe to try and fail was the strongest predictor of team innovation. Amy Edmondson at Harvard found the same: the best teams didn't make fewer mistakes, they felt safe enough to bring them up.",
+   "url": "https://en.wikipedia.org/wiki/Psychological_safety"
+  },
+  {
+   "id": "peter-principle",
+   "title": "The Peter Principle",
+   "type": "source",
+   "parent": "sources",
+   "text": "People get promoted until they reach a level they are no longer good at. Managing is rarer than we assume, and it is about to become everyone's job.",
+   "url": "https://en.wikipedia.org/wiki/Peter_principle"
+  },
+  {
+   "id": "moravec-paradox",
+   "title": "Moravec's paradox",
+   "type": "source",
+   "parent": "sources",
+   "text": "What is hard for people (logic, calculation) is easy for machines, and what is easy for people (sensing, moving, touching) is hard for machines.",
+   "url": "https://en.wikipedia.org/wiki/Moravec%27s_paradox"
+  },
+  {
+   "id": "newtons-third-law",
+   "title": "Newton's third law",
+   "type": "source",
+   "parent": "sources",
+   "text": "Every action has an equal and opposite reaction. We are still wired to get excited when we push the world and the world pushes back.",
+   "url": "https://en.wikipedia.org/wiki/Newton%27s_laws_of_motion"
+  },
+  {
+   "id": "live-lab",
+   "title": "Live lab",
+   "type": "idea",
+   "parent": "posts",
+   "draft": true,
+   "text": "A company that builds tools for how people work, and is also the place where those tools are tried on itself, is a live lab: product team and test subject at once. People who work inside one get used to change, test, try again and let go of what failed. When a wave like AI arrives, they are not scrambling to adapt. They have been adapting the whole time.",
+   "links": [
+    "w-mondaymakers",
+    "work-environment",
+    "innovation",
+    "psychological-safety",
+    "experiments"
+   ]
+  },
+  {
+   "id": "failure-is-the-model",
+   "title": "Failure is the model",
+   "type": "idea",
+   "parent": "posts",
+   "draft": true,
+   "text": "Innovation is mostly failure, and nobody advertises that. Many projects, all of them real, not all of them successful: that is not a side effect, it is the method. Failing fast is a skill you practice, not an accident you survive.",
+   "links": [
+    "live-lab",
+    "psychological-safety",
+    "innovation",
+    "creating-a-valid-scientific-experiment"
+   ]
+  },
+  {
+   "id": "change-the-variable",
+   "title": "Change the variable",
+   "type": "idea",
+   "parent": "posts",
+   "draft": true,
+   "text": "A need to see what happens if you change one thing. Any thing. Not following the recipe, not repeating the meeting format, not copying the process. Most organizations see this as a problem. Given a lab and permission to go wild, it becomes a job description.",
+   "links": [
+    "experiments",
+    "order-and-chaos",
+    "w-mondaymakers",
+    "multipotentialites",
+    "tinkering"
+   ]
+  },
+  {
+   "id": "senses-as-advantage",
+   "title": "The senses are our advantage",
+   "type": "idea",
+   "parent": "posts",
+   "draft": true,
+   "text": "In the digital realm we will mostly be consumers, because AI will soon be better there at almost everything; it is like meeting a fish in the water with goggles and a snorkel. Our edge, for now, is the body: senses, the ability to make sense of what they bring in, and voice and touch to act. People who master these creatively (tasting wine, composing a smell, throwing a pot) become more valuable, not less. So: as many raw physical, sensory experiences as possible, as early as possible.",
+   "links": [
+    "senses-and-sensors",
+    "moravec-paradox",
+    "embodied-knowledge",
+    "mind-body-mind",
+    "haptic-feedback"
+   ]
+  },
+  {
+   "id": "jack-of-all-trades",
+   "title": "Jack of all trades, finally",
+   "type": "idea",
+   "parent": "posts",
+   "draft": true,
+   "text": "'Jack of all trades, master of none' was meant as an insult. With AI to fill in the parts you never mastered, knowing a little about many crafts becomes a strength: the more skills you know, the more you can combine, and the better you can check whether a vision makes sense. Music, structure, 3D modelling, a potter's wheel, electronics. Then mix them: 3D-print a mould for clay, play music with circuits, grow structures from code.",
+   "links": [
+    "multipotentialites",
+    "people-from-different-disciplines",
+    "designtinkering",
+    "makers-movement"
+   ]
+  },
+  {
+   "id": "learning-by-doing",
+   "title": "Self-reliance: knowing how by doing",
+   "type": "idea",
+   "parent": "posts",
+   "draft": true,
+   "text": "Many institutions, schools included, will struggle to keep up with AI, so lifelong self-learning becomes a core skill. Knowledge you can learn from a source; know-how you learn only from doing. Doing makes you fail, unlearn and relearn, and makes you question the knowledge earlier generations laid down, the same knowledge AI leans on almost entirely. Less teacher, more mentor: the old master and apprentice.",
+   "links": [
+    "know-how",
+    "apprentice",
+    "schools",
+    "tinkering",
+    "seymour-papert-constructionism"
+   ]
+  },
+  {
+   "id": "projects-build-judgment",
+   "title": "Projects build judgment",
+   "type": "idea",
+   "parent": "posts",
+   "draft": true,
+   "text": "AI lets one person do much more, so someone has to hold the vision and keep the whole thing on track. That is project management, and it is rarer than it should be. You don't teach it, you let people run their own projects: small at first, then larger, with tighter limits. Research, plan, prototype, test, iterate. The loop builds what AI can't shortcut: knowing when something works, and the stamina to keep going when it doesn't.",
+   "links": [
+    "peter-principle",
+    "play-game",
+    "maker-movement",
+    "inspire-build-tweak-invent"
+   ]
+  },
+  {
+   "id": "physi-digi-liminal",
+   "title": "The PhysiDigi liminal space",
+   "type": "idea",
+   "parent": "posts",
+   "draft": true,
+   "text": "Most of the interesting innovation of the coming years will live between the physical and the digital and keep moving between them: 3D modelling and printing, VR and AR, sensors and microcontrollers, robots. It goes both ways. The physical moves the digital (a gesture becomes a brush stroke, live sensor data drives a work) and the digital takes physical form (3D printing, a video game played with real drones). Being at ease moving between the two realms is a real advantage over other people and over AI alike.",
+   "links": [
+    "physi-digi",
+    "physical-and-digital",
+    "liminal-states",
+    "newtons-third-law",
+    "w-actionpainter",
+    "w-spacedout",
+    "makers-movement"
+   ]
+  },
+  {
+   "id": "makers-time-to-shine",
+   "title": "The makers community",
+   "type": "idea",
+   "parent": "posts",
+   "draft": true,
+   "text": "A small, unusual community of people who could live comfortably inside technology and choose to be playful, positive, hands-on and open to anyone with the will to join. This is the time for makers, and for makers who don't know yet that they are makers, to shine.",
+   "links": [
+    "makers-movement",
+    "maker-movement",
+    "makers",
+    "w-jerusalem-mini-maker-faire",
+    "w-makelab-global-network"
+   ]
+  },
+  {
+   "id": "everyone-a-ceo",
+   "title": "Everyone is about to manage a crew",
+   "type": "idea",
+   "parent": "posts",
+   "draft": true,
+   "text": "AI note-takers already ask to be let into meetings. Soon each of us will walk around with a crew of agents, the CEO of a small personal company. That makes managing, and managing two-way relationships with AI and robotic counterparts, a basic life skill. After the era of tools and the era of connected objects comes an era of entities.",
+   "links": [
+    "entities",
+    "entities-not-tools",
+    "computer-to-entity",
+    "peter-principle",
+    "w-userfriendly",
+    "q-new-employee"
+   ]
+  },
+  {
+   "id": "robots-as-mirrors",
+   "title": "Robots as mirrors",
+   "type": "idea",
+   "parent": "posts",
+   "draft": true,
+   "text": "For anyone who grew up in the 80s, the future comes shaped like a humanoid robot. Not because it is efficient, but because it holds a big enough mirror up to us. We are surrounded by technology that watches us one way; we lack chances for a mutual gaze, the kind through which people learn, understand and grow up with each other. Robots raise the questions of what makes us human, where identity lives, and what the core of self-awareness is.",
+   "links": [
+    "humanrecentered",
+    "w-doppelganger",
+    "animatronics",
+    "w-backoffice",
+    "the-mirror",
+    "alter-ego"
+   ]
+  },
+  {
+   "id": "qualified-not-quantified",
+   "title": "Qualified, not quantified",
+   "type": "idea",
+   "parent": "posts",
+   "draft": true,
+   "text": "Data has become too cheap to collect. We rarely stop to ask what human value it holds and what it can teach us about ourselves. Qualified Self asks to re-evaluate data: where it comes from, how it is processed, what it concludes. Example: an experiment that measured meetings (who talks how much, interruptions, mood over time) and sent participants an anonymous infographic, to see whether the numbers match how the meeting felt. The hard part is the story that lets people connect raw data to their own experience.",
+   "links": [
+    "qualifiedself",
+    "measuring-relationships",
+    "data-and-consciousness",
+    "feedback-loop",
+    "work-environment"
+   ]
+  },
+  {
+   "id": "devices-tell-stories",
+   "title": "Devices that tell stories",
+   "type": "idea",
+   "parent": "posts",
+   "draft": true,
+   "text": "Health and wellness devices try to turn our values into habits and let us follow our progress through stories, so we connect to it emotionally and can share it, like hunting stories around the tribal fire. The hard part is keeping us invested and helping us see our values through numbers. The best sensing devices give us another view of the most overlooked experiences: an EEG headband that turns focus into rain or wind sounds, a breath sensor that reads metabolism.",
+   "links": [
+    "iot",
+    "qualifiedself-2",
+    "wellbeing",
+    "story",
+    "self-awareness"
+   ]
+  },
+  {
+   "id": "undoing-the-notion-of-work",
+   "title": "Undoing the notion of work",
+   "type": "idea",
+   "parent": "posts",
+   "draft": true,
+   "text": "Friends ask which of the things I do count as 'work'. Experiments I run in public leak into private life and family, because home is the most honest and critical audience, and because experiences, which sit at the heart of what I do, are like water: they seep down and spill over into life outside academia, the museum and the other arenas. Documented creative wanderings say what I believe about life more precisely than anything else: giving access to senses, materials and skills, and the joy of tying together the frayed ends of the world.",
+   "links": [
+    "private-and-public",
+    "experience",
+    "work-environment",
+    "w-two-works-one-thought"
+   ]
+  },
+  {
+   "id": "the-itch",
+   "title": "The itch",
+   "type": "idea",
+   "parent": "posts",
+   "draft": true,
+   "text": "A tattoo of a perfect circle drawn freehand, which can never come out perfect, and a ring with its diamond fully hidden under gold. Both come from the same itch: making experiences that stir something between me and others, and between them and themselves. Experiences that make you stop and wonder, burn in a question, tattoo a memory, connect people, start a conversation, or give at least one moment of grace.",
+   "links": [
+    "w-leapoffaith",
+    "w-two-works-one-thought",
+    "experience",
+    "creative-engagement"
+   ]
+  },
+  {
+   "id": "stories-are-what-we-keep",
+   "title": "Stories are what we keep",
+   "type": "idea",
+   "parent": "posts",
+   "draft": true,
+   "text": "An experience is a moment, a run of sensory input over time. The stories we form from it, with a beginning, middle and end, are the memory we carry, share and build our identity from, and they shape how we act afterwards. In a time when the stories around us get simpler, flatter and more polarized than ever, it matters to bring back experience and story, which give the breadth and depth we all need.",
+   "links": [
+    "story",
+    "memory",
+    "past-the-after-story",
+    "daniel-kahneman-memory-experience",
+    "w-storystore",
+    "w-piece-de-resistance",
+    "w-zumu-artists-lab"
+   ]
+  },
+  {
+   "id": "the-encounter-itself",
+   "title": "The encounter itself",
+   "type": "idea",
+   "parent": "posts",
+   "draft": true,
+   "text": "What draws me in an encounter is not (only) the people in it but (mostly) the encounter itself: Buber's Das Zwischen, the space of the relationship, the in-between. Until now our most meaningful encounters were with other humans. In the coming years a large part of them will be with AI entities that take on strange and changing forms, entities that can reflect on themselves, voice opinions and will, and soon have a body in space. From InterCourse (plates as a stage for meeting, 2006) to DoppelGänger (a distorting robot mirror, 2017): twenty years on the same axis.",
+   "links": [
+    "the-space-between",
+    "martin-buber-i-and-thou",
+    "w-intercourse",
+    "w-doppelganger",
+    "entities",
+    "the-relationship-is-the-unit"
+   ]
+  },
+  {
+   "id": "q-innovation-failure",
+   "title": "Innovation is 90% failure",
+   "type": "quote",
+   "parent": "quotes",
+   "by": "Saron Paz",
+   "year": "2026",
+   "text": "Innovation is 90% failure. Nobody advertises that.",
+   "links": [
+    "failure-is-the-model"
+   ]
+  },
+  {
+   "id": "q-fired-twice",
+   "title": "I've been fired. Twice.",
+   "type": "quote",
+   "parent": "quotes",
+   "by": "Saron Paz",
+   "year": "2026",
+   "text": "I've been fired. Twice. Both times for roughly the same reason. I kept making things that weren't in my job description.",
+   "links": [
+    "change-the-variable"
+   ]
+  },
+  {
+   "id": "q-fish-snorkel",
+   "title": "A fish with a snorkel",
+   "type": "quote",
+   "parent": "quotes",
+   "by": "Saron Paz",
+   "year": "2026",
+   "text": "In the digital realm we can only be consumers... It's like encountering a fish in the water with goggles and a snorkel.",
+   "links": [
+    "senses-as-advantage"
+   ]
+  },
+  {
+   "id": "p-li-live-lab",
+   "title": "Innovation is 90% failure (LinkedIn)",
+   "type": "note",
+   "parent": "posts",
+   "by": "Saron Paz",
+   "year": "2026",
+   "place": "LinkedIn",
+   "url": "https://www.linkedin.com/in/saron-paz-1246b012/recent-activity/shares/",
+   "text": "mondayMakers as a live lab inside a company that is both product team and test subject; failure as the model; psychological safety.",
+   "links": [
+    "live-lab",
+    "failure-is-the-model"
+   ]
+  },
+  {
+   "id": "p-li-fired-twice",
+   "title": "I've been fired. Twice. (LinkedIn)",
+   "type": "note",
+   "parent": "posts",
+   "by": "Saron Paz",
+   "year": "2026",
+   "place": "LinkedIn",
+   "url": "https://www.linkedin.com/in/saron-paz-1246b012/recent-activity/shares/",
+   "text": "Opening of a series on why every company needs a maker studio: a need to change the variable turned into a job.",
+   "links": [
+    "change-the-variable",
+    "w-mondaymakers"
+   ]
+  },
+  {
+   "id": "p-li-kids-ai-1",
+   "title": "How to prepare our kids for the AI era #1: Sensual experiences (LinkedIn)",
+   "type": "note",
+   "parent": "posts",
+   "by": "Saron Paz",
+   "year": "2026",
+   "place": "LinkedIn",
+   "url": "https://www.linkedin.com/in/saron-paz-1246b012/recent-activity/shares/",
+   "text": "Senses and the body as the human edge after AI.",
+   "links": [
+    "senses-as-advantage"
+   ]
+  },
+  {
+   "id": "p-li-kids-ai-2",
+   "title": "How to prepare our kids for the AI era #2: Multi potentialities (LinkedIn)",
+   "type": "note",
+   "parent": "posts",
+   "by": "Saron Paz",
+   "year": "2026",
+   "place": "LinkedIn",
+   "url": "https://www.linkedin.com/in/saron-paz-1246b012/recent-activity/shares/",
+   "text": "Many skills, combined, instead of one mastered.",
+   "links": [
+    "jack-of-all-trades"
+   ]
+  },
+  {
+   "id": "p-li-kids-ai-3",
+   "title": "How to prepare our kids for the AI era #3: Self reliance (LinkedIn)",
+   "type": "note",
+   "parent": "posts",
+   "by": "Saron Paz",
+   "year": "2026",
+   "place": "LinkedIn",
+   "url": "https://www.linkedin.com/in/saron-paz-1246b012/recent-activity/shares/",
+   "text": "Self-learning and know-how by doing; mentor and apprentice.",
+   "links": [
+    "learning-by-doing"
+   ]
+  },
+  {
+   "id": "p-li-kids-ai-4",
+   "title": "How to prepare our kids for the AI era #4: Project based learning (LinkedIn)",
+   "type": "note",
+   "parent": "posts",
+   "by": "Saron Paz",
+   "year": "2026",
+   "place": "LinkedIn",
+   "url": "https://www.linkedin.com/in/saron-paz-1246b012/recent-activity/shares/",
+   "text": "Running projects builds the judgment to lead an AI-augmented crew.",
+   "links": [
+    "projects-build-judgment"
+   ]
+  },
+  {
+   "id": "p-li-kids-ai-5",
+   "title": "How to prepare our kids for the AI era #5: The PhysiDigi liminal space (LinkedIn)",
+   "type": "note",
+   "parent": "posts",
+   "by": "Saron Paz",
+   "year": "2026",
+   "place": "LinkedIn",
+   "url": "https://www.linkedin.com/in/saron-paz-1246b012/recent-activity/shares/",
+   "text": "Innovation between the physical and the digital; the makers community.",
+   "links": [
+    "physi-digi-liminal",
+    "makers-time-to-shine"
+   ]
+  },
+  {
+   "id": "p-li-lifelong-learning",
+   "title": "Life Long Learning (LinkedIn)",
+   "type": "note",
+   "parent": "posts",
+   "by": "Saron Paz",
+   "year": "2026",
+   "place": "LinkedIn",
+   "url": "https://www.linkedin.com/in/saron-paz-1246b012/recent-activity/shares/",
+   "text": "IoT health and wellness devices as storytellers.",
+   "links": [
+    "devices-tell-stories"
+   ]
+  },
+  {
+   "id": "p-li-human-recentered",
+   "title": "Human Re-Centered (LinkedIn)",
+   "type": "note",
+   "parent": "posts",
+   "by": "Saron Paz",
+   "year": "2025",
+   "place": "LinkedIn",
+   "url": "https://www.linkedin.com/in/saron-paz-1246b012/recent-activity/shares/",
+   "text": "Robots as mirrors: DoppelGänger, animatronics workshops, the BackOffice robot.",
+   "links": [
+    "robots-as-mirrors",
+    "humanrecentered"
+   ]
+  },
+  {
+   "id": "p-li-feedback-loops",
+   "title": "Feedback loops (LinkedIn)",
+   "type": "note",
+   "parent": "posts",
+   "by": "Saron Paz",
+   "year": "2025",
+   "place": "LinkedIn",
+   "url": "https://www.linkedin.com/in/saron-paz-1246b012/recent-activity/shares/",
+   "text": "Qualified Self: measuring meetings, and a focus timer as a social device.",
+   "links": [
+    "qualified-not-quantified",
+    "qualifiedself"
+   ]
+  },
+  {
+   "id": "p-li-give-take",
+   "title": "The Give&Take (LinkedIn)",
+   "type": "note",
+   "parent": "posts",
+   "by": "Saron Paz",
+   "year": "2025",
+   "place": "LinkedIn",
+   "url": "https://www.linkedin.com/in/saron-paz-1246b012/recent-activity/shares/",
+   "text": "PhysiDigi goes both ways: ActionPainter, sliders, SpacedOut.",
+   "links": [
+    "physi-digi-liminal"
+   ]
+  },
+  {
+   "id": "p-li-ai-buddy",
+   "title": "The AI buddy system! (LinkedIn)",
+   "type": "note",
+   "parent": "posts",
+   "by": "Saron Paz",
+   "year": "2025",
+   "place": "LinkedIn",
+   "url": "https://www.linkedin.com/in/saron-paz-1246b012/recent-activity/shares/",
+   "text": "Everyone becomes a manager of AI agents; the era of entities.",
+   "links": [
+    "everyone-a-ceo"
+   ]
+  },
+  {
+   "id": "p-fb-undoing-work",
+   "title": "Undoing the notion of work (Facebook, Hebrew)",
+   "type": "note",
+   "parent": "posts",
+   "by": "Saron Paz",
+   "year": "2026",
+   "place": "Facebook",
+   "url": "https://www.facebook.com/saron.paz/posts/pfbid0suBBQYPNRq6UWqK56TA79gxrqh8coYK9JYPHhE9b3m5SFBuRJcbcHXtyeSBTPc6Tl",
+   "text": "Which of the things I do counts as work.",
+   "links": [
+    "undoing-the-notion-of-work"
+   ]
+  },
+  {
+   "id": "p-fb-two-works-1",
+   "title": "Two Works, One Thought #1 (Facebook, Hebrew)",
+   "type": "note",
+   "parent": "posts",
+   "by": "Saron Paz",
+   "year": "2026",
+   "place": "Facebook",
+   "url": "https://saronpaz.com/portfolio/two-works-one-thought/",
+   "text": "A freehand perfect circle tattoo and the LeapOfFaith ring.",
+   "links": [
+    "the-itch",
+    "w-two-works-one-thought"
+   ]
+  },
+  {
+   "id": "p-fb-two-works-2",
+   "title": "Two Works, One Thought #2 (Facebook, Hebrew)",
+   "type": "note",
+   "parent": "posts",
+   "by": "Saron Paz",
+   "year": "2026",
+   "place": "Facebook",
+   "url": "https://www.facebook.com/saron.paz/posts/pfbid0342qNosiUYtkxiy7Q72ENBTzrGybAJstMyesyuvzDMxL75PYC7j5FtS4FK1MRbxc3l",
+   "text": "StoryStore (Eindhoven 2007) and PièceDeRésistance (Amsterdam 2011), recalled in Lod.",
+   "links": [
+    "stories-are-what-we-keep",
+    "w-two-works-one-thought"
+   ]
+  },
+  {
+   "id": "p-fb-two-works-3",
+   "title": "Two Works, One Thought #3 (Facebook, Hebrew)",
+   "type": "note",
+   "parent": "posts",
+   "by": "Saron Paz",
+   "year": "2026",
+   "place": "Facebook",
+   "url": "https://www.facebook.com/saron.paz/posts/pfbid02P1nNLC6esrdcVnGHaXu9XhyGTV4TcH7vPwpyTCQ2hWW9rLNMJ3rBTPeRhHagWnCFl",
+   "text": "InterCourse (2006) and DoppelGänger (2017): the encounter itself.",
+   "links": [
+    "the-encounter-itself",
+    "w-two-works-one-thought"
    ]
   }
  ]
