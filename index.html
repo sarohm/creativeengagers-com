@@ -79,6 +79,7 @@ form textarea{min-height:96px;resize:vertical}
 .agree{display:flex!important;gap:10px;align-items:flex-start;font-weight:400!important}
 #out,#jout{grid-column:1/-1;display:none;gap:8px}
 #out.on,#jout.on{display:grid}
+.body{white-space:pre-line}
 pre{overflow-x:auto;margin:0;background:var(--card);border-inline-start:6px solid var(--ink);padding:16px;font:19px/1.3 VT323,monospace;white-space:pre-wrap}
 .grow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:24px 48px;padding:clamp(28px,4vw,56px) max(16px,4vw);border-bottom:2px solid var(--ink)}
 .grow ol{margin:0;padding-inline-start:20px}
@@ -235,7 +236,7 @@ function render(dir){
   room.innerHTML=`<p class="kind">[${esc(TYPES[n.type]||"")}]${n.year?" · "+esc(n.year):""}${n.by?" · "+esc(n.by):""}${n.draft?" · draft":""}</p>
     <h2>${esc(n.title)}</h2>
     ${n.img?`<img src="${esc(n.img)}" alt="${esc(n.title)}">`:""}
-    ${q?`<blockquote>${esc(q[1])}</blockquote><p>${esc(q[2])}</p>`:n.text?`<p>${esc(n.text)}</p>`:n.type==="person"?`<p>From the people Saron lists on saronpaz.com. Their projects can join this space as works.</p>`:`<p>No words here yet. A branch of the Alter mind map, waiting to be written.</p>`}
+    ${q?`<blockquote>${esc(q[1])}</blockquote><p>${esc(q[2])}</p>`:n.text?`<p class="body">${esc(n.text)}</p>`:n.type==="person"?`<p>From the people Saron lists on saronpaz.com. Their projects can join this space as works.</p>`:`<p>No words here yet. A branch of the Alter mind map, waiting to be written.</p>`}
     ${why?`<p class="small" style="color:inherit;opacity:.85">Why you came here: ${esc(why)}</p>`:""}
     ${n.url?`<a href="${esc(n.url)}">${n.type==="person"?"Visit their site":"See the work"} ↗</a>`:""}
     ${ex.pages>1?`<button class="more" id="more">Other paths (${ex.total-ex.list.length} more)</button>`:""}`;
