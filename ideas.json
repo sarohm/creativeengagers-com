@@ -2207,7 +2207,9 @@
    "parent": "works",
    "text": "A group of robots mirrors each visitor, every robot with its own way of moving: a loop of human and machine, physical and virtual, scripted and improvised.",
    "links": [
-    "w-piece-de-resistance"
+    "w-piece-de-resistance",
+    "entities-not-tools",
+    "entities"
    ],
    "by": "Saron Paz",
    "year": "2017",
@@ -2951,6 +2953,659 @@
     "experience",
     "experiments",
     "innovation"
+   ]
+  },
+  {
+   "id": "we-make-the-entities",
+   "title": "We make the entities",
+   "type": "quote",
+   "parent": "quotes",
+   "text": "We make the entities. The entities, in turn, change us. (Saron Paz)",
+   "links": [
+    "entities-relations-making"
+   ]
+  },
+  {
+   "id": "entities-relations-making",
+   "title": "Entities, relations, making",
+   "type": "idea",
+   "parent": "creativeengagers",
+   "text": "Where the PhD stands now. I research the space between a person and an artificial entity: where experience and consciousness meet, and where the relationship is formed. The research happens through workshops and interactive installations in which people build entities, create with them and play with them.",
+   "links": [
+    "alter",
+    "humanrecentered",
+    "designtinkering"
+   ]
+  },
+  {
+   "id": "research-components",
+   "title": "The research, part by part",
+   "type": "note",
+   "parent": "entities-relations-making",
+   "text": "Object of research: the in-between space of a person and an entity, in Buber's sense. The place where experience becomes consciousness. The unit studied is the relationship, not the person and not the machine.\n\nThe action: making and play. Building, creating and playing with an entity, including play as part of a development process.\n\nMethod: anthropological and design tools. Workshops and interactive installations in different human spaces are the main way of gathering data.\n\nField: maker culture, building projects and creating with technology.\n\nThe researcher's stance: a mirror and its reflection. The researcher builds entities, also watches himself, and puts things into words through practices of research and action.",
+   "links": [
+    "the-in-between",
+    "martin-buber-i-and-thou",
+    "maker-movement"
+   ]
+  },
+  {
+   "id": "entities-and-creative-engagers",
+   "title": "Entities and Creative Engagers",
+   "type": "note",
+   "parent": "entities-relations-making",
+   "text": "The entities and the relationships are the thesis. Creative Engagers are the participants and the practice through which the research is done.",
+   "links": [
+    "creativeengagers",
+    "creative-engagement"
+   ]
+  },
+  {
+   "id": "core-ideas",
+   "title": "Six core ideas",
+   "type": "idea",
+   "parent": "entities-relations-making",
+   "text": "The core of the research. They keep this wording even where it does not match what is usual in the field. Winnicott, T.A.Z., flow and play already appear on the Alter map from years ago: this is the continuation of a long line of thought, not an add-on."
+  },
+  {
+   "id": "experience-and-consciousness",
+   "title": "Experience and consciousness",
+   "type": "idea",
+   "parent": "core-ideas",
+   "text": "The sensory, bodily experience of meeting an entity is the raw material. The consciousness of the relationship is built from it.",
+   "links": [
+    "antonio-damasio",
+    "experience",
+    "consciousness",
+    "data-and-consciousness"
+   ]
+  },
+  {
+   "id": "the-space-between",
+   "title": "The space between",
+   "type": "idea",
+   "parent": "core-ideas",
+   "text": "What is studied is what happens between the person and the entity, not either of them alone. When does the relation move from I-It to I-Thou?",
+   "links": [
+    "martin-buber-i-and-thou",
+    "winnicott-playing-and-reality",
+    "the-in-between",
+    "dealing-with-the-in-between"
+   ]
+  },
+  {
+   "id": "a-new-kind-of-flow",
+   "title": "A new kind of flow",
+   "type": "idea",
+   "parent": "core-ideas",
+   "text": "Creating together with an entity produces a flow not yet described: not a person facing material, but a person with a partner who responds.",
+   "links": [
+    "csikszentmihalyi-optimal-experience",
+    "creative"
+   ]
+  },
+  {
+   "id": "temporary-autonomous-zone",
+   "title": "Temporary autonomous zone",
+   "type": "idea",
+   "parent": "core-ideas",
+   "text": "The workshops and installations are free spaces, protected from the pressure to produce, for building, creating and playing.",
+   "links": [
+    "hakim-bey-t-a-z",
+    "research-sites"
+   ]
+  },
+  {
+   "id": "play-as-a-way-of-knowing",
+   "title": "Play as a way of knowing",
+   "type": "idea",
+   "parent": "core-ideas",
+   "text": "Play is a way of knowing, not a break from work. It is part of the development process itself.",
+   "links": [
+    "winnicott-playing-and-reality",
+    "resnick-lifelong-kindergarten",
+    "play-game"
+   ]
+  },
+  {
+   "id": "the-phd-as-collaboration",
+   "title": "The PhD as a collaboration",
+   "type": "idea",
+   "parent": "core-ideas",
+   "text": "The PhD itself is written, researched and built in collaboration between a person and an AI. The process is documented and studied as part of the data, like the OneLiner case. The mirror stance: the researcher inside what he studies.",
+   "links": [
+    "w-oneliner",
+    "human-and-machine",
+    "the-mirror"
+   ]
+  },
+  {
+   "id": "research-sites",
+   "title": "Research sites",
+   "type": "idea",
+   "parent": "entities-relations-making",
+   "text": "Workshops and interactive installations are the main research method and the source of data. Each is a temporary autonomous zone in which people build entities, create and play with them. First come workshops for adults in design and maker learning settings; the installations widen the research to more spaces, including the world of work, where play enters the development process.",
+   "links": [
+    "temporary-autonomous-zone"
+   ]
+  },
+  {
+   "id": "building-workshops",
+   "title": "Building workshops",
+   "type": "idea",
+   "parent": "research-sites",
+   "text": "Participants build a physical entity in three stages: expression, character, creative collaboration. Several meetings, a relationship that develops over time.",
+   "links": [
+    "entity-building-workshop",
+    "makers"
+   ]
+  },
+  {
+   "id": "interactive-installations",
+   "title": "Interactive installations",
+   "type": "idea",
+   "parent": "research-sites",
+   "text": "An audience meets an entity in a shared space, without preparation. A first encounter, with a wide range of people, in cultural, public and organisational spaces.",
+   "links": [
+    "public-sphere",
+    "experience"
+   ]
+  },
+  {
+   "id": "research-tool",
+   "title": "The entity as co-ethnographer",
+   "type": "idea",
+   "parent": "entities-relations-making",
+   "text": "The entity itself is the research tool. It extends Giaccardi's things as co-ethnographers: the entity does not only collect data, it also talks about it with the person. Inspired by QualifiedSelf: information gathered from inside the experience, neither only quantitative nor only qualitative.",
+   "links": [
+    "elisa-giaccardi-things-as-co-ethnographers",
+    "qualifiedself",
+    "from-quantified-to-qualified"
+   ]
+  },
+  {
+   "id": "layer-traces",
+   "title": "Traces",
+   "type": "idea",
+   "parent": "research-tool",
+   "text": "Touch, closeness, duration, hesitation, return. Changes in language: from \"the device did\" to \"it knows\". Gathered by sensors and the entity's action log.",
+   "links": [
+    "senses-and-sensors"
+   ]
+  },
+  {
+   "id": "layer-feeling",
+   "title": "Feeling",
+   "type": "idea",
+   "parent": "research-tool",
+   "text": "What was felt in the moment itself, before it became words. A conversation the entity starts about a moment from the traces, in the micro-phenomenology method. This layer also catches moments of flow and play, and the moments the relation moves from I-It to I-Thou.",
+   "links": [
+    "claire-petitmengin-micro-phenomenology",
+    "phenomenology",
+    "a-new-kind-of-flow"
+   ]
+  },
+  {
+   "id": "layer-meaning",
+   "title": "Meaning",
+   "type": "idea",
+   "parent": "research-tool",
+   "text": "What it means to the person. A shared interpretation by the person and the entity at the end of each meeting.",
+   "links": [
+    "observation-and-interpretation"
+   ]
+  },
+  {
+   "id": "analysis-and-output",
+   "title": "Analysis and output",
+   "type": "note",
+   "parent": "research-tool",
+   "text": "Analysis: Quantitative Ethnography. Conversations and traces are coded for curiosity, agency, psychological safety and shared experimentation, and Epistemic Network Analysis maps how they connect over time. The result is a map of a changing relationship, not an average and not a quote.\n\nOutput: the map becomes a physical object (data physicalization) that the participant receives.",
+   "links": [
+    "david-williamson-shaffer-quantitative-ethnography",
+    "qualifiedself"
+   ]
+  },
+  {
+   "id": "the-mirror",
+   "title": "The mirror",
+   "type": "idea",
+   "parent": "research-tool",
+   "text": "The same tool is turned on the researcher, facing the entities he builds. This is autoethnography (first-person research).",
+   "links": [
+    "desjardins-and-ball-first-person-research",
+    "self-awareness",
+    "alter-ego"
+   ]
+  },
+  {
+   "id": "entities",
+   "title": "Entities",
+   "type": "idea",
+   "parent": "entities-relations-making",
+   "text": "When does an artificial object become an Entity, and potentially an Other?",
+   "links": [
+    "the-space-between",
+    "humanrecentered"
+   ]
+  },
+  {
+   "id": "computer-to-entity",
+   "title": "Computer, tool, interface, agent, entity",
+   "type": "idea",
+   "parent": "entities",
+   "text": "The continuum: Computer → Tool → Interface → Agent → Entity.",
+   "links": [
+    "human-and-machine"
+   ]
+  },
+  {
+   "id": "entities-not-tools",
+   "title": "Entities, not tools",
+   "type": "idea",
+   "parent": "entities",
+   "text": "Hebrew has no neutral gender, so a speaker gives a system a gender without noticing.",
+   "links": [
+    "w-doppelganger"
+   ]
+  },
+  {
+   "id": "variables-of-an-entity",
+   "title": "Variables of an entity",
+   "type": "idea",
+   "parent": "entities",
+   "text": "Embodiment · Perception · Memory · Agency · Expression · Vulnerability · Reciprocity · Time",
+   "links": [
+    "animatronics"
+   ]
+  },
+  {
+   "id": "the-relationship-is-the-unit",
+   "title": "The relationship is the unit",
+   "type": "idea",
+   "parent": "entities",
+   "text": "The unit of research is the relationship, not the person and not the AI. Buber's \"between\" as the space of the relationship between person and entity.",
+   "links": [
+    "martin-buber-i-and-thou",
+    "the-space-between"
+   ]
+  },
+  {
+   "id": "inspire-build-tweak-invent",
+   "title": "Inspire · Build · Tweak · Invent",
+   "type": "idea",
+   "parent": "designtinkering",
+   "text": "Tweak above all: most of the work is there, and almost no organisation gives it time.",
+   "links": [
+    "tinkering",
+    "makers"
+   ]
+  },
+  {
+   "id": "for-me-with-me-by-me",
+   "title": "FOR ME / WITH ME / BY ME",
+   "type": "idea",
+   "parent": "designtinkering",
+   "text": "Making as a research variable, not only a way of working.",
+   "links": [
+    "active",
+    "passive",
+    "creative"
+   ]
+  },
+  {
+   "id": "three-tendencies",
+   "title": "Three tendencies",
+   "type": "idea",
+   "parent": "designtinkering",
+   "text": "Globe Explorers · Garage Inventors · Mad Scientists. A hypothesis, in progress.",
+   "links": [
+    "open-questions"
+   ],
+   "status": "in progress"
+  },
+  {
+   "id": "creative-engagement",
+   "title": "Creative Engagement",
+   "type": "idea",
+   "parent": "creativeengagers",
+   "text": "Creative Engagers are the people; Creative Engagement is the practice. The formula: Design + Making + Technology + Play + Participation + Interaction. Three qualities meet: maker practice, an orientation to people, an understanding of the value of experience.",
+   "links": [
+    "people-from-different-disciplines",
+    "play-game"
+   ]
+  },
+  {
+   "id": "entity-mediated-engagement",
+   "title": "Entity-mediated engagement",
+   "type": "idea",
+   "parent": "creative-engagement",
+   "text": "Employee · Brand · Client Engagement → Entity-Mediated Engagement.",
+   "links": [
+    "work-environment",
+    "advertisement",
+    "entities"
+   ]
+  },
+  {
+   "id": "measuring-relationships",
+   "title": "Measuring relationships, not adoption",
+   "type": "idea",
+   "parent": "qualifiedself",
+   "text": "Curiosity · agency · psychological safety · shared experimentation, instead of adoption rate. Today versus the age of entities: tool / entity, adoption / relationship, training / tinkering. What you choose to measure determines what you find (Liad Mudrik's research on consciousness experiments).",
+   "links": [
+    "liad-mudrik-the-twins-disaster-memory",
+    "from-quantified-to-qualified",
+    "analysis-and-output"
+   ]
+  },
+  {
+   "id": "alter",
+   "title": "Alter",
+   "type": "idea",
+   "parent": "creativeengagers",
+   "text": "The roots of the research. The world moves forward through multiplicity and experimentation, while human systems push towards uniformity. Passive, active and creative experience; before, during and after.",
+   "links": [
+    "experience-story",
+    "experiments",
+    "alternative"
+   ]
+  },
+  {
+   "id": "open-questions",
+   "title": "Open questions",
+   "type": "idea",
+   "parent": "creativeengagers",
+   "text": "The questions are shown openly as part of the site: research in process, not finished products."
+  },
+  {
+   "id": "q-new-employee",
+   "title": "Who is the new employee?",
+   "type": "question",
+   "parent": "open-questions",
+   "text": "Who is the new employee in an era of entities, and which of their features can an organisation develop rather than only hire for?",
+   "links": [
+    "work-environment",
+    "entity-mediated-engagement"
+   ]
+  },
+  {
+   "id": "q-three-tendencies",
+   "title": "Do the three tendencies survive the evidence?",
+   "type": "question",
+   "parent": "open-questions",
+   "links": [
+    "three-tendencies"
+   ]
+  },
+  {
+   "id": "q-one-project",
+   "title": "Are the entities and Creative Engagers one project?",
+   "type": "question",
+   "parent": "open-questions",
+   "text": "Are the entities argument and the research on Creative Engagers one project?",
+   "links": [
+    "entities-and-creative-engagers"
+   ]
+  },
+  {
+   "id": "q-name-of-the-method",
+   "title": "What is the method called?",
+   "type": "question",
+   "parent": "open-questions",
+   "text": "The name is still open. \"Creative Engagement\" is close to marketing language.",
+   "links": [
+    "creative-engagement"
+   ]
+  },
+  {
+   "id": "q-when-entity",
+   "title": "When does an object become an entity?",
+   "type": "question",
+   "parent": "open-questions",
+   "text": "When does an artificial object become an Entity, and potentially an Other?",
+   "links": [
+    "entities"
+   ]
+  },
+  {
+   "id": "w-point-of-view",
+   "title": "Point of View",
+   "type": "work",
+   "parent": "works",
+   "text": "A permanent public work in San Francisco and Haifa.",
+   "links": [
+    "public-sphere"
+   ],
+   "by": "Saron Paz"
+  },
+  {
+   "id": "w-simonsays",
+   "title": "SimonSays",
+   "type": "work",
+   "parent": "works",
+   "text": "A permanent public work in Kiryat Gat.",
+   "links": [
+    "public-sphere",
+    "play-game"
+   ],
+   "by": "Saron Paz"
+  },
+  {
+   "id": "w-hexagonshifters",
+   "title": "HexagonShifters",
+   "type": "work",
+   "parent": "works",
+   "text": "A permanent public work in Haifa.",
+   "links": [
+    "public-sphere"
+   ],
+   "by": "Saron Paz"
+  },
+  {
+   "id": "w-mirrormirror",
+   "title": "MirrorMirror",
+   "type": "work",
+   "parent": "works",
+   "text": "A permanent public work in Jerusalem.",
+   "links": [
+    "public-sphere",
+    "the-mirror"
+   ],
+   "by": "Saron Paz"
+  },
+  {
+   "id": "w-mondaymakers",
+   "title": "mondayMakers",
+   "type": "work",
+   "parent": "works",
+   "text": "Maker experiments inside a company: mFocus · mSign · mGong.",
+   "links": [
+    "work-environment",
+    "inspire-build-tweak-invent"
+   ],
+   "by": "Saron Paz"
+  },
+  {
+   "id": "entity-building-workshop",
+   "title": "Entity-building workshop",
+   "type": "work",
+   "parent": "works",
+   "text": "A workshop in three stages: expression · character · creative collaboration.",
+   "links": [
+    "building-workshops"
+   ],
+   "by": "Saron Paz"
+  },
+  {
+   "id": "w-zumu-artists-lab",
+   "title": "Zumu artists' lab, Lod",
+   "type": "work",
+   "parent": "works",
+   "text": "First cycle, with an exhibition in March 2027.",
+   "links": [
+    "research-sites"
+   ],
+   "by": "Saron Paz"
+  },
+  {
+   "id": "w-abuja-accra-innovation-centres",
+   "title": "Innovation centres in Abuja and Accra",
+   "type": "work",
+   "parent": "works",
+   "text": "Innovation centres, still running under local management.",
+   "links": [
+    "maker-movement",
+    "education"
+   ],
+   "by": "Saron Paz"
+  },
+  {
+   "id": "antonio-damasio",
+   "title": "Antonio Damasio",
+   "type": "source",
+   "parent": "known",
+   "text": "Consciousness grows from feeling, and feeling from a living body that regulates itself. Even if the machine side has no feeling, on the human side the relationship is real. A physical body, not a screen, triggers this mechanism, so the entities are physical.",
+   "links": [
+    "experience-and-consciousness"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Antonio_Damasio"
+  },
+  {
+   "id": "martin-buber-i-and-thou",
+   "title": "Martin Buber: I and Thou",
+   "type": "source",
+   "parent": "known",
+   "text": "I-It and I-Thou. The \"between\" as the space of relationship.",
+   "links": [
+    "the-space-between"
+   ]
+  },
+  {
+   "id": "emmanuel-levinas",
+   "title": "Emmanuel Levinas",
+   "type": "source",
+   "parent": "known",
+   "links": [
+    "entities"
+   ]
+  },
+  {
+   "id": "resnick-lifelong-kindergarten",
+   "title": "Mitchel Resnick: Lifelong Kindergarten",
+   "type": "source",
+   "parent": "known",
+   "text": "Constructionism and learning through making: the lineage of the education field.",
+   "links": [
+    "play-as-a-way-of-knowing",
+    "seymour-papert-constructionism"
+   ]
+  },
+  {
+   "id": "seymour-papert-constructionism",
+   "title": "Seymour Papert: constructionism",
+   "type": "source",
+   "parent": "known",
+   "text": "Learning by making.",
+   "links": [
+    "designtinkering"
+   ]
+  },
+  {
+   "id": "lucy-suchman-human-machine-reconfigurations",
+   "title": "Lucy Suchman: Human-Machine Reconfigurations",
+   "type": "source",
+   "parent": "known",
+   "text": "Anthropology of the relations between people and machines.",
+   "links": [
+    "human-and-machine",
+    "the-relationship-is-the-unit"
+   ]
+  },
+  {
+   "id": "sherry-turkle-the-second-self",
+   "title": "Sherry Turkle: The Second Self, Evocative Objects",
+   "type": "source",
+   "parent": "known",
+   "text": "The machine as a mirror. The basis of the mirror and its reflection.",
+   "links": [
+    "the-mirror"
+   ]
+  },
+  {
+   "id": "more-than-human-design",
+   "title": "More-than-human design and Research through Design",
+   "type": "source",
+   "parent": "known",
+   "text": "The design side of the method: making produces knowledge.",
+   "links": [
+    "humanrecentered",
+    "research-components"
+   ]
+  },
+  {
+   "id": "elisa-giaccardi-things-as-co-ethnographers",
+   "title": "Elisa Giaccardi: things as co-ethnographers",
+   "type": "source",
+   "parent": "known",
+   "links": [
+    "research-tool"
+   ]
+  },
+  {
+   "id": "claire-petitmengin-micro-phenomenology",
+   "title": "Claire Petitmengin: micro-phenomenology",
+   "type": "source",
+   "parent": "known",
+   "links": [
+    "layer-feeling"
+   ]
+  },
+  {
+   "id": "david-williamson-shaffer-quantitative-ethnography",
+   "title": "David Williamson Shaffer: Quantitative Ethnography",
+   "type": "source",
+   "parent": "known",
+   "links": [
+    "analysis-and-output"
+   ]
+  },
+  {
+   "id": "desjardins-and-ball-first-person-research",
+   "title": "Desjardins and Ball: first-person research",
+   "type": "source",
+   "parent": "known",
+   "links": [
+    "the-mirror"
+   ]
+  },
+  {
+   "id": "richard-sennett-the-craftsman",
+   "title": "Richard Sennett: The Craftsman",
+   "type": "source",
+   "parent": "known",
+   "links": [
+    "makers",
+    "embodied-knowledge"
+   ]
+  },
+  {
+   "id": "tim-ingold-making",
+   "title": "Tim Ingold: Making",
+   "type": "source",
+   "parent": "known",
+   "links": [
+    "makers",
+    "anthropology-of-objects"
+   ]
+  },
+  {
+   "id": "donald-schon-the-reflective-practitioner",
+   "title": "Donald Schön: The Reflective Practitioner",
+   "type": "source",
+   "parent": "known",
+   "links": [
+    "the-mirror"
    ]
   }
  ]
