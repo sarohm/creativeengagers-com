@@ -49,25 +49,33 @@
    "id": "dealing-with-the-in-between",
    "title": "Dealing with the in-between",
    "type": "idea",
-   "parent": "principles"
+   "parent": "principles",
+   "text": "Each meeting deals with what falls between fields, people and media: the in-between is where new things are found.",
+   "draft": true
   },
   {
    "id": "people-from-different-disciplines",
    "title": "People from different disciplines",
    "type": "idea",
-   "parent": "principles"
+   "parent": "principles",
+   "text": "Meetings bring together people from different fields who look for similar patterns in different places.",
+   "draft": true
   },
   {
    "id": "discussion-and-hands-on-experience",
    "title": "Discussion and hands-on experience",
    "type": "idea",
-   "parent": "principles"
+   "parent": "principles",
+   "text": "Every meeting has two halves: talking about an idea and making something with it, hands on.",
+   "draft": true
   },
   {
    "id": "a-call-to-action-or-an-experiment-to-try-at-home",
    "title": "A call to action or an experiment to try at home",
    "type": "idea",
-   "parent": "principles"
+   "parent": "principles",
+   "text": "Every meeting ends with something to do: an action, or an experiment to try at home.",
+   "draft": true
   },
   {
    "id": "pairs",
@@ -208,7 +216,9 @@
    "title": "Quotes",
    "type": "idea",
    "parent": "creativeengagers",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Sentences by others that hold a thought this space keeps returning to.",
+   "draft": true
   },
   {
    "id": "eliot-quote",
@@ -238,7 +248,9 @@
    "title": "Expedition",
    "type": "idea",
    "parent": "creativeengagers",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Going out to the field: festivals, makerspaces, companies and cities where ideas are tested with people.",
+   "draft": true
   },
   {
    "id": "experience",
@@ -261,7 +273,9 @@
    "title": "Active object",
    "type": "idea",
    "parent": "active",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "An object that gives you a new ability through its use: running shoes, a protective vest, a fast car.",
+   "draft": true
   },
   {
    "id": "passive",
@@ -276,140 +290,180 @@
    "title": "Passive object",
    "type": "idea",
    "parent": "passive",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "An object that works on you just by being there, through its presence and its story: a weapon, jewellery, an expensive thing.",
+   "draft": true
   },
   {
    "id": "creative",
    "title": "Creative",
    "type": "idea",
    "parent": "experience",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Experience in which you make something: you are neither only using nor only receiving, but adding to the world.",
+   "draft": true
   },
   {
    "id": "story",
    "title": "Story",
    "type": "idea",
    "parent": "creativeengagers",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Every experience is surrounded by stories: the one told before it, the one lived during it, and the one told after.",
+   "draft": true
   },
   {
    "id": "future-the-before-story",
    "title": "Future: the before story",
    "type": "idea",
    "parent": "story",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "The story we are told before an experience: promises, expectations, advertising, rumours.",
+   "draft": true
   },
   {
    "id": "active-2",
    "title": "Active",
    "type": "idea",
    "parent": "future-the-before-story",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Before: what we prepare and practise in order to act.",
+   "draft": true
   },
   {
    "id": "passive-2",
    "title": "Passive",
    "type": "idea",
    "parent": "future-the-before-story",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Before: what we are told will happen to us.",
+   "draft": true
   },
   {
    "id": "creative-2",
    "title": "Creative",
    "type": "idea",
    "parent": "future-the-before-story",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Before: what we imagine we will make.",
+   "draft": true
   },
   {
    "id": "expectation",
    "title": "Expectation",
    "type": "idea",
    "parent": "future-the-before-story",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "What I am told will happen and what I think will happen: expectation shapes the experience before it starts.",
+   "draft": true
   },
   {
    "id": "present-the-during-story",
    "title": "Present: the during story",
    "type": "idea",
    "parent": "story",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "The story we tell ourselves while it happens: what I believe is happening right now.",
+   "draft": true
   },
   {
    "id": "experience-2",
    "title": "Experience",
    "type": "idea",
    "parent": "present-the-during-story",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "The experience itself: senses, body and attention in the moment.",
+   "draft": true
   },
   {
    "id": "past-the-after-story",
    "title": "Past: the after story",
    "type": "idea",
    "parent": "story",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "The story we tell afterwards: memory, meaning and the version we pass on.",
+   "draft": true
   },
   {
    "id": "active-3",
    "title": "Active",
    "type": "idea",
    "parent": "past-the-after-story",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "After: what we did, told as achievement.",
+   "draft": true
   },
   {
    "id": "passive-3",
    "title": "Passive",
    "type": "idea",
    "parent": "past-the-after-story",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "After: what happened to us, told as fate.",
+   "draft": true
   },
   {
    "id": "creative-3",
    "title": "Creative",
    "type": "idea",
    "parent": "past-the-after-story",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "After: what we made, which carries the story on its own.",
+   "draft": true
   },
   {
    "id": "memory",
    "title": "Memory",
    "type": "idea",
    "parent": "past-the-after-story",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "The remembering self rewrites the experiencing self (Kahneman). What stays is the story, not the experience.",
+   "draft": true
   },
   {
    "id": "news",
    "title": "News",
    "type": "idea",
    "parent": "story",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Stories of what happened, told to many at once, which shape what people expect next.",
+   "draft": true
   },
   {
    "id": "fashion",
    "title": "Fashion",
    "type": "idea",
    "parent": "story",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Stories worn on the body: identity told through objects that change every season.",
+   "draft": true
   },
   {
    "id": "history",
    "title": "History",
    "type": "idea",
    "parent": "story",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "The story a society tells about its past: what happened, what might have happened, what we believe should have happened.",
+   "draft": true
   },
   {
    "id": "science-fiction",
    "title": "Science fiction",
    "type": "idea",
    "parent": "story",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Stories of the future that shape what gets built: the before-story of technology.",
+   "draft": true
   },
   {
    "id": "parts-of-alter",
    "title": "Parts of Alter",
    "type": "idea",
    "parent": "creativeengagers",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "The three circles that grew out of Alter: QualifiedSelf, HumanReCentered and DesignTinkering.",
+   "draft": true
   },
   {
    "id": "qualifiedself-2",
@@ -419,7 +473,9 @@
    "links": [
     "qualifiedself"
    ],
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Measuring experience by its quality, not its quantity.",
+   "draft": true
   },
   {
    "id": "wellbeing",
@@ -429,7 +485,9 @@
    "links": [
     "qualifiedself"
    ],
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Health, meaning and flourishing as the thing worth measuring.",
+   "draft": true
   },
   {
    "id": "humanrecentered-2",
@@ -439,7 +497,9 @@
    "links": [
     "humanrecentered"
    ],
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Putting the human back at the centre of technology: expression, dialogue and mutual gaze between people and machines.",
+   "draft": true
   },
   {
    "id": "animatronics",
@@ -450,7 +510,9 @@
     "humanrecentered",
     "w-doppelganger"
    ],
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Machines with faces and gestures that perform life: where people start treating an object as someone.",
+   "draft": true
   },
   {
    "id": "designtinkering-2",
@@ -460,14 +522,18 @@
    "links": [
     "designtinkering"
    ],
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Thinking through making: learning by tinkering, building and changing things with your hands.",
+   "draft": true
   },
   {
    "id": "makers",
    "title": "Makers",
    "type": "idea",
    "parent": "designtinkering-2",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "People who make things themselves and share how: the maker movement as a culture of learning by doing.",
+   "draft": true
   },
   {
    "id": "experience-story",
@@ -506,49 +572,63 @@
    "title": "Before",
    "type": "idea",
    "parent": "experience-story",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Before the experience: expectation and the story we are told.",
+   "draft": true
   },
   {
    "id": "during",
    "title": "During",
    "type": "idea",
    "parent": "experience-story",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "During the experience: senses, body and attention.",
+   "draft": true
   },
   {
    "id": "after",
    "title": "After",
    "type": "idea",
    "parent": "experience-story",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "After the experience: memory and the story we tell.",
+   "draft": true
   },
   {
    "id": "alternative",
    "title": "Alternative",
    "type": "idea",
    "parent": "creativeengagers",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Ways people leave everyday reality for another one, by acting, by creating or by receiving.",
+   "draft": true
   },
   {
    "id": "active-5",
    "title": "Active",
    "type": "idea",
    "parent": "alternative",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Alternatives you take part in with your body and choices.",
+   "draft": true
   },
   {
    "id": "simulators",
    "title": "Simulators",
    "type": "idea",
    "parent": "active-5",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Machines that make an alternative reality feel physical: flight, driving, a rocket launch.",
+   "draft": true
   },
   {
    "id": "drugs",
    "title": "Drugs",
    "type": "idea",
    "parent": "active-5",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Chemical alternatives: changing experience from the inside.",
+   "draft": true
   },
   {
    "id": "games",
@@ -563,77 +643,99 @@
    "title": "VR",
    "type": "idea",
    "parent": "active-5",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "A whole alternative world around the senses.",
+   "draft": true
   },
   {
    "id": "video-games",
    "title": "Video games",
    "type": "idea",
    "parent": "active-5",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Interactive worlds with their own rules, goals and rewards.",
+   "draft": true
   },
   {
    "id": "religion-and-worship",
    "title": "Religion and worship",
    "type": "idea",
    "parent": "active-5",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "An alternative order of meaning, lived through ritual, community and story.",
+   "draft": true
   },
   {
    "id": "creative-5",
    "title": "Creative",
    "type": "idea",
    "parent": "alternative",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Alternatives you make yourself.",
+   "draft": true
   },
   {
    "id": "action-figures",
    "title": "Action figures",
    "type": "idea",
    "parent": "creative-5",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Small stand-ins for heroes, through which children play out other lives.",
+   "draft": true
   },
   {
    "id": "gambling",
    "title": "Gambling",
    "type": "idea",
    "parent": "creative-5",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Chance as an alternative to effort: one moment could change everything.",
+   "draft": true
   },
   {
    "id": "dressing-up",
    "title": "Dressing up",
    "type": "idea",
    "parent": "creative-5",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Becoming someone else for a while by changing how you look.",
+   "draft": true
   },
   {
    "id": "passive-5",
    "title": "Passive",
    "type": "idea",
    "parent": "alternative",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Alternatives you receive, watch or believe in.",
+   "draft": true
   },
   {
    "id": "ideas",
    "title": "Ideas",
    "type": "idea",
    "parent": "passive-5",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Thoughts that offer another way the world could be.",
+   "draft": true
   },
   {
    "id": "models",
    "title": "Models",
    "type": "idea",
    "parent": "passive-5",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Small versions of the world, to think with and to dream with.",
+   "draft": true
   },
   {
    "id": "superstar-fan-club",
    "title": "Superstar fan club",
    "type": "idea",
    "parent": "passive-5",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Living partly through someone else's life.",
+   "draft": true
   },
   {
    "id": "ar",
@@ -648,28 +750,36 @@
    "title": "Movies, books, fairy tales",
    "type": "idea",
    "parent": "passive-5",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Stories that take you somewhere else for a while.",
+   "draft": true
   },
   {
    "id": "logos-symbols",
    "title": "Logos, symbols",
    "type": "idea",
    "parent": "passive-5",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Signs that stand for a whole world of meaning and belonging.",
+   "draft": true
   },
   {
    "id": "lectures",
    "title": "Lectures",
    "type": "idea",
    "parent": "creativeengagers",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Talks given around these ideas.",
+   "draft": true
   },
   {
    "id": "challenges-for-advertisement-industry",
    "title": "Challenges for advertisement industry",
    "type": "idea",
    "parent": "lectures",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "A talk: in the age of experience, brands without an authentic, deliverable experience will disappear.",
+   "draft": true
   },
   {
    "id": "experiments",
@@ -711,7 +821,9 @@
    "title": "The interaction experiment",
    "type": "idea",
    "parent": "experiments",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "An experiment on what happens between a person and an interactive object, and when it becomes a relationship.",
+   "draft": true
   },
   {
    "id": "brain-experiment",
@@ -726,35 +838,45 @@
    "title": "Media",
    "type": "idea",
    "parent": "creativeengagers",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Three forms for an exhibition or a meeting, each a different way to move through ideas.",
+   "draft": true
   },
   {
    "id": "the-cube",
    "title": "The cube",
    "type": "idea",
    "parent": "media",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "A closed space you enter: one idea around you on all sides.",
+   "draft": true
   },
   {
    "id": "the-platform",
    "title": "The platform",
    "type": "idea",
    "parent": "media",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "An open stage: things shown to many, and anyone can step up.",
+   "draft": true
   },
   {
    "id": "the-labyrinth",
    "title": "The labyrinth",
    "type": "idea",
    "parent": "media",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "A path with turns and choices: ideas revealed one at a time as you walk.",
+   "draft": true
   },
   {
    "id": "culture",
    "title": "Culture",
    "type": "idea",
    "parent": "creativeengagers",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Where experiences are made and shared in public: arts and museums.",
+   "draft": true
   },
   {
    "id": "arts",
@@ -769,49 +891,63 @@
    "title": "Performing arts",
    "type": "idea",
    "parent": "arts",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Art that happens in time, in front of and with an audience.",
+   "draft": true
   },
   {
    "id": "new-media",
    "title": "New media",
    "type": "idea",
    "parent": "arts",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Art made with technology, often interactive, often unfinished until someone takes part.",
+   "draft": true
   },
   {
    "id": "multipotentialites",
    "title": "Multipotentialites",
    "type": "idea",
    "parent": "arts",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "People with many interests and skills, who connect fields instead of choosing one.",
+   "draft": true
   },
   {
    "id": "museums",
    "title": "Museums",
    "type": "idea",
    "parent": "culture",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Places that keep and show experiences and stories: how a society chooses what to remember.",
+   "draft": true
   },
   {
    "id": "art-museums",
    "title": "Art museums",
    "type": "idea",
    "parent": "museums",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Museums of art: looking, and more and more, taking part.",
+   "draft": true
   },
   {
    "id": "science-museums",
    "title": "Science museums",
    "type": "idea",
    "parent": "museums",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Museums of science: learning by touching, trying and playing.",
+   "draft": true
   },
   {
    "id": "historical-museums",
    "title": "Historical museums",
    "type": "idea",
    "parent": "museums",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Museums of history: the story a society tells about itself.",
+   "draft": true
   },
   {
    "id": "economics",
@@ -837,7 +973,9 @@
    "links": [
     "w-backoffice"
    ],
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Our work environment shapes our everyday experience, productivity and well-being: a place for play and making too.",
+   "draft": true
   },
   {
    "id": "public-sphere",
@@ -847,7 +985,9 @@
    "links": [
     "private-and-public"
    ],
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Shared space in the city, and who has control over it.",
+   "draft": true
   },
   {
    "id": "tourism",
@@ -862,14 +1002,18 @@
    "title": "Memorabilia",
    "type": "idea",
    "parent": "tourism",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Objects that hold a memory of a place or moment.",
+   "draft": true
   },
   {
    "id": "postcards",
    "title": "Postcards",
    "type": "idea",
    "parent": "tourism",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "A picture of a place, sent as proof that you were there.",
+   "draft": true
   },
   {
    "id": "selfies",
@@ -880,7 +1024,9 @@
     "w-face2face",
     "w-solidsilhouette"
    ],
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "The tourist as the subject of the picture: proof of presence, shared at once.",
+   "draft": true
   },
   {
    "id": "health",
@@ -895,28 +1041,36 @@
    "title": "Drugs",
    "type": "idea",
    "parent": "health",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Medicine: changing body and mind chemically.",
+   "draft": true
   },
   {
    "id": "treatment",
    "title": "Treatment",
    "type": "idea",
    "parent": "health",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "How we try to get well, and what we believe will help.",
+   "draft": true
   },
   {
    "id": "alternative-2",
    "title": "Alternative",
    "type": "idea",
    "parent": "treatment",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Alternative medicine: where belief, story and ritual are part of healing.",
+   "draft": true
   },
   {
    "id": "conventional",
    "title": "Conventional",
    "type": "idea",
    "parent": "treatment",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Conventional medicine: evidence, measurement and protocols.",
+   "draft": true
   },
   {
    "id": "advertisement",
@@ -931,21 +1085,27 @@
    "title": "No Logo",
    "type": "idea",
    "parent": "advertisement",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Naomi Klein's critique of brands that sell identity instead of products.",
+   "draft": true
   },
   {
    "id": "media-ads",
    "title": "Media ads",
    "type": "idea",
    "parent": "advertisement",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Advertising through media: promises told before the experience.",
+   "draft": true
   },
   {
    "id": "pr",
    "title": "PR",
    "type": "idea",
    "parent": "advertisement",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Public relations: shaping the story told about someone.",
+   "draft": true
   },
   {
    "id": "professionals",
@@ -960,35 +1120,45 @@
    "title": "Designers",
    "type": "idea",
    "parent": "professionals",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Designers as the profession that plans experiences, and so as leaders of the age of experience.",
+   "draft": true
   },
   {
    "id": "creatives",
    "title": "Creatives",
    "type": "idea",
    "parent": "professionals",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "People whose work is making ideas real: artists, makers, writers.",
+   "draft": true
   },
   {
    "id": "all-others",
    "title": "All others",
    "type": "idea",
    "parent": "professionals",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Everyone else: we are all experience designers, the way a baker and a dentist are also sculptors.",
+   "draft": true
   },
   {
    "id": "society",
    "title": "Society",
    "type": "idea",
    "parent": "creativeengagers",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "How groups of people make meaning: history, religion, education and psychology.",
+   "draft": true
   },
   {
    "id": "post-truth",
    "title": "Post truth",
    "type": "idea",
    "parent": "society",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "When what feels true matters more than what is true: VR and media make it easy to build the reality you want.",
+   "draft": true
   },
   {
    "id": "history-2",
@@ -1011,14 +1181,18 @@
    "title": "Tradition",
    "type": "idea",
    "parent": "religion",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Repeating what was done before: experience passed down as a fixed story.",
+   "draft": true
   },
   {
    "id": "artifacts",
    "title": "Artifacts",
    "type": "idea",
    "parent": "religion",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Sacred objects: things that carry belief.",
+   "draft": true
   },
   {
    "id": "fate",
@@ -1036,7 +1210,9 @@
    "links": [
     "w-intercourse"
    ],
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Rituals that turn a story into a shared experience, again and again.",
+   "draft": true
   },
   {
    "id": "education",
@@ -1051,14 +1227,18 @@
    "title": "Schools",
    "type": "idea",
    "parent": "education",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Formal education: often knowledge without experience.",
+   "draft": true
   },
   {
    "id": "know-how",
    "title": "Know how",
    "type": "idea",
    "parent": "education",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Knowing how, not only knowing that: knowledge held in practice.",
+   "draft": true
   },
   {
    "id": "play-game",
@@ -1068,7 +1248,9 @@
    "links": [
     "designtinkering"
    ],
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Play as a way to learn: trying, failing and trying again with no price for it.",
+   "draft": true
   },
   {
    "id": "maker-movement",
@@ -1078,14 +1260,18 @@
    "links": [
     "designtinkering"
    ],
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Learning through making things and sharing how they were made.",
+   "draft": true
   },
   {
    "id": "apprentice",
    "title": "Apprentice",
    "type": "idea",
    "parent": "education",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Learning a craft next to a master, by watching and doing.",
+   "draft": true
   },
   {
    "id": "tinkering",
@@ -1095,14 +1281,18 @@
    "links": [
     "designtinkering"
    ],
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Learning by fiddling: changing, breaking and rebuilding until something works.",
+   "draft": true
   },
   {
    "id": "psychology",
    "title": "Psychology",
    "type": "idea",
    "parent": "society",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "How people experience, remember, imagine and relate.",
+   "draft": true
   },
   {
    "id": "growing-up-stages",
@@ -1117,7 +1307,9 @@
    "title": "Behavior psychology",
    "type": "idea",
    "parent": "psychology",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Behaviour as learned through reward and conditioning: Pavlov, Skinner, and the design of habits.",
+   "draft": true
   },
   {
    "id": "consciousness",
@@ -1127,35 +1319,45 @@
    "links": [
     "data-and-consciousness"
    ],
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "What it is like to experience something. Grows from feeling and the body (Damasio).",
+   "draft": true
   },
   {
    "id": "mind-body-mind",
    "title": "Mind & body & mind",
    "type": "idea",
    "parent": "psychology",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Mind and body are not two things: the body shapes the mind that shapes the body.",
+   "draft": true
   },
   {
    "id": "self-awareness",
    "title": "Self awareness",
    "type": "idea",
    "parent": "psychology",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Knowing yourself, often through what you make and how others and machines reflect you.",
+   "draft": true
   },
   {
    "id": "empathy",
    "title": "Empathy",
    "type": "idea",
    "parent": "psychology",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Feeling with another. Can it reach an entity that only seems to feel?",
+   "draft": true
   },
   {
    "id": "imagination",
    "title": "Imagination",
    "type": "idea",
    "parent": "psychology",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Making sense of experience through pictures and stories of what is not here.",
+   "draft": true
   },
   {
    "id": "alter-ego",
@@ -1166,7 +1368,9 @@
     "w-doppelganger",
     "w-face2face"
    ],
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "A second self: another identity you can try on. Alter is the root of this research.",
+   "draft": true
   },
   {
    "id": "experiential-psychology",
@@ -1189,21 +1393,27 @@
    "title": "MakeSense: transform an experience",
    "type": "idea",
    "parent": "creativeengagers",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Ways to turn an experience into something others can share.",
+   "draft": true
   },
   {
    "id": "verbally",
    "title": "Verbally",
    "type": "idea",
    "parent": "makesense-transform-an-experience",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Telling it out loud.",
+   "draft": true
   },
   {
    "id": "writing",
    "title": "Writing",
    "type": "idea",
    "parent": "makesense-transform-an-experience",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Writing it down: text, instructions, literature.",
+   "draft": true
   },
   {
    "id": "literature",
@@ -1218,28 +1428,36 @@
    "title": "Visual",
    "type": "idea",
    "parent": "makesense-transform-an-experience",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Drawing, photographing, showing it.",
+   "draft": true
   },
   {
    "id": "music",
    "title": "Music",
    "type": "idea",
    "parent": "makesense-transform-an-experience",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Turning an experience into sound and rhythm.",
+   "draft": true
   },
   {
    "id": "motion-picture",
    "title": "Motion picture",
    "type": "idea",
    "parent": "makesense-transform-an-experience",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Turning an experience into moving images.",
+   "draft": true
   },
   {
    "id": "technology",
    "title": "Technology",
    "type": "idea",
    "parent": "creativeengagers",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "The tools through which experience is now made and shared.",
+   "draft": true
   },
   {
    "id": "virtual-vs-actual",
@@ -1249,7 +1467,9 @@
    "links": [
     "physical-and-digital"
    ],
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "What is felt in a virtual world against what happens in the physical one, and how each changes the other.",
+   "draft": true
   },
   {
    "id": "vr-2",
@@ -1264,7 +1484,9 @@
    "title": "AR",
    "type": "idea",
    "parent": "technology",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Augmented reality: a layer of the virtual placed on the actual world.",
+   "draft": true
   },
   {
    "id": "ai",
@@ -1274,21 +1496,27 @@
    "links": [
     "human-and-machine"
    ],
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Artificial intelligence: the technology that turns tools into partners, and maybe into entities.",
+   "draft": true
   },
   {
    "id": "iot",
    "title": "IoT",
    "type": "idea",
    "parent": "technology",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Internet of Things: everyday objects with sensors and a connection.",
+   "draft": true
   },
   {
    "id": "hci",
    "title": "HCI",
    "type": "idea",
    "parent": "technology",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Human-computer interaction: the study and design of how people and computers meet.",
+   "draft": true
   },
   {
    "id": "machine-learning",
@@ -1298,14 +1526,18 @@
    "links": [
     "qualifiedself"
    ],
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Systems that learn patterns from data instead of following written rules.",
+   "draft": true
   },
   {
    "id": "haptic-feedback",
    "title": "Haptic feedback",
    "type": "idea",
    "parent": "technology",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Touch as an output: a machine that answers through the body.",
+   "draft": true
   },
   {
    "id": "physi-digi",
@@ -1315,28 +1547,36 @@
    "links": [
     "physical-and-digital"
    ],
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "A smooth move between the physical and the digital, in both directions.",
+   "draft": true
   },
   {
    "id": "makers-movement",
    "title": "Makers movement",
    "type": "idea",
    "parent": "technology",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "The maker movement on the technology side: cheap boards, sensors and fabrication for everyone.",
+   "draft": true
   },
   {
    "id": "sources",
    "title": "Sources",
    "type": "idea",
    "parent": "creativeengagers",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "The thinkers, books and ideas this research leans on.",
+   "draft": true
   },
   {
    "id": "unknown",
    "title": "Unknown",
    "type": "idea",
    "parent": "sources",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Sources and concepts still to be read closely.",
+   "draft": true
   },
   {
    "id": "feedback-loop",
@@ -1346,21 +1586,27 @@
    "links": [
     "w-doppelganger"
    ],
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "When the output of a system feeds back into it and changes what comes next. A key idea for entities that respond to people, and people who respond back.",
+   "url": "https://en.wikipedia.org/wiki/Feedback"
   },
   {
    "id": "haptic-feedback-2",
    "title": "Haptic feedback",
    "type": "source",
    "parent": "unknown",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Touch as an output: vibration, force or texture that a machine gives back to the body.",
+   "url": "https://en.wikipedia.org/wiki/Haptic_technology"
   },
   {
    "id": "behavior-psychology-2",
    "title": "Behavior psychology",
    "type": "source",
    "parent": "unknown",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Behaviourism: the study of behaviour as learned through conditioning, reward and punishment.",
+   "url": "https://en.wikipedia.org/wiki/Behaviorism"
   },
   {
    "id": "escapism",
@@ -1368,7 +1614,8 @@
    "type": "source",
    "parent": "unknown",
    "src": "Alter mind map",
-   "url": "https://en.wikipedia.org/wiki/Escapism"
+   "url": "https://en.wikipedia.org/wiki/Escapism",
+   "text": "The pull to leave everyday reality for an alternative one: games, stories, fantasy, drugs."
   },
   {
    "id": "creating-a-valid-scientific-experiment",
@@ -1378,14 +1625,18 @@
    "links": [
     "a-call-to-action-or-an-experiment-to-try-at-home"
    ],
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "What makes an experiment valid: a clear question, controls, and results others can repeat.",
+   "url": "https://en.wikipedia.org/wiki/Experiment"
   },
   {
    "id": "buddhism",
    "title": "Buddhism",
    "type": "source",
    "parent": "unknown",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Attachment and non-attachment, impermanence, and attention to experience as it happens.",
+   "url": "https://en.wikipedia.org/wiki/Buddhism"
   },
   {
    "id": "philosophy-of-ideas",
@@ -1403,21 +1654,27 @@
    "links": [
     "w-doppelganger"
    ],
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "The unease people feel when a robot or figure looks almost, but not quite, human. Masahiro Mori, 1970.",
+   "url": "https://en.wikipedia.org/wiki/Uncanny_valley"
   },
   {
    "id": "fetishism",
    "title": "Fetishism",
    "type": "source",
    "parent": "unknown",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "The belief that an object holds a power or a spirit of its own; in Marx, the value people give commodities beyond their use.",
+   "url": "https://en.wikipedia.org/wiki/Fetishism"
   },
   {
    "id": "anthropology-of-objects",
    "title": "Anthropology of objects",
    "type": "source",
    "parent": "unknown",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "The study of how things shape people's lives, relations and meanings: material culture.",
+   "url": "https://en.wikipedia.org/wiki/Material_culture"
   },
   {
    "id": "embodied-knowledge",
@@ -1427,7 +1684,9 @@
    "links": [
     "w-doppelganger"
    ],
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Knowledge held in the body and the hands, learned by doing rather than by being told.",
+   "url": "https://en.wikipedia.org/wiki/Embodied_cognition"
   },
   {
    "id": "phenomenology",
@@ -1435,7 +1694,8 @@
    "type": "source",
    "parent": "unknown",
    "src": "Alter mind map",
-   "url": "https://www.hamichlol.org.il/%D7%A4%D7%A0%D7%95%D7%9E%D7%A0%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%94"
+   "url": "https://www.hamichlol.org.il/%D7%A4%D7%A0%D7%95%D7%9E%D7%A0%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%94",
+   "text": "The philosophy of experience as it is lived from the first person: Husserl, Heidegger, Merleau-Ponty."
   },
   {
    "id": "skinner-box",
@@ -1443,21 +1703,26 @@
    "type": "source",
    "parent": "unknown",
    "src": "Alter mind map",
-   "url": "https://he.wikipedia.org/wiki/%D7%AA%D7%99%D7%91%D7%AA_%D7%A1%D7%A7%D7%99%D7%A0%D7%A8"
+   "url": "https://he.wikipedia.org/wiki/%D7%AA%D7%99%D7%91%D7%AA_%D7%A1%D7%A7%D7%99%D7%A0%D7%A8",
+   "text": "B. F. Skinner's operant conditioning chamber: an animal learns to act for a reward. The model behind many games and apps."
   },
   {
    "id": "john-dewey",
    "title": "John Dewey",
    "type": "source",
    "parent": "unknown",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Philosopher of education who argued that people learn through experience and doing. Experience and Education, 1938.",
+   "url": "https://en.wikipedia.org/wiki/John_Dewey"
   },
   {
    "id": "winnicott-playing-and-reality",
    "title": "Winnicott: Playing and Reality",
    "type": "source",
    "parent": "unknown",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Donald Winnicott, 1971. Play happens in a potential space between inner and outer reality, and creativity grows there.",
+   "url": "https://en.wikipedia.org/wiki/Donald_Winnicott"
   },
   {
    "id": "liminal-states",
@@ -1468,7 +1733,8 @@
     "the-in-between"
    ],
    "src": "Alter mind map",
-   "url": "https://en.m.wikipedia.org/wiki/Liminality"
+   "url": "https://en.m.wikipedia.org/wiki/Liminality",
+   "text": "The in-between stage of a ritual or a change, when the old order has gone and the new one has not yet arrived."
   },
   {
    "id": "pema-ch-dr-n-outside-your-comfort-zone",
@@ -1476,7 +1742,8 @@
    "type": "source",
    "parent": "unknown",
    "src": "Alter mind map",
-   "url": "https://www.facebook.com/Pema.Chodron/videos/outside-your-comfort-zone/10153848707243220/"
+   "url": "https://www.facebook.com/Pema.Chodron/videos/outside-your-comfort-zone/10153848707243220/",
+   "text": "The Buddhist teacher Pema Chödrön on leaning into discomfort and uncertainty instead of escaping it."
   },
   {
    "id": "zombie-companies",
@@ -1484,7 +1751,8 @@
    "type": "source",
    "parent": "unknown",
    "src": "Alter mind map",
-   "url": "https://en.wikipedia.org/wiki/Zombie_company"
+   "url": "https://en.wikipedia.org/wiki/Zombie_company",
+   "text": "Firms that survive only on debt and cannot grow or renew: a picture of stagnation."
   },
   {
    "id": "technological-darwinism",
@@ -1492,7 +1760,8 @@
    "type": "source",
    "parent": "unknown",
    "src": "Alter mind map",
-   "url": "https://www.urbandictionary.com/define.php?term=technological%20darwinism"
+   "url": "https://www.urbandictionary.com/define.php?term=technological%20darwinism",
+   "text": "The idea that technologies, and the companies and people around them, survive only if they adapt."
   },
   {
    "id": "openness-to-experience",
@@ -1500,14 +1769,17 @@
    "type": "source",
    "parent": "unknown",
    "src": "Alter mind map",
-   "url": "https://en.wikipedia.org/wiki/Openness_to_experience"
+   "url": "https://en.wikipedia.org/wiki/Openness_to_experience",
+   "text": "One of the Big Five personality traits: curiosity, imagination and a taste for the new."
   },
   {
    "id": "thomas-nagel-what-is-it-like-to-be-a-bat",
    "title": "Thomas Nagel: What is it like to be a bat",
    "type": "source",
    "parent": "unknown",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Thomas Nagel, 1974. An organism is conscious if there is something it is like to be it, and that cannot be known from the outside.",
+   "url": "https://en.wikipedia.org/wiki/What_Is_It_Like_to_Be_a_Bat%3F"
   },
   {
    "id": "csikszentmihalyi-optimal-experience",
@@ -1515,7 +1787,8 @@
    "type": "source",
    "parent": "unknown",
    "src": "Alter mind map",
-   "url": "https://positivepsychology.com/flow-activities/"
+   "url": "https://positivepsychology.com/flow-activities/",
+   "text": "Mihaly Csikszentmihalyi's flow: full absorption in an activity whose challenge matches one's skill."
   },
   {
    "id": "sense-of-place",
@@ -1526,7 +1799,8 @@
     "private-and-public"
    ],
    "src": "Alter mind map",
-   "url": "https://en.wikipedia.org/wiki/Sense_of_place"
+   "url": "https://en.wikipedia.org/wiki/Sense_of_place",
+   "text": "The meaning and attachment people feel towards a place, beyond its physical features."
   },
   {
    "id": "gap-theory",
@@ -1534,7 +1808,8 @@
    "type": "source",
    "parent": "unknown",
    "src": "Alter mind map",
-   "url": "https://he.wikipedia.org/wiki/%D7%AA%D7%95%D7%A8%D7%AA_%D7%94%D7%A4%D7%A2%D7%A8%D7%99%D7%9D"
+   "url": "https://he.wikipedia.org/wiki/%D7%AA%D7%95%D7%A8%D7%AA_%D7%94%D7%A4%D7%A2%D7%A8%D7%99%D7%9D",
+   "text": "Gap theory: curiosity and motivation grow from the gap between what we know and what we want to know."
   },
   {
    "id": "lewin-s-equation",
@@ -1542,7 +1817,8 @@
    "type": "source",
    "parent": "unknown",
    "src": "Alter mind map",
-   "url": "https://en.wikipedia.org/wiki/Lewin%27s_equation"
+   "url": "https://en.wikipedia.org/wiki/Lewin%27s_equation",
+   "text": "Kurt Lewin: behaviour is a function of the person and their environment, B = f(P, E)."
   },
   {
    "id": "flourishing",
@@ -1550,7 +1826,8 @@
    "type": "source",
    "parent": "unknown",
    "src": "Alter mind map",
-   "url": "https://en.wikipedia.org/wiki/Flourishing"
+   "url": "https://en.wikipedia.org/wiki/Flourishing",
+   "text": "Living well and growing, not only the absence of illness; a central idea of positive psychology."
   },
   {
    "id": "theory-of-change",
@@ -1558,7 +1835,8 @@
    "type": "source",
    "parent": "unknown",
    "src": "Alter mind map",
-   "url": "https://en.wikipedia.org/wiki/Theory_of_change"
+   "url": "https://en.wikipedia.org/wiki/Theory_of_change",
+   "text": "A method that maps how and why an intervention is expected to lead to the change it aims for."
   },
   {
    "id": "the-blind-watchmaker",
@@ -1566,7 +1844,8 @@
    "type": "source",
    "parent": "unknown",
    "src": "Alter mind map",
-   "url": "https://en.wikipedia.org/wiki/The_Blind_Watchmaker"
+   "url": "https://en.wikipedia.org/wiki/The_Blind_Watchmaker",
+   "text": "Richard Dawkins, 1986. Complex design can arise from evolution with no designer."
   },
   {
    "id": "vuca",
@@ -1574,7 +1853,8 @@
    "type": "source",
    "parent": "unknown",
    "src": "Alter mind map",
-   "url": "https://doalogue.co.il/wiki/VUCA"
+   "url": "https://doalogue.co.il/wiki/VUCA",
+   "text": "Volatility, uncertainty, complexity and ambiguity: a name for the conditions organisations now work in."
   },
   {
    "id": "i-ching",
@@ -1591,7 +1871,8 @@
    "type": "source",
    "parent": "unknown",
    "src": "Alter mind map",
-   "url": "https://en.wikipedia.org/wiki/Staying_with_the_Trouble"
+   "url": "https://en.wikipedia.org/wiki/Staying_with_the_Trouble",
+   "text": "Donna Haraway, 2016. Living and making kin with other species on a damaged planet, rather than escaping to the future."
   },
   {
    "id": "epigenetics",
@@ -1599,7 +1880,8 @@
    "type": "source",
    "parent": "unknown",
    "src": "Alter mind map",
-   "url": "https://en.wikipedia.org/wiki/Epigenetics"
+   "url": "https://en.wikipedia.org/wiki/Epigenetics",
+   "text": "How experience and environment switch genes on and off without changing the DNA itself: nature and nurture meet."
   },
   {
    "id": "margaret-mahler",
@@ -1616,7 +1898,8 @@
    "type": "source",
    "parent": "unknown",
    "src": "Alter mind map",
-   "url": "https://en.wikipedia.org/wiki/Evolvability"
+   "url": "https://en.wikipedia.org/wiki/Evolvability",
+   "text": "The capacity of a system to generate useful variation and so to keep evolving."
   },
   {
    "id": "action-research",
@@ -1624,7 +1907,8 @@
    "type": "source",
    "parent": "unknown",
    "src": "Alter mind map",
-   "url": "https://en.wikipedia.org/wiki/Action_research"
+   "url": "https://en.wikipedia.org/wiki/Action_research",
+   "text": "Research done by acting in a situation and reflecting on the action, in cycles, together with the people involved."
   },
   {
    "id": "ship-of-theseus",
@@ -1632,7 +1916,8 @@
    "type": "source",
    "parent": "unknown",
    "src": "Alter mind map",
-   "url": "https://en.wikipedia.org/wiki/Ship_of_Theseus"
+   "url": "https://en.wikipedia.org/wiki/Ship_of_Theseus",
+   "text": "If every part of a ship is replaced, is it the same ship? A question about identity over time."
   },
   {
    "id": "natural-experiments",
@@ -1640,7 +1925,8 @@
    "type": "source",
    "parent": "unknown",
    "src": "Alter mind map",
-   "url": "https://en.wikipedia.org/wiki/Natural_experiment"
+   "url": "https://en.wikipedia.org/wiki/Natural_experiment",
+   "text": "Studies of situations where life, not the researcher, has divided people into groups."
   },
   {
    "id": "death-of-the-author",
@@ -1659,7 +1945,9 @@
    "title": "Known",
    "type": "idea",
    "parent": "sources",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Sources already read and part of the thinking.",
+   "draft": true
   },
   {
    "id": "guy-debord-the-society-of-the-spectacle",
@@ -1669,7 +1957,9 @@
    "links": [
     "medium-and-message"
    ],
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Guy Debord, 1967. Social life replaced by its representation: relations between people mediated by images.",
+   "url": "https://en.wikipedia.org/wiki/The_Society_of_the_Spectacle"
   },
   {
    "id": "placebo",
@@ -1680,7 +1970,8 @@
     "drugs"
    ],
    "src": "Alter mind map",
-   "url": "https://gizmodo.com/awesome-doctors-give-children-superhero-formula-to-figh-511578948?autoplay=1"
+   "url": "https://gizmodo.com/awesome-doctors-give-children-superhero-formula-to-figh-511578948?autoplay=1",
+   "text": "A treatment with no active ingredient that still works because of belief and story: experience shaped by expectation."
   },
   {
    "id": "mcluhan-the-medium-is-the-massage",
@@ -1690,14 +1981,18 @@
    "links": [
     "medium-and-message"
    ],
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Marshall McLuhan and Quentin Fiore, 1967. The medium shapes people more than the content it carries.",
+   "url": "https://en.wikipedia.org/wiki/The_Medium_Is_the_Massage"
   },
   {
    "id": "hakim-bey-t-a-z",
    "title": "Hakim Bey: T.A.Z.",
    "type": "source",
    "parent": "known",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Hakim Bey, 1991. The Temporary Autonomous Zone: short-lived free spaces that escape formal control.",
+   "url": "https://en.wikipedia.org/wiki/Temporary_Autonomous_Zone"
   },
   {
    "id": "viktor-frankl-man-s-search-for-meaning",
@@ -1705,7 +2000,8 @@
    "type": "source",
    "parent": "known",
    "src": "Alter mind map",
-   "text": "but not in the classical meaning that a person tries to make sense and find meaning in what happened to him but a man looks for meaning in what he is about to do or wishes to experience the question why and in what order is a meaningful one"
+   "text": "but not in the classical meaning that a person tries to make sense and find meaning in what happened to him but a man looks for meaning in what he is about to do or wishes to experience the question why and in what order is a meaningful one",
+   "url": "https://en.wikipedia.org/wiki/Man%27s_Search_for_Meaning"
   },
   {
    "id": "naomi-klein-no-logo",
@@ -1715,14 +2011,17 @@
    "links": [
     "no-logo"
    ],
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Naomi Klein, 1999. How brands came to sell identity and lifestyle rather than products.",
+   "url": "https://en.wikipedia.org/wiki/No_Logo"
   },
   {
    "id": "howard-s-becker-becoming-a-marihuana-user",
    "title": "Howard S. Becker: Becoming a Marihuana User",
    "type": "source",
    "parent": "known",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Howard S. Becker, 1953. People learn from others how to have, and how to name, an experience."
   },
   {
    "id": "daniel-kahneman-memory-experience",
@@ -1732,28 +2031,34 @@
    "links": [
     "memory"
    ],
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Daniel Kahneman on the experiencing self and the remembering self: how we remember an experience is not how we lived it.",
+   "url": "https://en.wikipedia.org/wiki/Daniel_Kahneman"
   },
   {
    "id": "liad-mudrik-the-twins-disaster-memory",
    "title": "Liad Mudrik: the twins disaster memory",
    "type": "source",
    "parent": "known",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Liad Mudrik, a researcher of consciousness at Tel Aviv University."
   },
   {
    "id": "noam-toran",
    "title": "Noam Toran",
    "type": "source",
    "parent": "known",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Designer and artist whose objects and films tell fictional stories about everyday life.",
+   "url": "http://www.noamtoran.com/"
   },
   {
    "id": "bialik-language-closing-and-disclosing",
    "title": "Bialik: Language, Closing and Disclosing",
    "type": "source",
    "parent": "known",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Hayim Nahman Bialik's essay \"Revealment and Concealment in Language\" (1915): words both hide and reveal."
   },
   {
    "id": "yuval-noah-harari-homo-deus",
@@ -1763,7 +2068,9 @@
    "links": [
     "human-and-machine"
    ],
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Yuval Noah Harari, 2015. What happens to humans when data and algorithms know them better than they know themselves.",
+   "url": "https://en.wikipedia.org/wiki/Homo_Deus:_A_Brief_History_of_Tomorrow"
   },
   {
    "id": "situationists",
@@ -1774,7 +2081,9 @@
     "w-guerillagreen",
     "w-letraset"
    ],
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "The Situationist International (1957 to 1972): artists and thinkers who built situations to break everyday routine.",
+   "url": "https://en.wikipedia.org/wiki/Situationist_International"
   },
   {
    "id": "pavlov-experiment",
@@ -1785,7 +2094,8 @@
     "skinner-box"
    ],
    "src": "Alter mind map",
-   "text": "the famous pavlov experiment is a classic way to experiment with experience and story !!!"
+   "text": "the famous pavlov experiment is a classic way to experiment with experience and story !!!",
+   "url": "https://en.wikipedia.org/wiki/Classical_conditioning"
   },
   {
    "id": "plato-the-allegory-of-the-cave",
@@ -1795,7 +2105,9 @@
    "links": [
     "virtual-vs-actual"
    ],
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Prisoners who take shadows on a wall for reality: Plato on perception and truth.",
+   "url": "https://en.wikipedia.org/wiki/Allegory_of_the_cave"
   },
   {
    "id": "herbert-marcuse-one-dimensional-man",
@@ -1803,7 +2115,8 @@
    "type": "source",
    "parent": "known",
    "src": "Alter mind map",
-   "url": "https://conspil.com/2018/01/haadam-hajad-meimadi-marcuse/"
+   "url": "https://conspil.com/2018/01/haadam-hajad-meimadi-marcuse/",
+   "text": "Herbert Marcuse, 1964. Consumer society absorbs critique and leaves people with only one dimension of thought."
   },
   {
    "id": "list",
@@ -1839,56 +2152,64 @@
    "title": "Nienke Sybrandy",
    "type": "person",
    "parent": "talented-friends",
-   "url": "https://studiosybrandy.nl/"
+   "url": "https://studiosybrandy.nl/",
+   "text": "Dutch designer who works with soap bubbles, flowers and everyday textiles to show transience and traces of home life."
   },
   {
    "id": "rachel-griffin",
    "title": "Rachel Griffin",
    "type": "person",
    "parent": "talented-friends",
-   "url": "https://www.instagram.com/earnest_studio/"
+   "url": "https://www.instagram.com/earnest_studio/",
+   "text": "Designer and founder of Earnest Studio in Rotterdam: furniture and objects with bold, simple forms."
   },
   {
    "id": "formafantasma",
    "title": "Formafantasma",
    "type": "person",
    "parent": "talented-friends",
-   "url": "https://formafantasma.com/"
+   "url": "https://formafantasma.com/",
+   "text": "Andrea Trimarchi and Simone Farresin: a design research studio on the ecology, politics and materials of design."
   },
   {
    "id": "sonja-b-umel",
    "title": "Sonja Bäumel",
    "type": "person",
    "parent": "talented-friends",
-   "url": "https://sonjabaeumel.at/"
+   "url": "https://sonjabaeumel.at/",
+   "text": "Austrian artist who works with the microbial life on and around the human body, between art and biology."
   },
   {
    "id": "ulrike-rehm",
    "title": "Ulrike Rehm",
    "type": "person",
    "parent": "talented-friends",
-   "url": "https://ulrikerehm.nl/"
+   "url": "https://ulrikerehm.nl/",
+   "text": "Artist making objects in beads, soap, wool, ceramic and encaustic."
   },
   {
    "id": "tal-erez",
    "title": "Tal Erez",
    "type": "person",
    "parent": "talented-friends",
-   "url": "https://www.talerez.com/"
+   "url": "https://www.talerez.com/",
+   "text": "Curator and designer of exhibitions, objects and public interiors."
   },
   {
    "id": "pinar-viola",
    "title": "Pinar&Viola",
    "type": "person",
    "parent": "talented-friends",
-   "url": "https://www.instagram.com/pinar_viola/"
+   "url": "https://www.instagram.com/pinar_viola/",
+   "text": "Artist duo Pinar Demirdag and Viola Renate, known for digital surrealism."
   },
   {
    "id": "ira-eduardovna",
    "title": "Ira Eduardovna",
    "type": "person",
    "parent": "talented-friends",
-   "url": "https://www.iraeduardovna.com/"
+   "url": "https://www.iraeduardovna.com/",
+   "text": "Video and film artist; a 2025 Guggenheim Fellow in Video and Film."
   },
   {
    "id": "yonatan-h-mishal",
@@ -1902,14 +2223,16 @@
    "title": "Heela Harel",
    "type": "person",
    "parent": "talented-friends",
-   "url": "https://helloheela.tumblr.com/"
+   "url": "https://helloheela.tumblr.com/",
+   "text": "Illustrator and designer; drawings, screen prints and urban foraging."
   },
   {
    "id": "jennifer-de-jonge",
    "title": "Jennifer de Jonge",
    "type": "person",
    "parent": "talented-friends",
-   "url": "https://www.jenniferdejonge.nl/"
+   "url": "https://www.jenniferdejonge.nl/",
+   "text": "Dutch designer of tableware, lights and objects."
   },
   {
    "id": "andrea-bandoni",
@@ -1923,14 +2246,16 @@
    "title": "mischertraxler",
    "type": "person",
    "parent": "talented-friends",
-   "url": "https://mischertraxler.com/"
+   "url": "https://mischertraxler.com/",
+   "text": "Katharina Mischer and Thomas Traxler, Vienna: design that links nature, technology and process."
   },
   {
    "id": "inbal-hoffman",
    "title": "Inbal Hoffman",
    "type": "person",
    "parent": "talented-friends",
-   "url": "https://www.inbalhoffman.com/"
+   "url": "https://www.inbalhoffman.com/",
+   "text": "Artist showing at the Tel Aviv Museum of Art and the Tel Aviv Biennale of Crafts and Design."
   },
   {
    "id": "omer-tal-golan",
@@ -1943,7 +2268,8 @@
    "title": "Anneke Jakobs",
    "type": "person",
    "parent": "talented-friends",
-   "url": "https://www.designdiorama.com/jakobs-anneke/"
+   "url": "https://www.designdiorama.com/jakobs-anneke/",
+   "text": "Dutch designer, shown on Design Diorama."
   },
   {
    "id": "ayala-moses",
@@ -1964,70 +2290,80 @@
    "title": "Dunne & Raby",
    "type": "person",
    "parent": "just-talented",
-   "url": "https://dunneandraby.co.uk/"
+   "url": "https://dunneandraby.co.uk/",
+   "text": "Anthony Dunne and Fiona Raby: founders of critical and speculative design."
   },
   {
    "id": "glithero",
    "title": "Glithero",
    "type": "person",
    "parent": "just-talented",
-   "url": "https://www.glithero.com/"
+   "url": "https://www.glithero.com/",
+   "text": "Tim Simpson and Sarah van Gameren, London: design that captures and shows the moment of making."
   },
   {
    "id": "random-international",
    "title": "Random International",
    "type": "person",
    "parent": "just-talented",
-   "url": "https://www.random-international.com/"
+   "url": "https://www.random-international.com/",
+   "text": "An art collective that makes installations about how people and machines behave together."
   },
   {
    "id": "roman-signer",
    "title": "Roman Signer",
    "type": "person",
    "parent": "just-talented",
-   "url": "https://www.romansigner.ch/"
+   "url": "https://www.romansigner.ch/",
+   "text": "Swiss artist of \"action sculptures\": short events with explosions, water, wind and time."
   },
   {
    "id": "noam-toran-2",
    "title": "Noam Toran",
    "type": "person",
    "parent": "just-talented",
-   "url": "http://www.noamtoran.com/"
+   "url": "http://www.noamtoran.com/",
+   "text": "Designer and artist whose objects and films tell fictional stories about everyday life."
   },
   {
    "id": "nelly-ben-hayoun",
    "title": "Nelly Ben Hayoun",
    "type": "person",
    "parent": "just-talented",
-   "url": "https://nellyben.com/"
+   "url": "https://nellyben.com/",
+   "text": "Designer of experiences who brings space science, music and the public together."
   },
   {
    "id": "michael-sailstorfer",
    "title": "Michael Sailstorfer",
    "type": "person",
    "parent": "just-talented",
-   "url": "https://sailstorfer.com/"
+   "url": "https://sailstorfer.com/",
+   "text": "German sculptor who turns everyday things and processes into sculpture."
   },
   {
    "id": "maywa-denki",
    "title": "Maywa Denki",
    "type": "person",
    "parent": "just-talented",
-   "url": "https://www.maywadenki.com/"
+   "url": "https://www.maywadenki.com/",
+   "text": "Nobumichi Tosa's art unit from Japan: nonsense machines and instruments, shown like a company's products."
   },
   {
    "id": "marti-guixe",
    "title": "Marti Guixe",
    "type": "person",
    "parent": "just-talented",
-   "url": "https://www.guixe.com/"
+   "url": "https://www.guixe.com/",
+   "text": "Catalan designer who calls himself an ex-designer: food design and ideas over objects."
   },
   {
    "id": "maarten-baas",
    "title": "Maarten Baas",
    "type": "person",
    "parent": "just-talented",
-   "url": "https://maartenbaas.com/"
+   "url": "https://maartenbaas.com/",
+   "text": "Dutch designer whose furniture and clocks play with time, chance and performance."
   },
   {
    "id": "graffiti-research-lab",
@@ -2037,14 +2373,16 @@
    "links": [
     "physical-and-digital"
    ],
-   "url": "https://graffitiresearchlab.com/"
+   "url": "https://graffitiresearchlab.com/",
+   "text": "A group that gives open-source tools for writing on the city with light and electronics."
   },
   {
    "id": "olafur-eliasson",
    "title": "Olafur Eliasson",
    "type": "person",
    "parent": "just-talented",
-   "url": "https://olafureliasson.net/"
+   "url": "https://olafureliasson.net/",
+   "text": "Danish-Icelandic artist who works with light, water and air to make people aware of perception."
   },
   {
    "id": "domestic-data-streamers",
@@ -2054,35 +2392,40 @@
    "links": [
     "data-and-consciousness"
    ],
-   "url": "https://www.domesticstreamers.com/"
+   "url": "https://www.domesticstreamers.com/",
+   "text": "A Barcelona studio that turns data into experiences people can touch and talk about."
   },
   {
    "id": "zach-gage",
    "title": "Zach Gage",
    "type": "person",
    "parent": "just-talented",
-   "url": "https://stfj.net/"
+   "url": "https://stfj.net/",
+   "text": "Game designer whose games are simple, clever and often about how games work."
   },
   {
    "id": "tim-hunkin",
    "title": "Tim Hunkin",
    "type": "person",
    "parent": "just-talented",
-   "url": "https://www.timhunkin.com/"
+   "url": "https://www.timhunkin.com/",
+   "text": "English engineer, cartoonist and maker of comic coin-operated machines."
   },
   {
    "id": "jason-eppink",
    "title": "Jason Eppink",
    "type": "person",
    "parent": "just-talented",
-   "url": "https://jasoneppink.com/"
+   "url": "https://jasoneppink.com/",
+   "text": "Artist and curator of playful interventions in public space."
   },
   {
    "id": "sophie-calle",
    "title": "Sophie Calle",
    "type": "person",
    "parent": "just-talented",
-   "url": "https://www.perrotin.com/en/artists/sophie-calle"
+   "url": "https://www.perrotin.com/en/artists/sophie-calle",
+   "text": "French artist who turns her own life and other people's into stories, rules and games."
   },
   {
    "id": "extrapolation-factory",
@@ -2092,7 +2435,8 @@
    "links": [
     "cycles-and-innovation"
    ],
-   "url": "https://extrapolationfactory.com/"
+   "url": "https://extrapolationfactory.com/",
+   "text": "A studio of futures research that turns possible futures into objects and workshops."
   },
   {
    "id": "works",
@@ -2110,7 +2454,13 @@
    "by": "Saron Paz",
    "year": "2011",
    "place": "Mediamatic, Amsterdam",
-   "url": "https://saronpaz.com/portfolio/piecederesistance/"
+   "url": "https://saronpaz.com/portfolio/piecederesistance/",
+   "img": "https://saronpaz.com/images/piecederesistance/thumb.webp",
+   "links": [
+    "story",
+    "people-from-different-disciplines",
+    "discussion-and-hands-on-experience"
+   ]
   },
   {
    "id": "w-letraset",
@@ -2127,7 +2477,8 @@
    "url": "https://saronpaz.com/portfolio/letraset/",
    "why": {
     "w-houseproud": "Both open a crack between private and public and let the person in the street speak."
-   }
+   },
+   "img": "https://saronpaz.com/images/letraset/thumb.webp"
   },
   {
    "id": "w-storystore",
@@ -2144,7 +2495,8 @@
    "url": "https://saronpaz.com/portfolio/storystore/",
    "why": {
     "w-piece-de-resistance": "In both, the story is the value and the object only carries it."
-   }
+   },
+   "img": "https://saronpaz.com/images/storystore/thumb.webp"
   },
   {
    "id": "w-houseproud",
@@ -2161,7 +2513,8 @@
    "url": "https://saronpaz.com/portfolio/houseproud/",
    "why": {
     "w-intercourse": "The window and the plate: two thresholds where home meets whoever is outside."
-   }
+   },
+   "img": "https://saronpaz.com/images/houseproud/thumb.webp"
   },
   {
    "id": "w-guerillagreen",
@@ -2178,7 +2531,8 @@
    "url": "https://saronpaz.com/portfolio/guerillagreen/",
    "why": {
     "w-letraset": "Both invite the public to change a city space without asking permission."
-   }
+   },
+   "img": "https://saronpaz.com/images/guerillagreen/thumb.webp"
   },
   {
    "id": "w-solidsilhouette",
@@ -2267,27 +2621,40 @@
    "url": "https://saronpaz.com/portfolio/backoffice/",
    "why": {
     "w-storystore": "Both bring an experience into a place where people usually only buy, sell or work."
-   }
+   },
+   "year": "2017",
+   "place": "Klarna",
+   "img": "https://saronpaz.com/images/backoffice/thumb.webp"
   },
   {
    "id": "w-oneliner",
    "title": "OneLiner",
    "type": "work",
    "parent": "works",
-   "text": "Description coming.",
+   "text": "A person and an AI draw one picture together, one line at a time. What is studied is not the picture but the relationship: what the person does after watching the machine draw. Developed in nine sessions, October to November 2026.",
    "by": "Saron Paz",
    "status": "prototype exists",
-   "draft": true
+   "year": "2026",
+   "links": [
+    "human-and-machine",
+    "creative",
+    "visual",
+    "people-from-different-disciplines"
+   ]
   },
   {
    "id": "w-subtext",
    "title": "SubText",
    "type": "work",
    "parent": "works",
-   "text": "Description coming.",
+   "text": "Text becomes LED blinks in Morse code, and a phone camera turns the blinks back into text, in English or Hebrew.",
    "by": "Saron Paz",
    "status": "to be submitted in Amsterdam",
-   "draft": true
+   "year": "2026",
+   "links": [
+    "physical-and-digital",
+    "senses-and-sensors"
+   ]
   },
   {
    "id": "w-powers-of-soap",
@@ -3194,30 +3561,33 @@
    "title": "Computer, tool, interface, agent, entity",
    "type": "idea",
    "parent": "entities",
-   "text": "The continuum: Computer → Tool → Interface → Agent → Entity.",
+   "text": "The continuum: Computer → Tool → Interface → Agent → Entity. A computer calculates; a tool is used; an interface is a meeting point; an agent acts for you; an entity is met as an other, with its own presence.",
    "links": [
     "human-and-machine"
-   ]
+   ],
+   "draft": true
   },
   {
    "id": "entities-not-tools",
    "title": "Entities, not tools",
    "type": "idea",
    "parent": "entities",
-   "text": "Hebrew has no neutral gender, so a speaker gives a system a gender without noticing.",
+   "text": "A tool is used; an entity is met. Once a system senses, remembers, answers and changes over time, people stop using it and start relating to it. Hebrew has no neutral gender, so a speaker gives a system a gender without noticing: the language already treats it as someone.",
    "links": [
     "w-doppelganger"
-   ]
+   ],
+   "draft": true
   },
   {
    "id": "variables-of-an-entity",
    "title": "Variables of an entity",
    "type": "idea",
    "parent": "entities",
-   "text": "Embodiment · Perception · Memory · Agency · Expression · Vulnerability · Reciprocity · Time",
+   "text": "Embodiment · Perception · Memory · Agency · Expression · Vulnerability · Reciprocity · Time. The more of these an artificial object has, the more it is met as an entity rather than used as a tool.",
    "links": [
     "animatronics"
-   ]
+   ],
+   "draft": true
   },
   {
    "id": "the-relationship-is-the-unit",
@@ -3336,7 +3706,9 @@
    "parent": "open-questions",
    "links": [
     "three-tendencies"
-   ]
+   ],
+   "text": "The research proposes three tendencies of makers: Globe Explorers, Garage Inventors, Mad Scientists. Will they hold up against what the workshops show?",
+   "draft": true
   },
   {
    "id": "q-one-project",
@@ -3373,23 +3745,31 @@
    "title": "Point of View",
    "type": "work",
    "parent": "works",
-   "text": "A permanent public work in San Francisco and Haifa.",
+   "text": "PointOfView connects cities across the seas through an interactive installation that uses lighthouses on the shores of cities around the world. The public is invited to visit the lighthouse close to them and use a specialized digital binoculars in order to observe the view seen from a different lighthouse elsewhere in the world. The viewed area will be marked by a light projector that will both light the observed…",
    "links": [
     "public-sphere"
    ],
-   "by": "Saron Paz"
+   "by": "Saron Paz",
+   "year": "2018",
+   "place": "San Fransisco Arts Comission",
+   "url": "https://saronpaz.com/portfolio/pointofview/",
+   "img": "https://saronpaz.com/images/pointofview/thumb.webp"
   },
   {
    "id": "w-simonsays",
    "title": "SimonSays",
    "type": "work",
    "parent": "works",
-   "text": "A permanent public work in Kiryat Gat.",
+   "text": "SimonSays is a spacial recreation of the classic SIMON) electronic memory game. As a part of the Intel Urban Experience initiative we decided to stretch the game over an entire field, identify layer moves using camera detection technology and by both change the whole game dynamic and turn it into a group, physical, spread out and cooperative game. SimonSays can also become a platform for future game mechanism…",
    "links": [
     "public-sphere",
     "play-game"
    ],
-   "by": "Saron Paz"
+   "by": "Saron Paz",
+   "year": "2017",
+   "place": "Intel",
+   "url": "https://saronpaz.com/portfolio/simonsays/",
+   "img": "https://saronpaz.com/images/simonsays/thumb.webp"
   },
   {
    "id": "w-hexagonshifters",
@@ -3407,24 +3787,31 @@
    "title": "MirrorMirror",
    "type": "work",
    "parent": "works",
-   "text": "A permanent public work in Jerusalem.",
+   "text": "MirrorMirror is an interactive video mirror installation. It was first tried out at GeekPicnic in 2016 and later installed at Hansen House,",
    "links": [
     "public-sphere",
     "the-mirror"
    ],
-   "by": "Saron Paz"
+   "by": "Saron Paz",
+   "year": "2016",
+   "place": "Hansen House, Jerusalem",
+   "url": "https://saronpaz.com/portfolio/mirrormirror/",
+   "img": "https://saronpaz.com/images/mirrormirror/thumb.webp"
   },
   {
    "id": "w-mondaymakers",
    "title": "mondayMakers",
    "type": "work",
    "parent": "works",
-   "text": "Maker experiments inside a company: mFocus · mSign · mGong.",
+   "text": "Our work environment shapes our everyday experience, productivity and well-being. mondayMakers is the makers team at monday.com: a team of multi-talented, multi-skilled creators who turn workspaces into dynamic, human-centred environments that foster creativity, focus and collaboration. We blend the physical and digital realms to create smart-office devices that translate company culture into real-life experiences…",
    "links": [
     "work-environment",
     "inspire-build-tweak-invent"
    ],
-   "by": "Saron Paz"
+   "by": "Saron Paz",
+   "year": "2024–2026",
+   "place": "monday.com",
+   "url": "https://saronpaz.com/portfolio/mondaymakers/"
   },
   {
    "id": "entity-building-workshop",
@@ -3479,7 +3866,8 @@
    "text": "I-It and I-Thou. The \"between\" as the space of relationship.",
    "links": [
     "the-space-between"
-   ]
+   ],
+   "url": "https://en.wikipedia.org/wiki/I_and_Thou"
   },
   {
    "id": "emmanuel-levinas",
@@ -3488,7 +3876,9 @@
    "parent": "known",
    "links": [
     "entities"
-   ]
+   ],
+   "text": "Philosopher of the face-to-face encounter: the face of the Other calls us to responsibility.",
+   "url": "https://en.wikipedia.org/wiki/Emmanuel_Levinas"
   },
   {
    "id": "resnick-lifelong-kindergarten",
@@ -3499,7 +3889,8 @@
    "links": [
     "play-as-a-way-of-knowing",
     "seymour-papert-constructionism"
-   ]
+   ],
+   "url": "https://mitpress.mit.edu/9780262536134/lifelong-kindergarten/"
   },
   {
    "id": "seymour-papert-constructionism",
@@ -3509,7 +3900,8 @@
    "text": "Learning by making.",
    "links": [
     "designtinkering"
-   ]
+   ],
+   "url": "https://en.wikipedia.org/wiki/Constructionism_(learning_theory)"
   },
   {
    "id": "lucy-suchman-human-machine-reconfigurations",
@@ -3530,7 +3922,8 @@
    "text": "The machine as a mirror. The basis of the mirror and its reflection.",
    "links": [
     "the-mirror"
-   ]
+   ],
+   "url": "https://en.wikipedia.org/wiki/Sherry_Turkle"
   },
   {
    "id": "more-than-human-design",
@@ -3550,7 +3943,8 @@
    "parent": "known",
    "links": [
     "research-tool"
-   ]
+   ],
+   "text": "Elisa Giaccardi and others: things fitted with sensors and cameras give researchers a view of everyday life from the object's side."
   },
   {
    "id": "claire-petitmengin-micro-phenomenology",
@@ -3559,7 +3953,8 @@
    "parent": "known",
    "links": [
     "layer-feeling"
-   ]
+   ],
+   "text": "An interview method that helps a person describe a lived moment in fine detail, before it turns into opinion."
   },
   {
    "id": "david-williamson-shaffer-quantitative-ethnography",
@@ -3568,7 +3963,8 @@
    "parent": "known",
    "links": [
     "analysis-and-output"
-   ]
+   ],
+   "text": "A method that joins close reading of what people say and do with statistics, including Epistemic Network Analysis."
   },
   {
    "id": "desjardins-and-ball-first-person-research",
@@ -3577,7 +3973,8 @@
    "parent": "known",
    "links": [
     "the-mirror"
-   ]
+   ],
+   "text": "Audrey Desjardins and Aubree Ball on first-person research in design: the designer studies their own lived experience."
   },
   {
    "id": "richard-sennett-the-craftsman",
@@ -3587,7 +3984,9 @@
    "links": [
     "makers",
     "embodied-knowledge"
-   ]
+   ],
+   "text": "Richard Sennett, 2008. The craftsman's skill and thinking grow through the hand and through repetition.",
+   "url": "https://en.wikipedia.org/wiki/The_Craftsman"
   },
   {
    "id": "tim-ingold-making",
@@ -3597,7 +3996,9 @@
    "links": [
     "makers",
     "anthropology-of-objects"
-   ]
+   ],
+   "text": "Tim Ingold, 2013. Making as a correspondence between maker and material, not a plan imposed on matter.",
+   "url": "https://en.wikipedia.org/wiki/Tim_Ingold"
   },
   {
    "id": "donald-schon-the-reflective-practitioner",
@@ -3606,6 +4007,671 @@
    "parent": "known",
    "links": [
     "the-mirror"
+   ],
+   "text": "Donald Schön, 1983. Professionals think in action, reflecting while they work.",
+   "url": "https://en.wikipedia.org/wiki/The_Reflective_Practitioner"
+  },
+  {
+   "id": "data-physicalization",
+   "title": "Data physicalization",
+   "type": "source",
+   "parent": "known",
+   "text": "Turning data into physical objects that people can touch and keep (Yvonne Jansen and others).",
+   "links": [
+    "analysis-and-output"
+   ],
+   "url": "https://dataphys.org/"
+  },
+  {
+   "id": "johan-huizinga-homo-ludens",
+   "title": "Johan Huizinga: Homo Ludens",
+   "type": "source",
+   "parent": "known",
+   "text": "Johan Huizinga, 1938. Play is older than culture, and culture grows in play.",
+   "links": [
+    "play-as-a-way-of-knowing",
+    "play-game"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Homo_Ludens"
+  },
+  {
+   "id": "roger-caillois-man-play-and-games",
+   "title": "Roger Caillois: Man, Play and Games",
+   "type": "source",
+   "parent": "known",
+   "text": "Roger Caillois, 1958. Four kinds of play: competition, chance, imitation and vertigo.",
+   "links": [
+    "play-as-a-way-of-knowing",
+    "games"
+   ],
+   "url": "https://en.wikipedia.org/wiki/Man,_Play_and_Games"
+  },
+  {
+   "id": "w-actionlaser",
+   "title": "ActionLaser",
+   "type": "work",
+   "parent": "works",
+   "text": "The ActionLaser is a brand new product that takes the tech we have developed for the ActionPainter and brings it to a whole different world. The ActionLaser is based on a laser spirograph that can be controlled by a smartphone. Here is us taking it for a spin. The ActionLaser was exhibited at the Jerusalem Science Museum makers fair",
+   "by": "Saron Paz",
+   "url": "https://saronpaz.com/portfolio/actionlaser/",
+   "year": "2013",
+   "place": "Jerusalem Science Museum makers fair",
+   "img": "https://saronpaz.com/images/actionlaser/thumb.webp",
+   "links": [
+    "human-and-machine",
+    "museums",
+    "maker-movement",
+    "makers"
+   ]
+  },
+  {
+   "id": "w-actionpainter",
+   "title": "ActionPainter",
+   "type": "work",
+   "parent": "works",
+   "text": "The Action Painter application offers users an expressive & creative experience that works the body and stimulates the soul. The inspiration for the painting act can be found in the artistic genre of Action Painting attributed to Jackson Pollock. As in traditional Action Painting, the heart of the matter is the artistic act",
+   "by": "Saron Paz",
+   "url": "https://saronpaz.com/portfolio/actionpainter/",
+   "year": "2013",
+   "place": "Google Israel, Fresh Paint Art Fair, Google Zeitgeist London, Google NY, Google Seoul, MusraraMix Festival",
+   "img": "https://saronpaz.com/images/actionpainter/thumb.webp",
+   "links": [
+    "human-and-machine",
+    "creative",
+    "visual",
+    "physi-digi"
+   ]
+  },
+  {
+   "id": "w-artists-of-the-world-unite",
+   "title": "Artists of the World Unite",
+   "type": "work",
+   "parent": "works",
+   "text": "“Artists of the World Unite” is Inbal Hoffman & Saron Paz’s call for establishing an artists' coalition to confront art institutions, including the Tel Aviv Museum of Art, in a nod to Karl Marx's slogan for establishing a workers' union to confront the capitalist regime. Their miniature model, which continues Hoffman's ongoing preoccupation with scale, emphasizes the connection between labor and value: every tiny…",
+   "by": "Saron Paz",
+   "url": "https://saronpaz.com/portfolio/artists-of-the-world-unite/",
+   "year": "2026",
+   "place": "Tel Aviv Museum of Art",
+   "img": "https://saronpaz.com/images/artists-of-the-world-unite/thumb.webp",
+   "links": [
+    "museums",
+    "retail",
+    "economics"
+   ]
+  },
+  {
+   "id": "w-bitween",
+   "title": "BitWeen",
+   "type": "work",
+   "parent": "works",
+   "text": "BitWeen is a series of interactive game installation inspired by the classic pong game. In our different versions we take a more experience based approach.",
+   "by": "Saron Paz",
+   "url": "https://saronpaz.com/portfolio/bitween/",
+   "year": "2017",
+   "place": "MadaTech - The Israel National Museum of Science Technology & Space",
+   "img": "https://saronpaz.com/images/bitween/thumb.webp",
+   "links": [
+    "play-game",
+    "games",
+    "physi-digi"
+   ]
+  },
+  {
+   "id": "w-boombox",
+   "title": "BoomBox",
+   "type": "work",
+   "parent": "works",
+   "text": "BoomBox is an accumulative musical instrument. Users are invited to put together an electric drumstick made of an electromagnet, a hammer and a drum made of PVC pipe and a lid made of a material of their choice. After users finish building their drum stick they can add it to the BoomBox and add their beat to the",
+   "by": "Saron Paz",
+   "url": "https://saronpaz.com/portfolio/boombox/",
+   "year": "2015",
+   "place": "Bloomfield Science Museum, Jerusalem.",
+   "img": "https://saronpaz.com/images/boombox/thumb.webp",
+   "links": [
+    "music",
+    "people-from-different-disciplines",
+    "discussion-and-hands-on-experience"
+   ]
+  },
+  {
+   "id": "w-boomshack",
+   "title": "BoomShack",
+   "type": "work",
+   "parent": "works",
+   "text": "BoomShack is a social percussion instrument. Using a controlled set of electronic drumsticks, the audience is invited to play around with the beats that resonate from everyday objects and join together in group harmony. BoomShack was commissioned by Sounds In The Old City Festival, Jerusalem",
+   "by": "Saron Paz",
+   "url": "https://saronpaz.com/portfolio/boomshack/",
+   "year": "2017",
+   "place": "Sounds In The Old City Festival",
+   "img": "https://saronpaz.com/images/boomshack/thumb.webp",
+   "links": [
+    "public-sphere",
+    "music",
+    "physical-and-digital",
+    "people-from-different-disciplines"
+   ]
+  },
+  {
+   "id": "w-brainmatters",
+   "title": "BrainMatters",
+   "type": "work",
+   "parent": "works",
+   "text": "BrainMatters is a creative platform for interactive projects that make use of Brain Computer Interface (BCI). BrainMatters was first launched during BrainTech conference 2013. MUSES – a BrainMachine interface",
+   "by": "Saron Paz",
+   "url": "https://saronpaz.com/portfolio/brainmatters-2/",
+   "year": "2013",
+   "place": "BrainTech conference",
+   "img": "https://saronpaz.com/images/brainmatters-2/thumb.webp",
+   "links": [
+    "human-and-machine"
+   ]
+  },
+  {
+   "id": "w-causeandeffect",
+   "title": "Cause&Effect",
+   "type": "work",
+   "parent": "works",
+   "text": "Cause&Effect is our way of honoring the amazing legacy of Rube Goldberg Rube Goldberg machines encompass all we love and believe in what we do. The heart and soul of such machines is pure experience and joy and absolutely none practicality what so ever. So sometimes we just do them for fun, sometimes we use them in workshops and every now and then we get to make special Rube Goldberg delight. Here are a few worth…",
+   "by": "Saron Paz",
+   "url": "https://saronpaz.com/portfolio/causeandeffect/",
+   "year": "2013",
+   "place": "Google Israel, Fresh Paint Art Fair, Google Zeitgeist London, Google NY, Google Seoul, MusraraMix Festival",
+   "img": "https://saronpaz.com/images/causeandeffect/thumb.webp",
+   "links": [
+    "human-and-machine",
+    "maker-movement",
+    "makers",
+    "physical-and-digital"
+   ]
+  },
+  {
+   "id": "w-characterflow",
+   "title": "CharacterFlow",
+   "type": "work",
+   "parent": "works",
+   "text": "CharacterFlow was made for \"Exit Strategies\", an outdoor art event in Tel Aviv-Yafo in May 2020. As the city came out of the first COVID-19 lockdown and its streets were still empty, the municipality and the Rabinovich Foundation for the Arts invited local artists to create works close to their own homes, where neighbours could come across them on a walk around the block. I set up a drawing machine, a wall-hung pen…",
+   "by": "Saron Paz",
+   "url": "https://saronpaz.com/portfolio/characterflow/",
+   "year": "2020",
+   "place": "Exit Strategies, Tel Aviv-Yafo",
+   "img": "https://saronpaz.com/images/characterflow/thumb.webp",
+   "links": [
+    "public-sphere",
+    "human-and-machine",
+    "creative",
+    "visual"
+   ]
+  },
+  {
+   "id": "w-commonsense",
+   "title": "CommonSense",
+   "type": "work",
+   "parent": "works",
+   "text": "This interactive installation generates a dynamic eco-system, consisting of the audience’s thoughts. By using the application, every participant can create his own organism, which consists of an icon, a color and a word. This organism is charged with personal meaning, as it is joins the collective group of organisms, thus altering the collective action and its diverse meanings. This project was done in collaboration…",
+   "by": "Saron Paz",
+   "url": "https://saronpaz.com/portfolio/commonsense/",
+   "year": "2014 | 2016",
+   "place": "Fishman Group & Fresh Paint art fair | Herzliya Museum",
+   "img": "https://saronpaz.com/images/commonsense/thumb.webp",
+   "links": [
+    "people-from-different-disciplines",
+    "discussion-and-hands-on-experience",
+    "physi-digi"
+   ]
+  },
+  {
+   "id": "w-deusexmachina",
+   "title": "DeusExMachina",
+   "type": "work",
+   "parent": "works",
+   "text": "DeusExMachina is an installation that exhibits an alternative. An alternative economic structure and an alternative form of entertainment. The destruction vending machine is selling an experience, users sacrifice a personal object in order to experience the exhilarating sensation of observing their belongings being broken to pieces by a falling metal wrecking ball. A world in which materials and commodities have…",
+   "by": "Saron Paz",
+   "url": "https://saronpaz.com/portfolio/deusexmachina/",
+   "year": "2014",
+   "place": "Benyamini contemporary Ceramics Centre",
+   "img": "https://saronpaz.com/images/deusexmachina/thumb.webp",
+   "links": [
+    "human-and-machine",
+    "retail",
+    "economics"
+   ]
+  },
+  {
+   "id": "w-dotdotdot",
+   "title": "DotDotDot",
+   "type": "work",
+   "parent": "works",
+   "text": "DotDotDot is an exploration of collective creativity. It is an interactive drawing installation that invites users to connect dot to dot. participants can use any light source to draw, obviously the most convenient would be their smartphone flashlight. There are a few drawing modes determined by the amount of dots taking part in the",
+   "by": "Saron Paz",
+   "url": "https://saronpaz.com/portfolio/dotdotdot/",
+   "img": "https://saronpaz.com/images/dotdotdot/thumb.webp",
+   "links": [
+    "physical-and-digital",
+    "creative",
+    "visual",
+    "people-from-different-disciplines"
+   ]
+  },
+  {
+   "id": "w-dutyfree",
+   "title": "DutyFree",
+   "type": "work",
+   "parent": "works",
+   "text": "To know how to free oneself is nothing; the arduous thing is to know what to do with one’s freedom’ Andre Gide Duty/Free is a peek into the dynamic, authentic and autonomic creative process of the Sandberg Institute Applied Arts department students. Where different backgrounds, disciplines, points of view and experiences meet. It is a union of microcosms, a celebration of free thinking and making. Participants…",
+   "by": "Saron Paz",
+   "url": "https://saronpaz.com/portfolio/dutyfree/",
+   "year": "2011",
+   "place": "Sandberg Institute, Amsterdam",
+   "img": "https://saronpaz.com/images/dutyfree/thumb.webp",
+   "links": [
+    "people-from-different-disciplines",
+    "discussion-and-hands-on-experience",
+    "physi-digi"
+   ]
+  },
+  {
+   "id": "w-eyecandy",
+   "title": "EyeCandy",
+   "type": "work",
+   "parent": "works",
+   "text": "Eye Candy is a site specific proposal for a electromechanical interactive installation in the Elite junction in Ramat Gan, Israel. The Junction is known for being the historic location of the Elite chocolate factory. Children’s songs have been written on the smell of chocolate that filled the air around the factory and stirred the minds and bodies by",
+   "by": "Saron Paz",
+   "url": "https://saronpaz.com/portfolio/eyecandy/",
+   "img": "https://saronpaz.com/images/eyecandy/thumb.webp",
+   "links": [
+    "public-sphere",
+    "human-and-machine",
+    "physical-and-digital",
+    "play-game"
+   ]
+  },
+  {
+   "id": "w-grandgesture",
+   "title": "GrandGesture",
+   "type": "work",
+   "parent": "works",
+   "text": "GrandGesture is a touchless interface for exploring 3D models of real places on a large screen. Standing in front of the screen, a person pans, zooms, rotates and moves up and down through the model with simple hand gestures, picked up by a camera. The first version was commissioned by vHive, whose drones turn sites such as communication towers into detailed 3D models, so that teams could fly through those models…",
+   "by": "Saron Paz",
+   "url": "https://saronpaz.com/portfolio/grandgesture/",
+   "year": "2022, 2024",
+   "place": "vHive | monday.com",
+   "img": "https://saronpaz.com/images/grandgesture/thumb.webp",
+   "links": [
+    "human-and-machine",
+    "physical-and-digital",
+    "senses-and-sensors"
+   ]
+  },
+  {
+   "id": "w-haphazard",
+   "title": "HapHazard",
+   "type": "work",
+   "parent": "works",
+   "text": "A Playful Random Light System It started with the thought of how to create a simple unpredictable electronic",
+   "by": "Saron Paz",
+   "url": "https://saronpaz.com/portfolio/haphazard/",
+   "year": "2010",
+   "img": "https://saronpaz.com/images/haphazard/thumb.webp",
+   "links": [
+    "physical-and-digital"
+   ]
+  },
+  {
+   "id": "w-jerusalem-mini-maker-faire",
+   "title": "Jerusalem Mini Maker Faire",
+   "type": "work",
+   "parent": "works",
+   "text": "Jerusalem Mini Maker Faire is a two-day festival of creativity, invention, design, technology and music at the Science Museum in Jerusalem, part of the international Maker Faire series and the only one of its kind in Israel. Dozens of makers, artists and inventors from all over the country take over the museum and show their projects to children, young people and families: interactive works, workshops, performances…",
+   "by": "Saron Paz",
+   "url": "https://saronpaz.com/portfolio/jerusalem-mini-maker-faire/",
+   "year": "2015–2017",
+   "place": "Science Museum Jerusalem",
+   "img": "https://saronpaz.com/images/jerusalem-mini-maker-faire/thumb.webp",
+   "links": [
+    "music",
+    "human-and-machine",
+    "museums",
+    "maker-movement"
+   ]
+  },
+  {
+   "id": "w-keynote",
+   "title": "KeyNote",
+   "type": "work",
+   "parent": "works",
+   "text": "KeyNote is a calling for a new conversation conduct in office meetings. It is a device through which you can both acquire data about meetings, analyze the data to figure out your organizational culture and then re configure the same device in order to promote and entice a new and improved course of",
+   "by": "Saron Paz",
+   "url": "https://saronpaz.com/portfolio/keynote/",
+   "year": "2021",
+   "img": "https://saronpaz.com/images/keynote/thumb.webp",
+   "links": [
+    "work-environment"
+   ]
+  },
+  {
+   "id": "w-leapoffaith",
+   "title": "LeapOfFaith",
+   "type": "work",
+   "parent": "works",
+   "text": "LeapOfFaith is a test of ones true engagement to another. The ring is designed to resemble a classic diamond ring with one twist – the diamond is completely hidden from sight and covered by a golden crust. As its name the LeapOfFaith is a testament to the saying ‘seeing is not believing’ and a brave commitment to true",
+   "by": "Saron Paz",
+   "url": "https://saronpaz.com/portfolio/leapoffaith/",
+   "year": "2012",
+   "place": "Dana Halevy",
+   "img": "https://saronpaz.com/images/leapoffaith/001.webp",
+   "links": [
+    "human-and-machine"
+   ]
+  },
+  {
+   "id": "w-lineofsight",
+   "title": "LineOfSight",
+   "type": "work",
+   "parent": "works",
+   "text": "LineOfSight is a dynamic light installation. Using an individually addressable programmable light string and a proprietary mapping software LineOfSight can create diverse shaped screens. After a careful calibration process images and videos can be projected and viewed fully only from a specific perspective point of view. We will keep updating with new creative configurations that come our",
+   "by": "Saron Paz",
+   "url": "https://saronpaz.com/portfolio/lineofsight/",
+   "img": "https://saronpaz.com/images/lineofsight/thumb.webp",
+   "links": [
+    "physical-and-digital",
+    "physi-digi"
+   ]
+  },
+  {
+   "id": "w-makelab-global-network",
+   "title": "MakeLab Global Network",
+   "type": "work",
+   "parent": "works",
+   "text": "MakeLab is an Israeli community makerspace concept, founded by Avi Ostfeld: open labs where anyone can walk in and use laser cutters, 3D printers, electronics benches and wood and metal tools, for free, with workshops, courses and community events around them. Starting from MakeLab Yehud-Monosson, the idea grew into a network, and with the Israeli Ministry of Foreign Affairs it travelled to West Africa, together…",
+   "by": "Saron Paz",
+   "url": "https://saronpaz.com/portfolio/makelab-global-network/",
+   "year": "2021–2023",
+   "place": "MakeLab Network, Israeli Ministry of Foreign Affairs",
+   "img": "https://saronpaz.com/images/makelab-global-network/thumb.webp",
+   "links": [
+    "play-game",
+    "games",
+    "human-and-machine",
+    "maker-movement"
+   ]
+  },
+  {
+   "id": "w-makeree",
+   "title": "Makeree",
+   "type": "work",
+   "parent": "works",
+   "text": "Makeree is an app-course that will take you step by step in the process of becoming a maker. A set of instructions will explain how to bring to life numerous exciting projects, while acquiring knowledge and earning points as you advance. We are privileged to team up with the guys from Free Time Academy™ in order to create the most exciting, beautiful and fun introduction to the Maker experience",
+   "by": "Saron Paz",
+   "url": "https://saronpaz.com/portfolio/makeree/",
+   "year": "2015",
+   "place": "Free Time Academy",
+   "img": "https://saronpaz.com/images/makeree/thumb.webp",
+   "links": [
+    "human-and-machine",
+    "maker-movement",
+    "makers",
+    "physical-and-digital"
+   ]
+  },
+  {
+   "id": "w-massmess",
+   "title": "MassMess",
+   "type": "work",
+   "parent": "works",
+   "text": "‘We know the price of everything but the value of nothing.’ —Oscar",
+   "by": "Saron Paz",
+   "url": "https://saronpaz.com/portfolio/massmess/",
+   "year": "2010",
+   "place": "XUZHOU MUSEUM OF ART, XUZHOU CHINA.",
+   "img": "https://saronpaz.com/images/massmess/thumb.webp",
+   "links": [
+    "retail",
+    "economics"
+   ]
+  },
+  {
+   "id": "w-mischief",
+   "title": "MisChief",
+   "type": "work",
+   "parent": "works",
+   "text": "As part of the DareGround project i created a series of toys that challenge the so called innocence of children. Through these toys kids can explore their malicious nature and play, break, tear and poke. The Wear&Tear doll is created through tearing it apart and making it your",
+   "by": "Saron Paz",
+   "url": "https://saronpaz.com/portfolio/mischief/",
+   "year": "2010",
+   "img": "https://saronpaz.com/images/mischief/thumb.webp",
+   "links": [
+    "physical-and-digital",
+    "play-game",
+    "growing-up-stages"
+   ]
+  },
+  {
+   "id": "w-misuse",
+   "title": "MisUse",
+   "type": "work",
+   "parent": "works",
+   "text": "BETWEEN TWO EVILS, I ALWAYS PICK THE ONE I NEVER TRIED BEFORE.—Mae West MisUse is a free exploration of the use of the objects that lay around us. While ignoring common manufacturer warnings and parental advisory i ventured into the guilty pleasure of MisUse. Using small add ons i tried out different ways",
+   "by": "Saron Paz",
+   "url": "https://saronpaz.com/portfolio/misuse/",
+   "year": "2008, 2012",
+   "place": "Museum Waterland (NL) | Ramat Gan Museum (IL)",
+   "img": "https://saronpaz.com/images/misuse/thumb.webp"
+  },
+  {
+   "id": "w-pacmanman",
+   "title": "PacManMan",
+   "type": "work",
+   "parent": "works",
+   "text": "PacManMan is an experiment in tangible experiential gaming interfaces. Following the current trend of making vistual games physical sought of a way to make the transition a fresh experience of the game that would add a 3rd and 4rth dimension to the virtual existing interface. Taking the most classic of games – Pac Man and taking it to the next level. So we made a Pac Man headset which actually turns the player into…",
+   "by": "Saron Paz",
+   "url": "https://saronpaz.com/portfolio/pacmanman/",
+   "year": "2015",
+   "img": "https://saronpaz.com/images/pacmanman/thumb.webp",
+   "links": [
+    "play-game",
+    "games"
+   ]
+  },
+  {
+   "id": "w-musraramix",
+   "title": "MusraraMix",
+   "type": "work",
+   "parent": "works",
+   "text": "The MusraraMix Festival is an international multidisciplinary event that takes place in the borderline neighborhood of Musrara and initiated and produced by the Naggar Multidisciplinary School of Art and Society, Musrara. The festival is a hub of artistic and social happenings, embodying the political and cultural essence of Jerusalem and Israel. Every year the festival is based around one theme. We believe in the…",
+   "by": "Saron Paz",
+   "url": "https://saronpaz.com/portfolio/musraramix/",
+   "year": "2012 - 2014, 2017",
+   "place": "Musrara Mix Festival",
+   "img": "https://saronpaz.com/images/musraramix/thumb.webp",
+   "links": [
+    "physi-digi",
+    "senses-and-sensors"
+   ]
+  },
+  {
+   "id": "w-priceless",
+   "title": "PriceLess",
+   "type": "work",
+   "parent": "works",
+   "text": "A ring that leaves a precious useless leftover. The casting of the rings is made with a technique developed for this project and Each ring is made of a unique zip tie baring a one of a kind serial number. Priceless rings are sold in the web",
+   "by": "Saron Paz",
+   "url": "https://saronpaz.com/portfolio/priceless/",
+   "year": "2008",
+   "img": "https://saronpaz.com/images/priceless/thumb.webp",
+   "links": [
+    "retail",
+    "economics"
+   ]
+  },
+  {
+   "id": "w-saysomething",
+   "title": "SaySomething",
+   "type": "work",
+   "parent": "works",
+   "text": "SaySomething is a social game app made for Google Glass but that can also be used as an Android smartphone app. In the game every user is invited to challenge his fellow player to say any word out loud. Players receive credits according to the reaction speed, ‘trickiness’ of the word, social environment as assigned by the challenge initiator. SaySomething can be used in offices, parties and many other social…",
+   "by": "Saron Paz",
+   "url": "https://saronpaz.com/portfolio/saysomething-2/",
+   "year": "2014",
+   "img": "https://saronpaz.com/images/saysomething-2/thumb.webp",
+   "links": [
+    "play-game",
+    "games",
+    "work-environment",
+    "physi-digi"
+   ]
+  },
+  {
+   "id": "w-sideeffect",
+   "title": "SideEffect",
+   "type": "work",
+   "parent": "works",
+   "text": "Lighting using a heating element as a light source. Following a fascination by objects that generate light not as their main",
+   "by": "Saron Paz",
+   "url": "https://saronpaz.com/portfolio/sideeffect/",
+   "year": "2001",
+   "img": "https://saronpaz.com/images/sideeffect/thumb.webp",
+   "links": [
+    "human-and-machine",
+    "physical-and-digital"
+   ]
+  },
+  {
+   "id": "w-sitespecific",
+   "title": "SiteSpecific",
+   "type": "work",
+   "parent": "works",
+   "text": "SiteSpecific is a new kind of app that takes you out of the smart-phones screen and into the reality that surrounds you. Site specific is an app That lets you activate interactions in the reality that surrounds you. Visitors could download the application, put their smart-phones back in their pockets and move about the festival area. Within the streets of the Musrara neighborhood we installed a few",
+   "by": "Saron Paz",
+   "url": "https://saronpaz.com/portfolio/sitespecific-2/",
+   "year": "2012",
+   "place": "Musrara Mix Festival",
+   "img": "https://saronpaz.com/images/sitespecific-2/thumb.webp",
+   "links": [
+    "public-sphere",
+    "physical-and-digital",
+    "physi-digi"
+   ]
+  },
+  {
+   "id": "w-spacedout",
+   "title": "SpacedOut",
+   "type": "work",
+   "parent": "works",
+   "text": "SpacedOut is a real life remake of the old classic Space Invaders arcade game. Using Drones equipped with light sensors and LED strips we animated the space drones and arranged them in a game formation using a specially developed autonomous flight",
+   "by": "Saron Paz",
+   "url": "https://saronpaz.com/portfolio/spacedout/",
+   "year": "2017",
+   "place": "Geekcon",
+   "img": "https://saronpaz.com/images/spacedout/thumb.webp",
+   "links": [
+    "play-game",
+    "games",
+    "physical-and-digital"
+   ]
+  },
+  {
+   "id": "w-showtell",
+   "title": "Show&Tell",
+   "type": "work",
+   "parent": "works",
+   "text": "The idea for the Show&Tell glove was conceived as a creative solution foreseeing future wearable computers communication. While most components can be minimized and become ‘user friendly’ the keyboard paradigm remains a clumsy solution that is far from compatible with the way we communicate in real life. Sign language is a natural way to communicate, its physical, expressive and engaging. Adopting sign language as…",
+   "by": "Saron Paz",
+   "url": "https://saronpaz.com/portfolio/showtell/",
+   "year": "2011",
+   "place": "Google Israel",
+   "img": "https://saronpaz.com/images/showtell/thumb.webp",
+   "links": [
+    "human-and-machine",
+    "physi-digi"
+   ]
+  },
+  {
+   "id": "w-sunscreen",
+   "title": "SunScreen",
+   "type": "work",
+   "parent": "works",
+   "text": "SunScreen is a public digital natural installation that lights up our day! During the first (and only) ungeekcon makeathon we got a chance to tediously put together 144 servo motors and create the first sunlight pixel screen ever! SunScreen is an attempt to put to good use one of nature’s brightest assets – the sun! During the period of an intense 3 day makeathon we constructed a 144 tile screen and orchestrated…",
+   "by": "Saron Paz",
+   "url": "https://saronpaz.com/portfolio/sunscreen/",
+   "place": "MakeLab Israel",
+   "img": "https://saronpaz.com/images/sunscreen/thumb.webp",
+   "links": [
+    "public-sphere",
+    "maker-movement",
+    "makers",
+    "physical-and-digital"
+   ]
+  },
+  {
+   "id": "w-takeaway",
+   "title": "TakeAway",
+   "type": "work",
+   "parent": "works",
+   "text": "When we travel for a vacation or seeking new adventures in far away places, we tend to pick up souvenirs to ‘preserve the moment’. But since most souvenirs are probably made in china and digital photos of almost every spot on earth are available online for all, how can you actually prove you have been there ? We hope TakeAway to hopefully be a start of a new movement for guerilla memorabilia attractions all around…",
+   "by": "Saron Paz",
+   "url": "https://saronpaz.com/portfolio/takeaway/",
+   "year": "2010",
+   "img": "https://saronpaz.com/images/takeaway/thumb.webp",
+   "links": [
+    "human-and-machine",
+    "memorabilia",
+    "tourism"
+   ]
+  },
+  {
+   "id": "w-thinktank",
+   "title": "ThinkTank",
+   "type": "work",
+   "parent": "works",
+   "text": "Peeling the initial cube unravels various seating arrangements and leaves behind a trail of ‘left overs’ which can be freely designed. The balance between designed shapes and modular interpretation changes as the cube is",
+   "by": "Saron Paz",
+   "url": "https://saronpaz.com/portfolio/thinktank/",
+   "year": "2005",
+   "place": "Contemporary design pavilion, ‘RIHUTIM’ furniture faire, Tel Aviv.",
+   "img": "https://saronpaz.com/images/thinktank/thumb.webp",
+   "links": [
+    "human-and-machine"
+   ]
+  },
+  {
+   "id": "w-tiptone",
+   "title": "TipTone",
+   "type": "work",
+   "parent": "works",
+   "text": "TipTone is a stepping stone side walk that follows a single tune as you walk along the TipTone Path. Users are welcome to walk the walk and follow the beaten path while enjoying a familiar musical masterpiece or be bold and improvise with the given notes a new individual path and musical",
+   "by": "Saron Paz",
+   "url": "https://saronpaz.com/portfolio/tiptone/",
+   "year": "2017",
+   "place": "Sounds In The Old City Festival, Jerusalem || Beer Sheva Light Festival",
+   "img": "https://saronpaz.com/images/tiptone/thumb.webp",
+   "links": [
+    "music"
+   ]
+  },
+  {
+   "id": "w-two-works-one-thought",
+   "title": "Two Works, One Thought",
+   "type": "work",
+   "parent": "works",
+   "text": "A series of posts I write in Hebrew on Facebook. Each one puts two of my works side by side, sometimes twenty years apart, and follows the one thought that connects them. The posts are translated here as closely as I could to the original; each one links back to the Hebrew post. 1 A perfect circle and Leap of",
+   "by": "Saron Paz",
+   "url": "https://saronpaz.com/portfolio/two-works-one-thought/",
+   "year": "2026",
+   "place": "Facebook"
+  },
+  {
+   "id": "w-userfriendly",
+   "title": "UserFriendly",
+   "type": "work",
+   "parent": "works",
+   "text": "A FALLDING CHAIR A chair that ‘demands your attention’ and getting to know it better before you can comfortably sit on",
+   "by": "Saron Paz",
+   "url": "https://saronpaz.com/portfolio/userfriendly/",
+   "year": "2009",
+   "place": "DMY DESIGN FAIR, BERLIN. BAUHAUSARCHIV, BERLIN.",
+   "img": "https://saronpaz.com/images/userfriendly/thumb.webp",
+   "links": [
+    "human-and-machine"
    ]
   }
  ]
