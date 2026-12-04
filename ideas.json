@@ -245,14 +245,16 @@
    "title": "Experience",
    "type": "idea",
    "parent": "creativeengagers",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "A meaningful experience is :\nSensually stimulating - physi-digi, losing the senses, games from the virtual to the actual, distance from meaningless contact.\n(advertising change and revolution)\n\nMemorable - education and the way know how is better than knowledge, the wisdom of the hands and the way learning from experience creates experience.\n(maker movement)\n\ncontextual - connected to people, places and times and makes you aware of a broader picture and details of life, people and situations\n\nTells a tale - a narratives woven through the experience authentic, special entices curiosity and makes you want to run and tell your mates\n\ninteractive, games, play, challenge, discovery, personal, identity\n\nstory and experience are not too “tight”"
   },
   {
    "id": "active",
    "title": "Active",
    "type": "idea",
    "parent": "experience",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Objects that their functionality enhances some kind of experience - like a protective vest, a pair of running shoes, or a very fast car."
   },
   {
    "id": "active-object",
@@ -266,7 +268,8 @@
    "title": "Passive",
    "type": "idea",
    "parent": "experience",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "object which make you feel something just by their presence, their functionality and their story - like weapons, Fashion accessories or expensive stuff."
   },
   {
    "id": "passive-object",
@@ -471,7 +474,8 @@
    "title": "Experience + story",
    "type": "idea",
    "parent": "creativeengagers",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "senses & narrative\n\na story that leads to an experience that leads to a story that leads to a different experience and so on -\n\nMuch like the broken telephone game\nI guess……\n\nMatter Vs Spirit\nMind Vs Body\n\nExperience - Media - Story\n\nWhat i am told would happen\nWhat i think would happen\nWhat actually happened\nWhat i believe just happened\nWhat i understand from what happened\n\nwhat makes a coincidence into a miracle"
   },
   {
    "id": "passive-4",
@@ -551,7 +555,8 @@
    "title": "Games",
    "type": "idea",
    "parent": "active-5",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Games are alternative to reality by themselves and by their own right"
   },
   {
    "id": "vr",
@@ -635,7 +640,8 @@
    "title": "AR",
    "type": "idea",
    "parent": "passive-5",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Augmented reality could be used to create an alternative in real time"
   },
   {
    "id": "movies-books-fairy-tales",
@@ -673,28 +679,32 @@
    "links": [
     "works"
    ],
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Habits, definitions, professions, knowledge, singularity, invention, disciplinary, Big multinational corporations, actions all are towards a nature of stagnation\n\nExperimenting, experience, true experience, knowhow, context, interdisciplinary, Small local startups, Ideas are all the path to authenticity and innovation\n\nlike Buddhist attachment and unattachment\n\nstory and experience are not too “tight”"
   },
   {
    "id": "religion-experiment",
    "title": "Religion experiment",
    "type": "idea",
    "parent": "experiments",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Copy paste motives from religion to other aspects of life and understand what makes it tick\n\nTradition.\n\nRepetition Vs Unique\nPleasure Vs Suffering\nSingle Vs Many"
   },
   {
    "id": "ar-experiment",
    "title": "AR experiment",
    "type": "idea",
    "parent": "experiments",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Augmented reality could be used to create an alternative in real time the question is what reality to choose how can we scan the reality and determine its properties and what kind of alternative can an AI system create or does it need to be a collaborative effort of a social network ?"
   },
   {
    "id": "experiment-experiment",
    "title": "Experiment experiment",
    "type": "idea",
    "parent": "experiments",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "how can you make an experiment that involves the objects into subjects"
   },
   {
    "id": "the-interaction-experiment",
@@ -708,7 +718,8 @@
    "title": "Brain experiment",
    "type": "idea",
    "parent": "experiments",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Brain, believe and technology (BrainMatters)\n\nFeedback Loop\nWhat we want to believe, what we believe and how those effect what we experience"
   },
   {
    "id": "media",
@@ -750,7 +761,8 @@
    "title": "Arts",
    "type": "idea",
    "parent": "culture",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Art collectives"
   },
   {
    "id": "performing-arts",
@@ -806,14 +818,16 @@
    "title": "Economics",
    "type": "idea",
    "parent": "creativeengagers",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "immigration yes international no (all innovation has always sprung from our differences and from parallel working groups and solving problems."
   },
   {
    "id": "retail",
    "title": "Retail",
    "type": "idea",
    "parent": "economics",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "open experiments, starting to look at customers as subjects not objects"
   },
   {
    "id": "work-environment",
@@ -840,7 +854,8 @@
    "title": "Tourism",
    "type": "idea",
    "parent": "economics",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "the way the tourism business has changed since we started to take pictures of our tours and since it became so immediate and abundant\n\nwhat is a memorabilia what does this industry provide and what not"
   },
   {
    "id": "memorabilia",
@@ -872,7 +887,8 @@
    "title": "Health",
    "type": "idea",
    "parent": "economics",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "quantified self"
   },
   {
    "id": "drugs-2",
@@ -907,7 +923,8 @@
    "title": "Advertisement",
    "type": "idea",
    "parent": "economics",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Agencies and the industry with empty vague promises have to understand that in the age of experience authenticity is all and that as long as brands are not connected in one way or the other to a collectable experience and an authentic message the brands and the advertisement agencies that represent them will be gone\n\nas an experience has to be followed by a good story to back it up also a good story has to be built on a backbone of a deliverable experience."
   },
   {
    "id": "no-logo",
@@ -935,7 +952,8 @@
    "title": "Professionals",
    "type": "idea",
    "parent": "economics",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "In a world in which experiences are the atoms that make up all the stories that drives all decisions and above all the force pushing innovation\n\nexperience design is the main methodology and practice which should be researched, implemented and move forward all professions\n\nThe same way a baker and a dentists are also sculptors\nwe are all Experience designers"
   },
   {
    "id": "designers",
@@ -977,14 +995,16 @@
    "title": "History",
    "type": "idea",
    "parent": "society",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "history as the history of what could have or might have happened or what we believe should have actually happened"
   },
   {
    "id": "religion",
    "title": "Religion",
    "type": "idea",
    "parent": "society",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Isis used media to create terror"
   },
   {
    "id": "tradition",
@@ -1005,7 +1025,8 @@
    "title": "Fate",
    "type": "idea",
    "parent": "religion",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "religions are very determinist and that works great but doesn’t allow any change and regeneration, creativity and innovation.\n\nstory and experience are too “tight”"
   },
   {
    "id": "ceremonies",
@@ -1022,7 +1043,8 @@
    "title": "Education",
    "type": "idea",
    "parent": "society",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "learning from doing, experiential learning and complex messages that are driven by real life experiences and experience (nice connection between the two and not from hollow theory or empty believe system (something religion always knew to do better than secular education\n\nmaybe a good way to show is how religion talks convinces and the tales of religious jews and a good way to back from stories to beliefs to ceremonies to traditions."
   },
   {
    "id": "schools",
@@ -1087,7 +1109,8 @@
    "title": "Growing up stages",
    "type": "idea",
    "parent": "psychology",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "children start from experience from living the now and from an immediate use of senses and then they start to make sense of their senses through imagination, stories, and putting things into context either through their own little world or the grownup one"
   },
   {
    "id": "behavior-psychology",
@@ -1150,14 +1173,16 @@
    "title": "Experiential psychology",
    "type": "idea",
    "parent": "psychology",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "the discovery of stories and insights from what we have experienced\n\nPlan experiences for the future as a proof for getting better and a therapeutic experimental journey"
   },
   {
    "id": "innovation",
    "title": "Innovation",
    "type": "idea",
    "parent": "creativeengagers",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "The difference between innovation and improvement\n\nthe story of innovation"
   },
   {
    "id": "makesense-transform-an-experience",
@@ -1185,7 +1210,8 @@
    "title": "Literature",
    "type": "idea",
    "parent": "writing",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "how to as a growing business\nand instructables"
   },
   {
    "id": "visual",
@@ -1230,7 +1256,8 @@
    "title": "VR",
    "type": "idea",
    "parent": "technology",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "VR created post truth culture or at least enabled it cause when you can create a wholesome reality as you wish, hope and want to create it for yourself and others so who cares about what’s real and what's true"
   },
   {
    "id": "ar-2",
@@ -1340,7 +1367,8 @@
    "title": "Escapism",
    "type": "source",
    "parent": "unknown",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "url": "https://en.wikipedia.org/wiki/Escapism"
   },
   {
    "id": "creating-a-valid-scientific-experiment",
@@ -1364,7 +1392,8 @@
    "title": "Philosophy of ideas",
    "type": "source",
    "parent": "unknown",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "The way experiences create stories which spring the creation of new ideas"
   },
   {
    "id": "uncanny-valley",
@@ -1405,14 +1434,16 @@
    "title": "Phenomenology",
    "type": "source",
    "parent": "unknown",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "url": "https://www.hamichlol.org.il/%D7%A4%D7%A0%D7%95%D7%9E%D7%A0%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%94"
   },
   {
    "id": "skinner-box",
    "title": "Skinner box",
    "type": "source",
    "parent": "unknown",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "url": "https://he.wikipedia.org/wiki/%D7%AA%D7%99%D7%91%D7%AA_%D7%A1%D7%A7%D7%99%D7%A0%D7%A8"
   },
   {
    "id": "john-dewey",
@@ -1436,35 +1467,40 @@
    "links": [
     "the-in-between"
    ],
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "url": "https://en.m.wikipedia.org/wiki/Liminality"
   },
   {
    "id": "pema-ch-dr-n-outside-your-comfort-zone",
    "title": "Pema Chödrön: Outside Your Comfort Zone",
    "type": "source",
    "parent": "unknown",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "url": "https://www.facebook.com/Pema.Chodron/videos/outside-your-comfort-zone/10153848707243220/"
   },
   {
    "id": "zombie-companies",
    "title": "Zombie companies",
    "type": "source",
    "parent": "unknown",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "url": "https://en.wikipedia.org/wiki/Zombie_company"
   },
   {
    "id": "technological-darwinism",
    "title": "Technological Darwinism",
    "type": "source",
    "parent": "unknown",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "url": "https://www.urbandictionary.com/define.php?term=technological%20darwinism"
   },
   {
    "id": "openness-to-experience",
    "title": "Openness to experience",
    "type": "source",
    "parent": "unknown",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "url": "https://en.wikipedia.org/wiki/Openness_to_experience"
   },
   {
    "id": "thomas-nagel-what-is-it-like-to-be-a-bat",
@@ -1478,7 +1514,8 @@
    "title": "Csikszentmihalyi: Optimal Experience",
    "type": "source",
    "parent": "unknown",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "url": "https://positivepsychology.com/flow-activities/"
   },
   {
    "id": "sense-of-place",
@@ -1488,105 +1525,122 @@
    "links": [
     "private-and-public"
    ],
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "url": "https://en.wikipedia.org/wiki/Sense_of_place"
   },
   {
    "id": "gap-theory",
    "title": "Gap theory (תורת הפערים)",
    "type": "source",
    "parent": "unknown",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "url": "https://he.wikipedia.org/wiki/%D7%AA%D7%95%D7%A8%D7%AA_%D7%94%D7%A4%D7%A2%D7%A8%D7%99%D7%9D"
   },
   {
    "id": "lewin-s-equation",
    "title": "Lewin's equation",
    "type": "source",
    "parent": "unknown",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "url": "https://en.wikipedia.org/wiki/Lewin%27s_equation"
   },
   {
    "id": "flourishing",
    "title": "Flourishing",
    "type": "source",
    "parent": "unknown",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "url": "https://en.wikipedia.org/wiki/Flourishing"
   },
   {
    "id": "theory-of-change",
    "title": "Theory of change",
    "type": "source",
    "parent": "unknown",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "url": "https://en.wikipedia.org/wiki/Theory_of_change"
   },
   {
    "id": "the-blind-watchmaker",
    "title": "The Blind Watchmaker",
    "type": "source",
    "parent": "unknown",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "url": "https://en.wikipedia.org/wiki/The_Blind_Watchmaker"
   },
   {
    "id": "vuca",
    "title": "VUCA",
    "type": "source",
    "parent": "unknown",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "url": "https://doalogue.co.il/wiki/VUCA"
   },
   {
    "id": "i-ching",
    "title": "I Ching",
    "type": "source",
    "parent": "unknown",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "The book of change",
+   "url": "https://en.wikipedia.org/wiki/I_Ching"
   },
   {
    "id": "staying-with-the-trouble",
    "title": "Staying with the Trouble",
    "type": "source",
    "parent": "unknown",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "url": "https://en.wikipedia.org/wiki/Staying_with_the_Trouble"
   },
   {
    "id": "epigenetics",
    "title": "Epigenetics",
    "type": "source",
    "parent": "unknown",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "url": "https://en.wikipedia.org/wiki/Epigenetics"
   },
   {
    "id": "margaret-mahler",
    "title": "Margaret Mahler",
    "type": "source",
    "parent": "unknown",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Margaret Mahler: The Psychological Birth of the Human Infant.",
+   "url": "https://en.wikipedia.org/wiki/Margaret_Mahler"
   },
   {
    "id": "evolvability",
    "title": "Evolvability",
    "type": "source",
    "parent": "unknown",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "url": "https://en.wikipedia.org/wiki/Evolvability"
   },
   {
    "id": "action-research",
    "title": "Action research",
    "type": "source",
    "parent": "unknown",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "url": "https://en.wikipedia.org/wiki/Action_research"
   },
   {
    "id": "ship-of-theseus",
    "title": "Ship of Theseus",
    "type": "source",
    "parent": "unknown",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "url": "https://en.wikipedia.org/wiki/Ship_of_Theseus"
   },
   {
    "id": "natural-experiments",
    "title": "Natural experiments",
    "type": "source",
    "parent": "unknown",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "url": "https://en.wikipedia.org/wiki/Natural_experiment"
   },
   {
    "id": "death-of-the-author",
@@ -1596,7 +1650,9 @@
    "links": [
     "w-solidsilhouette"
    ],
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "In the age of artificial intelligence, the death of the author is no longer relevant, because the author and the reader are in an intimate relationship.",
+   "url": "https://en.wikipedia.org/wiki/The_Death_of_the_Author"
   },
   {
    "id": "known",
@@ -1623,7 +1679,8 @@
    "links": [
     "drugs"
    ],
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "url": "https://gizmodo.com/awesome-doctors-give-children-superhero-formula-to-figh-511578948?autoplay=1"
   },
   {
    "id": "mcluhan-the-medium-is-the-massage",
@@ -1647,7 +1704,8 @@
    "title": "Viktor Frankl: Man's Search for Meaning",
    "type": "source",
    "parent": "known",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "but not in the classical meaning that a person tries to make sense and find meaning in what happened to him but a man looks for meaning in what he is about to do or wishes to experience the question why and in what order is a meaningful one"
   },
   {
    "id": "naomi-klein-no-logo",
@@ -1726,7 +1784,8 @@
    "links": [
     "skinner-box"
    ],
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "the famous pavlov experiment is a classic way to experiment with experience and story !!!"
   },
   {
    "id": "plato-the-allegory-of-the-cave",
@@ -1743,14 +1802,16 @@
    "title": "Herbert Marcuse: One-Dimensional Man",
    "type": "source",
    "parent": "known",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "url": "https://conspil.com/2018/01/haadam-hajad-meimadi-marcuse/"
   },
   {
    "id": "list",
    "title": "List",
    "type": "idea",
    "parent": "creativeengagers",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "text": "Experience story\nChaos order\nimprovise plan\nMoment eternity\nChange tradition\nMan machine\nLesure work"
   },
   {
    "id": "people",
@@ -2483,7 +2544,7 @@
    "type": "work",
    "parent": "dunne-raby",
    "text": "Four robots that ask how we might live with machines that have their own needs and quirks.",
-   "by": "Dunne &amp; Raby",
+   "by": "Dunne & Raby",
    "links": [
     "human-and-machine",
     "science-fiction"
@@ -2497,7 +2558,7 @@
    "type": "work",
    "parent": "dunne-raby",
    "text": "A speculative design project imagining England split into four regions, each with its own technology and politics.",
-   "by": "Dunne &amp; Raby",
+   "by": "Dunne & Raby",
    "links": [
     "science-fiction",
     "future-the-before-story"
@@ -2552,7 +2613,7 @@
    "id": "w-accessories-for-lonely-men",
    "title": "Accessories for Lonely Men",
    "type": "work",
-   "parent": "noam-toran-2",
+   "parent": "noam-toran",
    "text": "Objects that stand in for a missing partner: a machine that pulls the blanket, a breath on the neck.",
    "by": "Noam Toran",
    "links": [
@@ -2864,6 +2925,33 @@
    ],
    "year": "2013",
    "url": "https://extrapolationfactory.com/"
+  },
+  {
+   "id": "the-age-of-story-and-experience",
+   "title": "The age of story and experience",
+   "type": "note",
+   "parent": "notes",
+   "text": "starting from the age of story and experience and where it comes from\n\nthe stages of growing up and a timeline for the development our story and experience",
+   "links": [
+    "growing-up-stages",
+    "story",
+    "experience"
+   ]
+  },
+  {
+   "id": "chapters-draft",
+   "title": "Chapters (draft)",
+   "type": "note",
+   "parent": "notes",
+   "text": "chapters :\n\nMedia (form and format) Story ( content and context) and experience (means and meaning, experience and experience and experiments, sense and making sense)\n\nWhy designers should be leaders in the new order of experiences in society\n\nbackground - the age of story and experience.\n\nareas of interest and their relevance together and apart and test cases\n\nexperiments as a focus\n\ninstructables - the story of the making as a growing industry - or as makers or as self awareness or as others looking at an object a feeling or a process as a whole.\n\nthe story of innovation\n\nMENTORS\nbetween design thinking, behavioral economics and HCI\n\nA chair is essentially a story about sitting. the question is whether the story it tells and the experience is allows are matched or not or what are the relations between the two and how those effect and meaning of the chair",
+   "links": [
+    "sources",
+    "media",
+    "story",
+    "experience",
+    "experiments",
+    "innovation"
+   ]
   }
  ]
 }
