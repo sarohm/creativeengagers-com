@@ -2225,6 +2225,645 @@
    "by": "Saron Paz",
    "status": "to be submitted in Amsterdam",
    "draft": true
+  },
+  {
+   "id": "w-powers-of-soap",
+   "title": "Powers of Soap",
+   "type": "work",
+   "parent": "nienke-sybrandy",
+   "text": "A tea-towel series showing the soap bubble at different scales.",
+   "by": "Nienke Sybrandy",
+   "links": [
+    "order-and-chaos",
+    "nature-and-nurture"
+   ],
+   "url": "https://studiosybrandy.nl/"
+  },
+  {
+   "id": "w-familyleafs",
+   "title": "Familyleafs",
+   "type": "work",
+   "parent": "nienke-sybrandy",
+   "text": "Houseplant leaves cut into portraits and dated.",
+   "by": "Nienke Sybrandy",
+   "links": [
+    "memory",
+    "nature-and-nurture"
+   ],
+   "url": "https://studiosybrandy.nl/"
+  },
+  {
+   "id": "w-being-encounter",
+   "title": "being encounter",
+   "type": "work",
+   "parent": "sonja-b-umel",
+   "text": "A work by Sonja Bäumel, who works with the living microbial life on and around the human body.",
+   "by": "Sonja Bäumel",
+   "links": [
+    "nature-and-nurture",
+    "senses-and-sensors"
+   ],
+   "url": "https://sonjabaeumel.at/"
+  },
+  {
+   "id": "w-basler-totentanz",
+   "title": "Basler Totentanz",
+   "type": "work",
+   "parent": "ulrike-rehm",
+   "text": "A dance of death made of 78,704 miyuki beads.",
+   "by": "Ulrike Rehm",
+   "links": [
+    "tradition",
+    "history-2"
+   ],
+   "year": "2014",
+   "url": "https://ulrikerehm.nl/"
+  },
+  {
+   "id": "w-schaukel",
+   "title": "Schaukel",
+   "type": "work",
+   "parent": "ulrike-rehm",
+   "text": "A swing made of soap and rope.",
+   "by": "Ulrike Rehm",
+   "links": [
+    "active-object",
+    "order-and-chaos"
+   ],
+   "year": "2013",
+   "url": "https://ulrikerehm.nl/"
+  },
+  {
+   "id": "w-waiting-for-the-people",
+   "title": "Waiting for the People",
+   "type": "work",
+   "parent": "tal-erez",
+   "text": "An object and installation by curator and designer Tal Erez.",
+   "by": "Tal Erez",
+   "links": [
+    "public-sphere",
+    "private-and-public"
+   ],
+   "url": "https://www.talerez.com/"
+  },
+  {
+   "id": "w-event-horizon",
+   "title": "Event Horizon",
+   "type": "work",
+   "parent": "tal-erez",
+   "text": "A curatorial project by Tal Erez.",
+   "by": "Tal Erez",
+   "links": [
+    "museums",
+    "science-fiction"
+   ],
+   "url": "https://www.talerez.com/"
+  },
+  {
+   "id": "w-the-cherry-orchard",
+   "title": "The Cherry Orchard",
+   "type": "work",
+   "parent": "ira-eduardovna",
+   "text": "A video work by Ira Eduardovna (Chelouche Gallery).",
+   "by": "Ira Eduardovna",
+   "links": [
+    "performing-arts",
+    "memory"
+   ],
+   "url": "https://www.iraeduardovna.com/"
+  },
+  {
+   "id": "w-a-thousand-years",
+   "title": "A Thousand Years",
+   "type": "work",
+   "parent": "ira-eduardovna",
+   "text": "A video work by Ira Eduardovna (Chelouche Gallery).",
+   "by": "Ira Eduardovna",
+   "links": [
+    "motion-picture",
+    "history-2"
+   ],
+   "url": "https://www.iraeduardovna.com/"
+  },
+  {
+   "id": "w-wilder-weeds",
+   "title": "Wilder Weeds",
+   "type": "work",
+   "parent": "heela-harel",
+   "text": "Urban foraging: finding, cooking and drawing the wild plants of the city.",
+   "by": "Heela Harel",
+   "links": [
+    "nature-and-nurture",
+    "public-sphere"
+   ],
+   "url": "https://helloheela.tumblr.com/"
+  },
+  {
+   "id": "w-scherven-brengen-geluk",
+   "title": "Scherven brengen geluk!",
+   "type": "work",
+   "parent": "jennifer-de-jonge",
+   "text": "\"Broken pieces bring luck\": a design project by Jennifer de Jonge.",
+   "by": "Jennifer de Jonge",
+   "links": [
+    "cycles-and-innovation"
+   ],
+   "url": "https://www.jenniferdejonge.nl/"
+  },
+  {
+   "id": "w-paper-light",
+   "title": "Paper Light",
+   "type": "work",
+   "parent": "jennifer-de-jonge",
+   "text": "A light by Jennifer de Jonge.",
+   "by": "Jennifer de Jonge",
+   "links": [
+    "medium-and-message"
+   ],
+   "url": "https://www.jenniferdejonge.nl/"
+  },
+  {
+   "id": "w-the-idea-of-a-tree",
+   "title": "the idea of a tree",
+   "type": "work",
+   "parent": "mischertraxler",
+   "text": "A solar-powered machine that makes objects whose shape records the sunlight of the day they were made.",
+   "by": "mischertraxler",
+   "links": [
+    "nature-and-nurture",
+    "data-and-consciousness",
+    "human-and-machine"
+   ],
+   "year": "2008",
+   "url": "https://mischertraxler.com/"
+  },
+  {
+   "id": "w-curiosity-cloud",
+   "title": "curiosity cloud",
+   "type": "work",
+   "parent": "mischertraxler",
+   "text": "An interactive installation of insects in glass bulbs that come alive when visitors come near.",
+   "by": "mischertraxler",
+   "links": [
+    "senses-and-sensors",
+    "nature-and-nurture"
+   ],
+   "year": "2015",
+   "url": "https://mischertraxler.com/"
+  },
+  {
+   "id": "w-we-deserve-better",
+   "title": "We Deserve Better",
+   "type": "work",
+   "parent": "inbal-hoffman",
+   "text": "A solo show by Inbal Hoffman at C-14, Paris.",
+   "by": "Inbal Hoffman",
+   "links": [
+    "arts"
+   ],
+   "year": "2026",
+   "url": "https://www.inbalhoffman.com/"
+  },
+  {
+   "id": "w-pixels-to-dots",
+   "title": "Pixels to Dots",
+   "type": "work",
+   "parent": "anneke-jakobs",
+   "text": "A work by Anneke Jakobs, shown on Design Diorama.",
+   "by": "Anneke Jakobs",
+   "links": [
+    "physical-and-digital"
+   ],
+   "year": "2013",
+   "url": "https://www.designdiorama.com/jakobs-anneke/"
+  },
+  {
+   "id": "w-fragment",
+   "title": "Fragment",
+   "type": "work",
+   "parent": "rachel-griffin",
+   "text": "A design by Earnest Studio (Rachel Griffin).",
+   "by": "Rachel Griffin",
+   "links": [
+    "designers"
+   ],
+   "url": "https://www.instagram.com/earnest_studio/"
+  },
+  {
+   "id": "w-ore-streams",
+   "title": "Ore Streams",
+   "type": "work",
+   "parent": "formafantasma",
+   "text": "A research project on the recycling of electronic waste, made for the NGV Triennial and Triennale Milano.",
+   "by": "Formafantasma",
+   "links": [
+    "cycles-and-innovation",
+    "technology"
+   ],
+   "year": "2017",
+   "url": "https://formafantasma.com/"
+  },
+  {
+   "id": "w-cambio",
+   "title": "Cambio",
+   "type": "work",
+   "parent": "formafantasma",
+   "text": "An investigation into the timber industry, shown at the Serpentine Galleries, London.",
+   "by": "Formafantasma",
+   "links": [
+    "nature-and-nurture",
+    "economics"
+   ],
+   "year": "2020",
+   "url": "https://formafantasma.com/"
+  },
+  {
+   "id": "w-technological-dreams-series-no-1-robots",
+   "title": "Technological Dreams Series: No.1, Robots",
+   "type": "work",
+   "parent": "dunne-raby",
+   "text": "Four robots that ask how we might live with machines that have their own needs and quirks.",
+   "by": "Dunne &amp; Raby",
+   "links": [
+    "human-and-machine",
+    "science-fiction"
+   ],
+   "year": "2007",
+   "url": "https://dunneandraby.co.uk/"
+  },
+  {
+   "id": "w-united-micro-kingdoms",
+   "title": "United Micro Kingdoms",
+   "type": "work",
+   "parent": "dunne-raby",
+   "text": "A speculative design project imagining England split into four regions, each with its own technology and politics.",
+   "by": "Dunne &amp; Raby",
+   "links": [
+    "science-fiction",
+    "future-the-before-story"
+   ],
+   "year": "2013",
+   "url": "https://dunneandraby.co.uk/"
+  },
+  {
+   "id": "w-blueprint",
+   "title": "Blueprint",
+   "type": "work",
+   "parent": "glithero",
+   "text": "Ceramics printed with the shadows of plants using the cyanotype process.",
+   "by": "Glithero",
+   "links": [
+    "nature-and-nurture",
+    "medium-and-message"
+   ],
+   "year": "2010",
+   "url": "https://www.glithero.com/"
+  },
+  {
+   "id": "w-rain-room",
+   "title": "Rain Room",
+   "type": "work",
+   "parent": "random-international",
+   "text": "A field of falling water that stops wherever a person walks.",
+   "by": "Random International",
+   "links": [
+    "senses-and-sensors",
+    "human-and-machine",
+    "experience"
+   ],
+   "year": "2012",
+   "url": "https://www.random-international.com/"
+  },
+  {
+   "id": "w-kayak",
+   "title": "Kayak",
+   "type": "work",
+   "parent": "roman-signer",
+   "text": "Signer sits in a kayak towed along a road by a car.",
+   "by": "Roman Signer",
+   "links": [
+    "performing-arts",
+    "order-and-chaos"
+   ],
+   "year": "2000",
+   "url": "https://www.romansigner.ch/"
+  },
+  {
+   "id": "w-accessories-for-lonely-men",
+   "title": "Accessories for Lonely Men",
+   "type": "work",
+   "parent": "noam-toran-2",
+   "text": "Objects that stand in for a missing partner: a machine that pulls the blanket, a breath on the neck.",
+   "by": "Noam Toran",
+   "links": [
+    "human-and-machine",
+    "empathy"
+   ],
+   "year": "2001"
+  },
+  {
+   "id": "w-international-space-orchestra",
+   "title": "International Space Orchestra",
+   "type": "work",
+   "parent": "nelly-ben-hayoun",
+   "text": "An orchestra of NASA and space-industry scientists performing together.",
+   "by": "Nelly Ben Hayoun",
+   "links": [
+    "people-from-different-disciplines",
+    "science-fiction"
+   ],
+   "year": "2012",
+   "url": "https://nellyben.com/"
+  },
+  {
+   "id": "w-the-soyuz-chair",
+   "title": "The Soyuz Chair",
+   "type": "work",
+   "parent": "nelly-ben-hayoun",
+   "text": "An armchair that lets you experience a rocket launch at home.",
+   "by": "Nelly Ben Hayoun",
+   "links": [
+    "simulators",
+    "experience"
+   ],
+   "url": "https://nellyben.com/"
+  },
+  {
+   "id": "w-zeit-ist-keine-autobahn",
+   "title": "Zeit ist keine Autobahn",
+   "type": "work",
+   "parent": "michael-sailstorfer",
+   "text": "A car tyre spinning against a gallery wall until it wears away.",
+   "by": "Michael Sailstorfer",
+   "links": [
+    "order-and-chaos",
+    "active-object"
+   ],
+   "url": "https://sailstorfer.com/"
+  },
+  {
+   "id": "w-otamatone",
+   "title": "Otamatone",
+   "type": "work",
+   "parent": "maywa-denki",
+   "text": "A note-shaped electronic instrument with a singing mouth.",
+   "by": "Maywa Denki",
+   "links": [
+    "play-game",
+    "music"
+   ],
+   "year": "2009",
+   "url": "https://www.maywadenki.com/"
+  },
+  {
+   "id": "w-nonsense-machines",
+   "title": "Nonsense Machines",
+   "type": "work",
+   "parent": "maywa-denki",
+   "text": "Absurd musical and everyday machines shown in performances in blue work suits.",
+   "by": "Maywa Denki",
+   "links": [
+    "performing-arts",
+    "human-and-machine"
+   ],
+   "url": "https://www.maywadenki.com/"
+  },
+  {
+   "id": "w-spamt",
+   "title": "Spamt",
+   "type": "work",
+   "parent": "marti-guixe",
+   "text": "Food designed as an object: bread with a hole for a toolkit of fillings.",
+   "by": "Marti Guixe",
+   "links": [
+    "designers",
+    "tinkering"
+   ],
+   "year": "1997",
+   "url": "https://www.guixe.com/"
+  },
+  {
+   "id": "w-food-facility",
+   "title": "Food Facility",
+   "type": "work",
+   "parent": "marti-guixe",
+   "text": "A temporary restaurant in Amsterdam with no kitchen, where food came from nearby take-aways.",
+   "by": "Marti Guixe",
+   "links": [
+    "public-sphere",
+    "retail"
+   ],
+   "year": "2005",
+   "url": "https://www.guixe.com/"
+  },
+  {
+   "id": "w-smoke",
+   "title": "Smoke",
+   "type": "work",
+   "parent": "maarten-baas",
+   "text": "Furniture burnt and then preserved in epoxy.",
+   "by": "Maarten Baas",
+   "links": [
+    "order-and-chaos",
+    "cycles-and-innovation"
+   ],
+   "year": "2002",
+   "url": "https://maartenbaas.com/"
+  },
+  {
+   "id": "w-real-time",
+   "title": "Real Time",
+   "type": "work",
+   "parent": "maarten-baas",
+   "text": "Clocks performed by people who draw or move the hands minute by minute.",
+   "by": "Maarten Baas",
+   "links": [
+    "human-and-machine",
+    "performing-arts"
+   ],
+   "year": "2009",
+   "url": "https://maartenbaas.com/"
+  },
+  {
+   "id": "w-led-throwies",
+   "title": "LED Throwies",
+   "type": "work",
+   "parent": "graffiti-research-lab",
+   "text": "A small LED, battery and magnet, thrown onto metal surfaces in the city.",
+   "by": "Graffiti Research Lab",
+   "links": [
+    "public-sphere",
+    "maker-movement"
+   ],
+   "year": "2006",
+   "url": "https://graffitiresearchlab.com/"
+  },
+  {
+   "id": "w-l-a-s-e-r-tag",
+   "title": "L.A.S.E.R. Tag",
+   "type": "work",
+   "parent": "graffiti-research-lab",
+   "text": "Writing on buildings with a laser pointer, projected at architectural scale.",
+   "by": "Graffiti Research Lab",
+   "links": [
+    "public-sphere",
+    "physical-and-digital"
+   ],
+   "year": "2007",
+   "url": "https://graffitiresearchlab.com/"
+  },
+  {
+   "id": "w-the-weather-project",
+   "title": "The weather project",
+   "type": "work",
+   "parent": "olafur-eliasson",
+   "text": "An artificial sun and mist in the Turbine Hall of Tate Modern.",
+   "by": "Olafur Eliasson",
+   "links": [
+    "senses-and-sensors",
+    "experience",
+    "art-museums"
+   ],
+   "year": "2003",
+   "url": "https://olafureliasson.net/"
+  },
+  {
+   "id": "w-little-sun",
+   "title": "Little Sun",
+   "type": "work",
+   "parent": "olafur-eliasson",
+   "text": "A solar-powered lamp for people living without electricity.",
+   "by": "Olafur Eliasson",
+   "links": [
+    "cycles-and-innovation",
+    "public-sphere"
+   ],
+   "year": "2012",
+   "url": "https://olafureliasson.net/"
+  },
+  {
+   "id": "w-the-room-of-change",
+   "title": "The Room of Change",
+   "type": "work",
+   "parent": "domestic-data-streamers",
+   "text": "A data installation for the Broken Nature exhibition at Triennale Milano.",
+   "by": "Domestic Data Streamers",
+   "links": [
+    "data-and-consciousness",
+    "nature-and-nurture"
+   ],
+   "year": "2019",
+   "url": "https://www.domesticstreamers.com/"
+  },
+  {
+   "id": "w-spelltower",
+   "title": "SpellTower",
+   "type": "work",
+   "parent": "zach-gage",
+   "text": "A word-puzzle game.",
+   "by": "Zach Gage",
+   "links": [
+    "games",
+    "play-game"
+   ],
+   "year": "2011",
+   "url": "https://stfj.net/"
+  },
+  {
+   "id": "w-lose-lose",
+   "title": "Lose/Lose",
+   "type": "work",
+   "parent": "zach-gage",
+   "text": "A space-shooter game in which each alien you kill deletes a real file on your computer.",
+   "by": "Zach Gage",
+   "links": [
+    "video-games",
+    "physical-and-digital"
+   ],
+   "year": "2009",
+   "url": "https://stfj.net/"
+  },
+  {
+   "id": "w-the-secret-life-of-machines",
+   "title": "The Secret Life of Machines",
+   "type": "work",
+   "parent": "tim-hunkin",
+   "text": "A TV series explaining how everyday machines work.",
+   "by": "Tim Hunkin",
+   "links": [
+    "know-how",
+    "tinkering"
+   ],
+   "year": "1988",
+   "url": "https://www.timhunkin.com/"
+  },
+  {
+   "id": "w-under-the-pier-show",
+   "title": "Under the Pier Show",
+   "type": "work",
+   "parent": "tim-hunkin",
+   "text": "Hand-built coin-operated machines on Southwold Pier.",
+   "by": "Tim Hunkin",
+   "links": [
+    "games",
+    "human-and-machine"
+   ],
+   "url": "https://www.timhunkin.com/"
+  },
+  {
+   "id": "w-pixelator",
+   "title": "Pixelator",
+   "type": "work",
+   "parent": "jason-eppink",
+   "text": "Glowing pixels stuck onto New York's video billboards.",
+   "by": "Jason Eppink",
+   "links": [
+    "public-sphere",
+    "advertisement"
+   ],
+   "url": "https://jasoneppink.com/"
+  },
+  {
+   "id": "w-the-hotel",
+   "title": "The Hotel",
+   "type": "work",
+   "parent": "sophie-calle",
+   "text": "Calle worked as a chambermaid and photographed the belongings of hotel guests.",
+   "by": "Sophie Calle",
+   "links": [
+    "private-and-public",
+    "observation-and-interpretation"
+   ],
+   "year": "1981",
+   "url": "https://www.perrotin.com/en/artists/sophie-calle"
+  },
+  {
+   "id": "w-take-care-of-yourself",
+   "title": "Take Care of Yourself",
+   "type": "work",
+   "parent": "sophie-calle",
+   "text": "A break-up email interpreted by 107 women, each in her own profession.",
+   "by": "Sophie Calle",
+   "links": [
+    "people-from-different-disciplines",
+    "observation-and-interpretation"
+   ],
+   "year": "2007",
+   "url": "https://www.perrotin.com/en/artists/sophie-calle"
+  },
+  {
+   "id": "w-99-futures",
+   "title": "99¢ Futures",
+   "type": "work",
+   "parent": "extrapolation-factory",
+   "text": "Workshops that make objects from possible futures and place them in 99-cent stores.",
+   "by": "Extrapolation Factory",
+   "links": [
+    "future-the-before-story",
+    "retail"
+   ],
+   "year": "2013",
+   "url": "https://extrapolationfactory.com/"
   }
  ]
 }
