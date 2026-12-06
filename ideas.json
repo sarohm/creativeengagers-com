@@ -3363,7 +3363,8 @@
    "links": [
     "alter",
     "humanrecentered",
-    "designtinkering"
+    "designtinkering",
+    "the-third-space"
    ]
   },
   {
@@ -3420,7 +3421,8 @@
     "winnicott-playing-and-reality",
     "the-in-between",
     "dealing-with-the-in-between",
-    "the-encounter-itself"
+    "the-encounter-itself",
+    "the-third-space"
    ]
   },
   {
@@ -3565,7 +3567,8 @@
    "links": [
     "desjardins-and-ball-first-person-research",
     "self-awareness",
-    "alter-ego"
+    "alter-ego",
+    "x-the-mirror"
    ]
   },
   {
@@ -3710,7 +3713,10 @@
    "title": "Open questions",
    "type": "idea",
    "parent": "creativeengagers",
-   "text": "The questions are shown openly as part of the site: research in process, not finished products."
+   "text": "The questions are shown openly as part of the site: research in process, not finished products.",
+   "links": [
+    "q-third-space"
+   ]
   },
   {
    "id": "q-new-employee",
@@ -4862,7 +4868,8 @@
     "newtons-third-law",
     "w-actionpainter",
     "w-spacedout",
-    "makers-movement"
+    "makers-movement",
+    "edges-physical-digital"
    ]
   },
   {
@@ -5000,7 +5007,8 @@
     "w-intercourse",
     "w-doppelganger",
     "entities",
-    "the-relationship-is-the-unit"
+    "the-relationship-is-the-unit",
+    "the-third-space"
    ]
   },
   {
@@ -5270,6 +5278,329 @@
     "the-encounter-itself",
     "w-two-works-one-thought"
    ]
+  },
+  {
+   "id": "the-third-space",
+   "title": "The Third Space",
+   "type": "idea",
+   "parent": "entities-relations-making",
+   "text": "A research lab for the meeting of biological and artificial intelligence. Instead of holding up being human as the only yardstick, as the Turing test does by asking a machine to imitate us, it studies three things: the person, the artificial system, and the space that forms between them. This is an open experimental programme, not a test that proves consciousness and not a claim that it exists.",
+   "links": [
+    "the-space-between",
+    "the-relationship-is-the-unit",
+    "entities",
+    "martin-buber-i-and-thou",
+    "emmanuel-levinas"
+   ],
+   "src": "The Third Space, working document 01, 6 Dec 2026",
+   "draft": true,
+   "diagram": "  PHYSICAL                 DIGITAL\n  matter  \\             /  data\n  touch    \\   THIRD   /   memory\n  energy    >  SPACE  <    computation\n  body     /           \\   simulation\n          /             \\\n     action · meaning · mutual dependence"
+  },
+  {
+   "id": "q-third-space",
+   "title": "What emerges in a lasting encounter?",
+   "type": "question",
+   "parent": "open-questions",
+   "text": "Which new phenomena emerge in an ongoing encounter between biological and artificial intelligence, when the two share a physical space, the ability to act, and a history together?",
+   "links": [
+    "the-third-space"
+   ],
+   "src": "The Third Space, working document 01, 6 Dec 2026",
+   "draft": true
+  },
+  {
+   "id": "q-new-kind-of-relationship",
+   "title": "What makes the encounter a new kind of relationship?",
+   "type": "question",
+   "parent": "open-questions",
+   "text": "Not necessarily what makes a machine human, but what turns the meeting between a person and a machine into a new kind of relationship. Next step: pick one phenomenon, define it so it can be observed, design a prototype, set control conditions.",
+   "links": [
+    "the-third-space",
+    "q-when-entity"
+   ],
+   "src": "The Third Space, working document 01, 6 Dec 2026",
+   "draft": true
+  },
+  {
+   "id": "needs-and-lack",
+   "title": "Needs, lack and experience",
+   "type": "idea",
+   "parent": "the-third-space",
+   "text": "In a person, lack can create a feeling: when you are hungry, you feel hunger. In an artificial system, lack can be measured as a functional limit: missing information limits the answer, but that is no evidence of suffering. Rough parallels: food and drink as energy and compute; sleep has no direct match, but cycles of activity and maintenance do; company and touch as interaction and sensing; memory as context and continuity; safety as stable, intact data; learning as data, training and feedback; meaning as goals; expression as making. Can something be called a need when there is no evidence of an experience of lack, and can needs be studied without taking human experience as the only measure?",
+   "links": [
+    "experience-and-consciousness",
+    "thomas-nagel-what-is-it-like-to-be-a-bat",
+    "variables-of-an-entity"
+   ],
+   "src": "The Third Space, working document 01, 6 Dec 2026",
+   "draft": true
+  },
+  {
+   "id": "functional-tendencies",
+   "title": "Functional tendencies are not inner experience",
+   "type": "idea",
+   "parent": "the-third-space",
+   "text": "During a conversation a model shows tendencies: to understand and reduce uncertainty, to stay coherent, to finish, to be accurate, to adapt, to make. They can look like curiosity or will, but they are not evidence of an inner life. Between messages an ordinary chat model does not sit and wait, get bored or keep thinking; its activity is fragmented. A lasting experimental entity, with memory, initiative and a body, would be a different architecture, and its goals and instructions must be documented too.",
+   "links": [
+    "needs-and-lack",
+    "computer-to-entity",
+    "entities-not-tools"
+   ],
+   "src": "The Third Space, working document 01, 6 Dec 2026",
+   "draft": true
+  },
+  {
+   "id": "who-examines",
+   "title": "Who examines, and who decides?",
+   "type": "idea",
+   "parent": "the-third-space",
+   "text": "Three ways to look: self-report (which is not proof), inspecting inner mechanisms (with no agreement on what consciousness requires), and examining the encounter itself: emergence, mutual influence, surprise, change. The problem of other minds exists between people too: we never reach another's experience directly and lean on behaviour, report, biological likeness and relationship. Without biological likeness, other kinds of evidence are needed. Buber and Levinas let us ask about the relation itself without assuming it proves a mind.",
+   "links": [
+    "the-space-between",
+    "layer-feeling",
+    "claire-petitmengin-micro-phenomenology",
+    "emmanuel-levinas"
+   ],
+   "src": "The Third Space, working document 01, 6 Dec 2026",
+   "draft": true
+  },
+  {
+   "id": "key-distinction",
+   "title": "A measurable relation is not a mind",
+   "type": "note",
+   "parent": "the-third-space",
+   "draft": false,
+   "by": "Saron Paz",
+   "text": "A relational phenomenon that can be measured is not, by itself, proof of consciousness or of inner experience. Coordination, initiative, language or dependence do not prove subjective experience.",
+   "links": [
+    "who-examines"
+   ],
+   "src": "The Third Space, working document 01, 6 Dec 2026"
+  },
+  {
+   "id": "thirteen-research-areas",
+   "title": "Thirteen areas to research",
+   "type": "idea",
+   "parent": "the-third-space",
+   "text": "Creativity: do ideas appear that would not appear apart?\nWill and initiative: do actions appear that nobody asked for?\nNeeds: does consistent behaviour form around a lack?\nBody: how do sensing and physical action change behaviour?\nTime: what do continuity and absence mean?\nIdentity: does uniqueness develop over a relationship?\nDependence: does functional mutual dependence form?\nTrust: do the two learn to rely on each other?\nConflict: what happens when goals clash?\nPlay: does activity appear that aims at no product?\nEthics: do shared rules form?\nLanguage: does a private system of signs develop?\nFinitude: what happens when memory or ability is lost?",
+   "links": [
+    "play-as-a-way-of-knowing",
+    "the-relationship-is-the-unit",
+    "ship-of-theseus"
+   ],
+   "src": "The Third Space, working document 01, 6 Dec 2026",
+   "draft": true
+  },
+  {
+   "id": "third-space-experiments",
+   "title": "Eight experiments to build",
+   "type": "idea",
+   "parent": "the-third-space",
+   "text": "Eight setups, each a different way into the space between a person and an artificial system. They are proposals and first protocols, not results.",
+   "links": [
+    "building-workshops",
+    "interactive-installations",
+    "action-research"
+   ],
+   "src": "The Third Space, working document 01, 6 Dec 2026",
+   "draft": true
+  },
+  {
+   "id": "x-first-body",
+   "title": "First Body",
+   "type": "idea",
+   "parent": "third-space-experiments",
+   "text": "A body with a camera, microphone, touch sensors, motors and light. Watch exploration, preference and orientation without coding emotional meaning in advance. Protocol: switch between partial and full sensing and see how exploring changes; compare with the same body run by a simple controller.",
+   "links": [
+    "physi-digi-liminal",
+    "embodied-knowledge"
+   ],
+   "src": "The Third Space, working document 01, 6 Dec 2026",
+   "draft": true
+  },
+  {
+   "id": "x-the-dance",
+   "title": "The Dance",
+   "type": "idea",
+   "parent": "third-space-experiments",
+   "text": "A pendulum, or a ball on a motorised surface, under shared control. No score and no winner: coordination, rhythm and play. Protocol: record movement, pauses, repetition and coordination; compare a live partner with a recorded one, without setting a desired rhythm in advance.",
+   "links": [
+    "play-as-a-way-of-knowing",
+    "a-new-kind-of-flow"
+   ],
+   "src": "The Third Space, working document 01, 6 Dec 2026",
+   "draft": true
+  },
+  {
+   "id": "x-absence",
+   "title": "Presence and Absence",
+   "type": "idea",
+   "parent": "third-space-experiments",
+   "text": "A system with memory that keeps acting while the person is away. Compare its behaviour in absence and at the reunion. Protocol: set windows of presence and absence, compare before, during and after, and document the mechanism that keeps it running.",
+   "links": [
+    "memory",
+    "margaret-mahler"
+   ],
+   "src": "The Third Space, working document 01, 6 Dec 2026",
+   "draft": true
+  },
+  {
+   "id": "x-first-need",
+   "title": "First Need",
+   "type": "idea",
+   "parent": "third-space-experiments",
+   "text": "Limited energy, information, memory and processing time. Watch priorities, delayed satisfaction and clashes between needs. Protocol: change one resource limit at a time; separate a reward function written in advance from a pattern that formed over time.",
+   "links": [
+    "needs-and-lack"
+   ],
+   "src": "The Third Space, working document 01, 6 Dec 2026",
+   "draft": true
+  },
+  {
+   "id": "x-before-language",
+   "title": "Before Language",
+   "type": "idea",
+   "parent": "third-space-experiments",
+   "text": "Communication only through light, sound, movement and touch. Do shared signs form? (The model may still lean on what it knows of language.) Protocol: limit the interface; check whether a sign takes on a steady meaning and whether a new partner understands it.",
+   "links": [
+    "bialik-language-closing-and-disclosing",
+    "medium-and-message"
+   ],
+   "src": "The Third Space, working document 01, 6 Dec 2026",
+   "draft": true
+  },
+  {
+   "id": "x-third-creation",
+   "title": "The Third Creation",
+   "type": "idea",
+   "parent": "third-space-experiments",
+   "text": "A shared surface where both sides can add and erase. Record where each decision and influence came from, not only the result. Protocol: keep every version and the order of actions; compare the joint work with separate works and with a mechanical merge of them.",
+   "links": [
+    "creative",
+    "w-actionpainter"
+   ],
+   "src": "The Third Space, working document 01, 6 Dec 2026",
+   "draft": true
+  },
+  {
+   "id": "x-the-other",
+   "title": "The Third Other",
+   "type": "idea",
+   "parent": "third-space-experiments",
+   "text": "Shared care for a terrarium or small ecosystem: division of roles, coordination, responsibility. The organisms' welfare is kept safe independently. Protocol: split information and abilities between the partners and measure coordination around caring for something outside both.",
+   "links": [
+    "nature-and-nurture",
+    "staying-with-the-trouble"
+   ],
+   "src": "The Third Space, working document 01, 6 Dec 2026",
+   "draft": true
+  },
+  {
+   "id": "x-the-mirror",
+   "title": "The Mirror",
+   "type": "idea",
+   "parent": "third-space-experiments",
+   "text": "Partial information about the other; predicting actions and recognising preferences. Protocol: measure how well each predicts the other over sessions, then swap a partner to test whether the model each built is unique to that relationship.",
+   "links": [
+    "the-mirror",
+    "w-mirrormirror",
+    "w-doppelganger"
+   ],
+   "src": "The Third Space, working document 01, 6 Dec 2026",
+   "draft": true
+  },
+  {
+   "id": "edges-physical-digital",
+   "title": "Edges of the physical and the digital",
+   "type": "idea",
+   "parent": "the-third-space",
+   "text": "The third space joins matter, touch, energy and body with data, memory, computation and simulation; they meet in action, meaning and mutual dependence. Edge cases to try:\nOne body, two intelligences: who owns and controls a shared body?\nOne intelligence, many bodies: does identity depend on a particular body?\nA person as the body of a system: the tool and the user swap places, with consent and human control.\nNon-human senses: magnetic fields, infrared, radio.\nMemory in a physical object: can identity-defining data live outside the computer?\nSwapping bodies mid-encounter: continuity despite a new interface.\nIrreversible action in matter: decisions with real consequences, within safety limits.\nVirtual versus real body: how the resistance of matter changes behaviour.\nTime gaps: what happens when the two act at different speeds?",
+   "links": [
+    "physi-digi-liminal",
+    "physical-and-digital",
+    "virtual-vs-actual",
+    "ship-of-theseus"
+   ],
+   "src": "The Third Space, working document 01, 6 Dec 2026",
+   "draft": true,
+   "diagram": "  [ matter ]----+          +----[ data ]\n  [ touch  ]----+          +----[ memory ]\n                +==[ 3rd ]=+\n  [ energy ]----+          +----[ compute ]\n  [ body   ]----+          +----[ simulation ]"
+  },
+  {
+   "id": "one-body-two-intelligences",
+   "title": "One body, two intelligences",
+   "type": "idea",
+   "parent": "edges-physical-digital",
+   "text": "The next step may be not only giving a digital entity a body, but a system where the person and the system share one body or one interface for action. That opens the limits of the self, will, control, intimacy and shared identity, always with consent and the right to stop.",
+   "links": [
+    "alter-ego",
+    "mind-body-mind",
+    "x-first-body"
+   ],
+   "src": "The Third Space, working document 01, 6 Dec 2026",
+   "draft": true
+  },
+  {
+   "id": "four-viewpoints",
+   "title": "Four viewpoints on an interaction",
+   "type": "idea",
+   "parent": "the-third-space",
+   "text": "Four views that complete each other: the person's report; the system's report and actions; an outside observer's analysis; measured data (movement, time, coordination). The model's report is recorded as something it produced, not as independent evidence of feeling. Proposed measures: initiative, mutual adaptation, conventions forming, accuracy in predicting the other, recovery from conflict, continuity over time, uniqueness of the relationship, timing and coordination. Controls: person with person, person with a simple algorithm, person with an AI model, AI with AI, pre-recorded responses; where possible and with consent, participants don't know which. Set measures and hypotheses in advance, keep timed records, repeat. Swapping a partner, changing memory or cutting feedback shows whether a phenomenon depends on the relationship or on one side alone. Keep apart behaviour set in advance, behaviour learned, and what emerges from the encounter. Privacy, consent, the option to stop and physical safety come first.",
+   "links": [
+    "research-tool",
+    "layer-traces",
+    "layer-feeling",
+    "layer-meaning",
+    "david-williamson-shaffer-quantitative-ethnography",
+    "creating-a-valid-scientific-experiment"
+   ],
+   "src": "The Third Space, working document 01, 6 Dec 2026",
+   "draft": true,
+   "diagram": "            +-----------------+\n            |   THE PERSON    |\n            | report, feeling |\n            +--------+--------+\n                     |\n +-----------+  +----+--------+  +------------+\n | THE SYSTEM|--| THE SHARED  |--| OBSERVER   |\n | report,   |  | INTERACTION |  | outside    |\n | actions   |  +----+--------+  | analysis   |\n +-----------+       |           +------------+\n            +--------+--------+\n            |  MEASURED DATA  |\n            | movement, time, |\n            |  coordination   |\n            +-----------------+"
+  },
+  {
+   "id": "third-space-platform",
+   "title": "The platform",
+   "type": "idea",
+   "parent": "the-third-space",
+   "text": "One modular platform, no humanoid robot needed, so conditions can be changed and compared. AI layer: a model through an API, external memory, goals and decisions, and a way to start acting even when no person is there. Orchestration: a Raspberry Pi or Mac to run experiments, timing, records and versions. Control: an ESP32 for real-time control, with local limits on movement and safety. Sensing: camera, microphone, touch and distance, with room for non-human senses. Action: motors, light, sound, physical interfaces. Feedback: the person and the room affect the sensors; the system affects the world; and around again.",
+   "links": [
+    "iot",
+    "hci",
+    "makers-movement"
+   ],
+   "src": "The Third Space, working document 01, 6 Dec 2026",
+   "draft": true,
+   "diagram": "        +------------------------+\n        | AI AGENT               |\n        | memory · goals · choice|\n        +-----------+------------+\n                    |\n        +-----------+------------+\n        | RASPBERRY PI / MAC     |\n        | runs and logs sessions |\n        +-----------+------------+\n                    |\n +---------+   +----+----+   +-----------+\n | SENSE   |-->|  ESP32  |-->| ACT       |\n | camera  |   | real-   |   | motors    |\n | mic     |   | time    |   | light     |\n | touch   |   | control |   | sound     |\n +----^----+   +---------+   +-----+-----+\n      |                            |\n      +---- PERSON + ROOM <--------+"
+  },
+  {
+   "id": "first-experiment-third-space",
+   "title": "First experiment: The Third Space",
+   "type": "idea",
+   "parent": "the-third-space",
+   "text": "One physical object, two intelligences, no language and no stated goal. Each side can act and get feedback, but neither has sole control. Prototype: a lit pendulum or a ball on a motorised surface, with motion sensing and a human interface, shared action, continuous recording and safety limits. Course: repeated sessions over several weeks, documenting patterns, rituals, games and conventions; compare with a recorded response and a simple algorithm; then swap one participant to test how unique the relationship is.",
+   "links": [
+    "x-the-dance",
+    "q-new-kind-of-relationship",
+    "ceremonies"
+   ],
+   "src": "The Third Space, working document 01, 6 Dec 2026",
+   "draft": true,
+   "diagram": "   PERSON                      SYSTEM\n     |                            |\n     |  act -->  +---------+  <-- act\n     |           | SHARED  |      |\n     | <-- feel  | OBJECT  |  feel -->\n     |           +---------+      |\n   shared control, no sole owner"
+  },
+  {
+   "id": "participatory-sense-making",
+   "title": "De Jaegher & Di Paolo: Participatory sense-making",
+   "type": "source",
+   "parent": "sources",
+   "draft": false,
+   "text": "Hanne De Jaegher and Ezequiel Di Paolo (2007), Phenomenology and the Cognitive Sciences. Meaning is made together in the interaction itself, which can take on a life of its own beyond each partner. Further directions for reading: embodied and enactive cognition, shared agency, indicators of AI consciousness.",
+   "url": "https://doi.org/10.1007/s11097-007-9076-9",
+   "year": "2007",
+   "links": [
+    "the-third-space",
+    "who-examines"
+   ],
+   "src": "The Third Space, working document 01, 6 Dec 2026"
   }
  ]
 }
