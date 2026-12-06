@@ -85,7 +85,8 @@ form textarea{min-height:96px;resize:vertical}
 .zbar button{border:2px solid var(--ink);background:var(--bg);border-radius:0;min-width:46px;min-height:40px;padding:2px 12px;cursor:pointer;font-size:22px}
 .zbar button[aria-pressed=true]{background:var(--ink);color:var(--bg);text-shadow:none}
 .zbar .lvl{min-width:auto}
-@media(max-width:600px){.zbar{gap:6px}.zbar button{min-height:36px;padding:0 8px;font-size:19px}.zbar>span{display:none}}
+@media(max-width:600px){.zbar{gap:6px;flex-wrap:nowrap}.zbar button{min-height:36px;padding:0 8px;font-size:19px}.zbar>span{display:none}.zbar [data-z][aria-pressed=false]{display:none}.zbar [data-z][aria-pressed=true]{flex:1}
+ .zbar [data-z][aria-pressed=true]{background:var(--bg);color:var(--ink);text-shadow:inherit}}
 #key{display:none;margin:0 max(16px,3vw);font-size:19px}
 #key.on{display:block}
 .walk.solo .room{grid-area:1/1/4/4;max-height:none;min-height:60vh;justify-content:flex-start}
@@ -124,13 +125,34 @@ pre{overflow-x:auto;margin:0;background:var(--card);border-inline-start:6px soli
 
 footer{padding:18px max(16px,4vw);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;font-size:20px;color:var(--mute)}
 @media(max-width:860px){
- .walk{grid-template-columns:minmax(0,1fr);grid-template-rows:none;min-height:0}
- .room{grid-area:auto;order:0;max-height:none}
- .exit{grid-area:auto!important;order:1;min-height:60px;flex-direction:row;align-items:center!important;text-align:start!important;gap:12px}
- .exit .arr{font-size:22px;width:26px;text-align:center;flex:none}
- .exit .t{display:flex;flex-direction:column}
- .exit.up{order:-1}
+ /* phone: the place fills the screen; its neighbours peek in from the four edges */
+ .walk{display:block;position:relative;padding:0;margin:8px 10px;height:calc(100svh - 150px);min-height:440px;touch-action:pan-y}
+ .room{position:absolute;inset:36px 34px;min-height:0;max-height:none;padding:20px 18px;justify-content:flex-start;gap:12px;transition:transform .25s ease-out}
+ .walk.solo .room{inset:0}
+ .room h2{font-size:clamp(32px,9vw,44px)}
+ .exit{position:absolute;min-height:0;padding:0 8px;gap:6px;flex-direction:row!important;align-items:center!important;justify-content:center;text-align:center!important;overflow:hidden;white-space:nowrap;font-size:17px;
+   background:linear-gradient(var(--ink),var(--ink)) no-repeat left/calc(var(--hold,0)*100%) 100%,var(--bg)}
+ .exit .arr{font-size:20px;flex:none}
+ .exit .t{display:flex;flex-direction:row;gap:8px;align-items:center;overflow:hidden;min-width:0}
+ .exit b{font-size:19px;overflow:hidden;text-overflow:ellipsis}
+ .exit small{font-size:15px;flex:none}
+ .exit small .lbl{display:none}
+ .exit.up{top:0;left:34px;right:34px;height:32px}
+ .exit.down{bottom:0;left:34px;right:34px;height:32px}
+ .exit.left,.exit.right{top:36px;bottom:36px;width:30px;writing-mode:vertical-rl;align-self:auto}
+ .exit.left{left:0;transform:rotate(180deg)}.exit.right{right:0}
+ .exit.left.in{transform:rotate(180deg)}
+ .exit.ul,.exit.ur,.exit.dl,.exit.dr{display:none}
+ .exit.left .arr,.exit.right .arr{display:none}
+ .exit.peek{background:linear-gradient(var(--ink),var(--ink)) no-repeat left/calc(var(--hold,0)*100%) 100%,var(--card);border-width:3px}
+ .room .more{font-size:18px}
  .join,.add,.grow{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){
+ header{padding:8px 12px;gap:8px}.logo h1{font-size:24px}
+ .hdr .btn{min-height:36px;padding:2px 10px;font-size:18px}
+ .trail{font-size:17px;padding:8px 12px}.trail button{font-size:17px;min-height:32px;padding:2px 8px}}
+#tilt{display:none}
+@media(hover:none) and (pointer:coarse){#tilt{display:inline-block}}
 @media(max-width:600px){form,.paths{grid-template-columns:minmax(0,1fr)}.hdr{margin-inline-start:0}}
 @media(prefers-reduced-motion:reduce){.logo h1::after{animation:none}.exit{transition:none;opacity:1;transform:none}.room.go{animation:none}}
 </style>
@@ -152,6 +174,7 @@ footer{padding:18px max(16px,4vw);display:flex;flex-wrap:wrap;gap:8px 24px;justi
   <button class="lvl" data-z="0">CLOSE</button><button class="lvl" data-z="1">READ</button><button class="lvl" data-z="2">AROUND</button><button class="lvl" data-z="3">BRANCH</button><button class="lvl" data-z="4">ALL</button>
   <button id="zout" aria-label="Zoom out">[-]</button>
   <button id="keybtn" class="lvl" aria-expanded="false">KEY</button>
+  <button id="tilt" class="lvl" aria-pressed="false" title="Tilt the phone toward a side and hold to move there">TILT</button>
 </div>
 <pre class="map" id="key" aria-label="Kinds of relation"></pre>
 <main class="walk" id="walk" aria-live="polite">
@@ -260,6 +283,7 @@ const relLabel=x=>REL[x.k][x.d];
 const _relOf=relOf;relOf=(a,b)=>{const r=_relOf(a,b);if(r.k==="echo"||r.k==="opposite")r.d="f";return r};
 const relSym=x=>x.d==="f"?REL[x.k].sym:REL[x.k].bs;
 const ZN=["CLOSE","READ","AROUND","BRANCH","ALL"];let zoom=1;
+const PHONE=matchMedia("(max-width:860px)");
 let N=[],byId={},kids={},cross={},cur="creativeengagers",page=0,trail=[],arrivedFrom=null,timers=[];
 const dotOf=n=>n.type==="circle"?COL[n.color]:DOT[n.type]||"var(--bg)";
 const whyOf=(a,b)=>(byId[a]?.why||{})[b]||(byId[b]?.why||{})[a]||"";
@@ -283,7 +307,7 @@ function exitsOf(id){
   const g={};others.forEach(o=>{const k=o.r.k+o.r.d;(g[k]=g[k]||[]).push(o)});
   const gs=Object.values(g),mixed=[];for(let i=0;mixed.length<others.length;i++)gs.forEach(x=>{if(x[i])mixed.push(x[i])});
   others.splice(0,others.length,...mixed);
-  const per=7,pages=Math.max(1,Math.ceil(others.length/per));
+  const per=PHONE.matches?3:7,pages=Math.max(1,Math.ceil(others.length/per));
   return{list:others.slice((page%pages)*per,(page%pages)*per+per),pages,total:others.length};
 }
 
@@ -358,7 +382,7 @@ function renderMap(){
   if(!POS)layout();
   const n=byId[cur],room=$("room");
   const hint=zoom===2?"AROUND · the places this one touches, and how":zoom===3?"BRANCH · the island this place sits on":"ALL · the whole landscape";
-  room.innerHTML=`<p class="kind">ZOOM: ${hint}</p><div class="land"><svg id="land" role="group" aria-label="${esc(hint)}"></svg></div><p class="small">${zoom===2?"Pick a place to step to it.":"Pick a place to fly to it; pick it again to come closer."} Drag to look around, scroll to zoom.</p>`;
+  room.innerHTML=`<p class="kind">ZOOM: ${hint}</p><div class="land"><svg id="land" role="group" aria-label="${esc(hint)}"></svg></div><p class="small">${zoom===2?"Pick a place to step to it.":"Pick a place to fly to it; pick it again to come closer."} ${PHONE.matches?"Drag to look around, pinch to zoom.":"Drag to look around, scroll to zoom."}</p>`;
   const svg=$("land"),W=svg.clientWidth||900,H=svg.clientHeight||600,g=document.createElementNS(SVGNS,"g");svg.appendChild(g);
   let vb;
   if(zoom===2){
@@ -401,9 +425,13 @@ let lastZ=null;
 function setVB(svg,v){svg.setAttribute("viewBox",v.join(" "))}
 function fly(svg,a,b){cancelAnimationFrame(camAnim);const t0=performance.now(),D=reduce?0:700;
   const step=t=>{const k=D?Math.min(1,(t-t0)/D):1,e=k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;setVB(svg,a.map((v,i)=>v+(b[i]-v)*e));if(k<1)camAnim=requestAnimationFrame(step)};camAnim=requestAnimationFrame(step)}
-function pan(svg){let drag=null;
+function pan(svg){let drag=null;const pts=new Map();let p0=null;
+  svg.addEventListener("pointerdown",e=>{pts.set(e.pointerId,[e.clientX,e.clientY]);if(pts.size===2){drag=null;const[a,b]=[...pts.values()];p0={d:Math.hypot(a[0]-b[0],a[1]-b[1]),vb:svg.getAttribute("viewBox").split(" ").map(Number),m:[(a[0]+b[0])/2,(a[1]+b[1])/2]}}});
+  svg.addEventListener("pointermove",e=>{if(!pts.has(e.pointerId))return;pts.set(e.pointerId,[e.clientX,e.clientY]);if(p0&&pts.size===2){const[a,b]=[...pts.values()],f=p0.d/Math.max(1,Math.hypot(a[0]-b[0],a[1]-b[1])),r=svg.getBoundingClientRect(),v=p0.vb,
+    px=v[0]+(p0.m[0]-r.left)/r.width*v[2],py=v[1]+(p0.m[1]-r.top)/r.height*v[3];const nv=[px-(px-v[0])*f,py-(py-v[1])*f,v[2]*f,v[3]*f];setVB(svg,nv);cam.vb=nv}});
+  const up=e=>{pts.delete(e.pointerId);if(pts.size<2)p0=null};svg.addEventListener("pointerup",up);svg.addEventListener("pointercancel",up);
   svg.onpointerdown=e=>{if(e.target.closest(".nd"))return;drag={x:e.clientX,y:e.clientY,vb:svg.getAttribute("viewBox").split(" ").map(Number)};svg.setPointerCapture(e.pointerId)};
-  svg.onpointermove=e=>{if(!drag)return;const s=drag.vb[2]/svg.clientWidth;setVB(svg,[drag.vb[0]-(e.clientX-drag.x)*s,drag.vb[1]-(e.clientY-drag.y)*s,drag.vb[2],drag.vb[3]])};
+  svg.onpointermove=e=>{if(!drag||p0)return;const s=drag.vb[2]/svg.clientWidth;setVB(svg,[drag.vb[0]-(e.clientX-drag.x)*s,drag.vb[1]-(e.clientY-drag.y)*s,drag.vb[2],drag.vb[3]])};
   svg.onpointerup=()=>{if(drag)cam.vb=svg.getAttribute("viewBox").split(" ").map(Number);drag=null};
   svg.onwheel=e=>{e.preventDefault();const v=svg.getAttribute("viewBox").split(" ").map(Number),f=e.deltaY>0?1.15:1/1.15,r=svg.getBoundingClientRect(),
     px=v[0]+(e.clientX-r.left)/r.width*v[2],py=v[1]+(e.clientY-r.top)/r.height*v[3];
@@ -443,7 +471,7 @@ function render(dir){
     b.className="exit "+name+(s?"":" empty")+(s&&s.r?" "+REL[s.r.k].cls:"");b.style.setProperty("--dx",dx);b.style.setProperty("--dy",dy);
     if(s){const m=byId[s.id];b.dataset.go=s.id;b.dataset.dir=name;
       b.setAttribute("aria-label",`${s.rel==="back"?"Back to":"Go to"} ${m.title}`);
-      b.innerHTML=`<span class="arr" aria-hidden="true">${arr}</span><span class="t"><b>${esc(m.title)}</b><small><i style="background:${dotOf(m)}"></i>${s.rel==="back"?"[BACK] part of":`<span class="sym">${esc(relSym(s.r))}</span> ${esc(relLabel(s.r))} [${esc(TYPES[m.type]||"")}]`}</small></span>`;}
+      b.innerHTML=`<span class="arr" aria-hidden="true">${arr}</span><span class="t"><b>${esc(m.title)}</b><small><i style="background:${dotOf(m)}"></i>${s.rel==="back"?"[BACK]<span class=lbl> part of</span>":`<span class="sym">${esc(relSym(s.r))}</span><span class=lbl> ${esc(relLabel(s.r))} [${esc(TYPES[m.type]||"")}]</span>`}</small></span>`;}
     else b.tabIndex=-1;
     walk.appendChild(b);
     if(s)timers.push(setTimeout(()=>b.classList.add("in"),reduce?0:350+k*140));
@@ -500,6 +528,43 @@ $("suggest").addEventListener("submit",e=>{
   $("copy").onclick=()=>navigator.clipboard.writeText(text).then(()=>$("copy").textContent="Copied").catch(()=>$("copy").textContent="Copy was blocked, select the text instead");
 });
 
+/* phone: swipe to move, pinch to zoom, tilt and hold to move */
+{
+  const walk=$("walk");let t0=null,pinch0=null;
+  const dist=t=>Math.hypot(t[0].clientX-t[1].clientX,t[0].clientY-t[1].clientY);
+  const exitGo=dir=>{const b=document.querySelector(`.exit.${dir}[data-go]`);if(b){go(b.dataset.go,dir);return true}return false};
+  walk.addEventListener("touchstart",e=>{if(zoom>=2)return;if(e.touches.length===2){pinch0=dist(e.touches);t0=null}else if(e.touches.length===1){t0={x:e.touches[0].clientX,y:e.touches[0].clientY,t:Date.now(),top:$("room").scrollTop}}},{passive:true});
+  walk.addEventListener("touchmove",e=>{if(pinch0&&e.touches.length===2){const r=dist(e.touches)/pinch0;
+    if(r<.7){pinch0=null;zoom=Math.min(4,zoom+1);render(null)}else if(r>1.4){pinch0=null;zoom=Math.max(0,zoom-1);render(null)}}},{passive:true});
+  walk.addEventListener("touchend",e=>{if(!t0||zoom>=2){if(!e.touches.length)pinch0=null;return}
+    const c=e.changedTouches[0],dx=c.clientX-t0.x,dy=c.clientY-t0.y,room=$("room");t0=null;
+    if(Math.abs(dx)>60&&Math.abs(dx)>1.5*Math.abs(dy)){exitGo(dx<0?"right":"left");return}
+    if(Math.abs(dy)>80&&Math.abs(dy)>1.5*Math.abs(dx)){
+      if(dy>0&&room.scrollTop<=2)exitGo("up");
+      else if(dy<0&&room.scrollTop+room.clientHeight>=room.scrollHeight-2)exitGo("down")}
+  },{passive:true});
+  // tilt
+  let on=false,base=null,dir=null,hold=0,last=0,lock=false;
+  const clear=()=>document.querySelectorAll(".exit.peek").forEach(b=>{b.classList.remove("peek");b.style.setProperty("--hold",0)});
+  const onOri=e=>{if(e.beta==null)return;if(!base){base=[e.beta,e.gamma];last=performance.now();return}
+    const now=performance.now(),dt=(now-last)/1000;last=now;
+    const gx=e.gamma-base[1],by=e.beta-base[0],room=$("room");
+    if(zoom<=1)room.style.transform=`translate(${Math.max(-12,Math.min(12,gx*.6))}px,${Math.max(-12,Math.min(12,by*.6))}px)`;
+    const mag=Math.max(Math.abs(gx),Math.abs(by));
+    if(lock){if(mag<7)lock=false;clear();return}
+    let d=null;if(zoom===1&&mag>13)d=Math.abs(gx)>Math.abs(by)?(gx>0?"right":"left"):(by<0?"up":"down");
+    if(d!==dir){clear();dir=d;hold=0}
+    if(!d)return;
+    const b=document.querySelector(`.exit.${d}[data-go]`);if(!b){dir=null;return}
+    b.classList.add("peek");hold+=dt*(mag>24?1.6:.8);b.style.setProperty("--hold",Math.min(1,hold));
+    if(hold>=1){lock=true;dir=null;hold=0;clear();room.style.transform="";go(b.dataset.go,d)}
+  };
+  $("tilt").onclick=async()=>{
+    if(on){on=false;removeEventListener("deviceorientation",onOri);clear();$("room").style.transform="";$("tilt").setAttribute("aria-pressed","false");return}
+    try{if(typeof DeviceOrientationEvent!=="undefined"&&DeviceOrientationEvent.requestPermission){const r=await DeviceOrientationEvent.requestPermission();if(r!=="granted")return}}catch(err){return}
+    on=true;base=null;addEventListener("deviceorientation",onOri);$("tilt").setAttribute("aria-pressed","true");
+  };
+}
 fetch("ideas.json").then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(build).catch(err=>{$("room").innerHTML="<p>Could not load the space.</p>";console.error(err)});
 }
 </script>
