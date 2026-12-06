@@ -23,7 +23,10 @@
    "color": "red",
    "links": [
     "qualified-not-quantified"
-   ]
+   ],
+   "rel": {
+    "qualified-not-quantified": "leads"
+   }
   },
   {
    "id": "designtinkering",
@@ -42,7 +45,10 @@
    "color": "yellow",
    "links": [
     "robots-as-mirrors"
-   ]
+   ],
+   "rel": {
+    "robots-as-mirrors": "leads"
+   }
   },
   {
    "id": "principles",
@@ -98,7 +104,10 @@
    "text": "What tools let us look at nature, intervene in it and teach our children about it? How does technology change what feels natural to us?",
    "links": [
     "designtinkering"
-   ]
+   ],
+   "rel": {
+    "designtinkering": "echo"
+   }
   },
   {
    "id": "private-and-public",
@@ -108,7 +117,10 @@
    "text": "What is a public today, which public spaces are still open to us, and how can one person stand out, have influence or gather a community?",
    "links": [
     "humanrecentered"
-   ]
+   ],
+   "rel": {
+    "humanrecentered": "echo"
+   }
   },
   {
    "id": "physical-and-digital",
@@ -118,7 +130,10 @@
    "text": "Between sensory experience and a screen: which new interfaces are coming, and how will IoT, VR and AR change our experience of reality?",
    "links": [
     "designtinkering"
-   ]
+   ],
+   "rel": {
+    "designtinkering": "echo"
+   }
   },
   {
    "id": "order-and-chaos",
@@ -142,7 +157,10 @@
    "text": "How data reaches us, how well we read patterns, and what value the numbers around us hold for individuals, communities and the public.",
    "links": [
     "qualifiedself"
-   ]
+   ],
+   "rel": {
+    "qualifiedself": "echo"
+   }
   },
   {
    "id": "human-and-machine",
@@ -152,7 +170,10 @@
    "text": "What is left of our human definitions, and how will feelings and insights travel between the human and the striving-to-be-human?",
    "links": [
     "humanrecentered"
-   ]
+   ],
+   "rel": {
+    "humanrecentered": "echo"
+   }
   },
   {
    "id": "cycles-and-innovation",
@@ -169,7 +190,10 @@
    "text": "Urges and desires in the age of dark patterns: the seduction game between technology, its designers and its users.",
    "links": [
     "senses-as-advantage"
-   ]
+   ],
+   "rel": {
+    "senses-as-advantage": "leads"
+   }
   },
   {
    "id": "observation-and-interpretation",
@@ -195,7 +219,11 @@
     "humanrecentered",
     "designtinkering"
    ],
-   "draft": true
+   "draft": true,
+   "rel": {
+    "humanrecentered": "echo",
+    "designtinkering": "echo"
+   }
   },
   {
    "id": "from-quantified-to-qualified",
@@ -207,7 +235,11 @@
     "qualifiedself",
     "data-and-consciousness"
    ],
-   "draft": true
+   "draft": true,
+   "rel": {
+    "qualifiedself": "leads",
+    "data-and-consciousness": "echo"
+   }
   },
   {
    "id": "the-in-between",
@@ -218,7 +250,10 @@
    "links": [
     "principles"
    ],
-   "draft": true
+   "draft": true,
+   "rel": {
+    "principles": "echo"
+   }
   },
   {
    "id": "quotes",
@@ -238,7 +273,10 @@
    "links": [
     "expedition"
    ],
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "rel": {
+    "expedition": "example"
+   }
   },
   {
    "id": "ferneyhough-quote",
@@ -250,7 +288,11 @@
     "liminal-states",
     "the-in-between"
    ],
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "rel": {
+    "liminal-states": "echo",
+    "the-in-between": "example"
+   }
   },
   {
    "id": "expedition",
@@ -275,7 +317,13 @@
    "type": "idea",
    "parent": "experience",
    "src": "Alter mind map",
-   "text": "Objects that their functionality enhances some kind of experience - like a protective vest, a pair of running shoes, or a very fast car."
+   "text": "Objects that their functionality enhances some kind of experience - like a protective vest, a pair of running shoes, or a very fast car.",
+   "links": [
+    "passive"
+   ],
+   "rel": {
+    "passive": "opposite"
+   }
   },
   {
    "id": "active-object",
@@ -322,7 +370,10 @@
    "draft": true,
    "links": [
     "stories-are-what-we-keep"
-   ]
+   ],
+   "rel": {
+    "stories-are-what-we-keep": "leads"
+   }
   },
   {
    "id": "future-the-before-story",
@@ -487,7 +538,10 @@
    ],
    "src": "Alter mind map",
    "text": "Measuring experience by its quality, not its quantity.",
-   "draft": true
+   "draft": true,
+   "rel": {
+    "qualifiedself": "part-of"
+   }
   },
   {
    "id": "wellbeing",
@@ -499,7 +553,10 @@
    ],
    "src": "Alter mind map",
    "text": "Health, meaning and flourishing as the thing worth measuring.",
-   "draft": true
+   "draft": true,
+   "rel": {
+    "qualifiedself": "part-of"
+   }
   },
   {
    "id": "humanrecentered-2",
@@ -511,7 +568,10 @@
    ],
    "src": "Alter mind map",
    "text": "Putting the human back at the centre of technology: expression, dialogue and mutual gaze between people and machines.",
-   "draft": true
+   "draft": true,
+   "rel": {
+    "humanrecentered": "part-of"
+   }
   },
   {
    "id": "animatronics",
@@ -524,7 +584,11 @@
    ],
    "src": "Alter mind map",
    "text": "Machines with faces and gestures that perform life: where people start treating an object as someone.",
-   "draft": true
+   "draft": true,
+   "rel": {
+    "humanrecentered": "part-of",
+    "w-doppelganger": "shown-in"
+   }
   },
   {
    "id": "designtinkering-2",
@@ -536,7 +600,10 @@
    ],
    "src": "Alter mind map",
    "text": "Thinking through making: learning by tinkering, building and changing things with your hands.",
-   "draft": true
+   "draft": true,
+   "rel": {
+    "designtinkering": "part-of"
+   }
   },
   {
    "id": "makers",
@@ -569,7 +636,13 @@
    "type": "idea",
    "parent": "experience-story",
    "text": "Actual / Virtual × Mental, Sensual, Social",
-   "src": "Alter mind map"
+   "src": "Alter mind map",
+   "links": [
+    "passive-4"
+   ],
+   "rel": {
+    "passive-4": "opposite"
+   }
   },
   {
    "id": "creative-4",
@@ -622,7 +695,13 @@
    "parent": "alternative",
    "src": "Alter mind map",
    "text": "Alternatives you take part in with your body and choices.",
-   "draft": true
+   "draft": true,
+   "links": [
+    "passive-5"
+   ],
+   "rel": {
+    "passive-5": "opposite"
+   }
   },
   {
    "id": "simulators",
@@ -802,7 +881,10 @@
     "works"
    ],
    "src": "Alter mind map",
-   "text": "Habits, definitions, professions, knowledge, singularity, invention, disciplinary, Big multinational corporations, actions all are towards a nature of stagnation\n\nExperimenting, experience, true experience, knowhow, context, interdisciplinary, Small local startups, Ideas are all the path to authenticity and innovation\n\nlike Buddhist attachment and unattachment\n\nstory and experience are not too “tight”"
+   "text": "Habits, definitions, professions, knowledge, singularity, invention, disciplinary, Big multinational corporations, actions all are towards a nature of stagnation\n\nExperimenting, experience, true experience, knowhow, context, interdisciplinary, Small local startups, Ideas are all the path to authenticity and innovation\n\nlike Buddhist attachment and unattachment\n\nstory and experience are not too “tight”",
+   "rel": {
+    "works": "leads"
+   }
   },
   {
    "id": "religion-experiment",
@@ -926,7 +1008,10 @@
    "draft": true,
    "links": [
     "jack-of-all-trades"
-   ]
+   ],
+   "rel": {
+    "jack-of-all-trades": "leads"
+   }
   },
   {
    "id": "museums",
@@ -990,7 +1075,10 @@
    ],
    "src": "Alter mind map",
    "text": "Our work environment shapes our everyday experience, productivity and well-being: a place for play and making too.",
-   "draft": true
+   "draft": true,
+   "rel": {
+    "w-backoffice": "shown-in"
+   }
   },
   {
    "id": "public-sphere",
@@ -1002,7 +1090,10 @@
    ],
    "src": "Alter mind map",
    "text": "Shared space in the city, and who has control over it.",
-   "draft": true
+   "draft": true,
+   "rel": {
+    "private-and-public": "echo"
+   }
   },
   {
    "id": "tourism",
@@ -1041,7 +1132,11 @@
    ],
    "src": "Alter mind map",
    "text": "The tourist as the subject of the picture: proof of presence, shared at once.",
-   "draft": true
+   "draft": true,
+   "rel": {
+    "w-face2face": "shown-in",
+    "w-solidsilhouette": "shown-in"
+   }
   },
   {
    "id": "health",
@@ -1227,7 +1322,10 @@
    ],
    "src": "Alter mind map",
    "text": "Rituals that turn a story into a shared experience, again and again.",
-   "draft": true
+   "draft": true,
+   "rel": {
+    "w-intercourse": "shown-in"
+   }
   },
   {
    "id": "education",
@@ -1256,7 +1354,10 @@
    "draft": true,
    "links": [
     "learning-by-doing"
-   ]
+   ],
+   "rel": {
+    "learning-by-doing": "leads"
+   }
   },
   {
    "id": "play-game",
@@ -1268,7 +1369,10 @@
    ],
    "src": "Alter mind map",
    "text": "Play as a way to learn: trying, failing and trying again with no price for it.",
-   "draft": true
+   "draft": true,
+   "rel": {
+    "designtinkering": "part-of"
+   }
   },
   {
    "id": "maker-movement",
@@ -1280,7 +1384,10 @@
    ],
    "src": "Alter mind map",
    "text": "Learning through making things and sharing how they were made.",
-   "draft": true
+   "draft": true,
+   "rel": {
+    "designtinkering": "part-of"
+   }
   },
   {
    "id": "apprentice",
@@ -1301,7 +1408,10 @@
    ],
    "src": "Alter mind map",
    "text": "Learning by fiddling: changing, breaking and rebuilding until something works.",
-   "draft": true
+   "draft": true,
+   "rel": {
+    "designtinkering": "part-of"
+   }
   },
   {
    "id": "psychology",
@@ -1339,7 +1449,10 @@
    ],
    "src": "Alter mind map",
    "text": "What it is like to experience something. Grows from feeling and the body (Damasio).",
-   "draft": true
+   "draft": true,
+   "rel": {
+    "data-and-consciousness": "echo"
+   }
   },
   {
    "id": "mind-body-mind",
@@ -1388,7 +1501,11 @@
    ],
    "src": "Alter mind map",
    "text": "A second self: another identity you can try on. Alter is the root of this research.",
-   "draft": true
+   "draft": true,
+   "rel": {
+    "w-doppelganger": "shown-in",
+    "w-face2face": "shown-in"
+   }
   },
   {
    "id": "experiential-psychology",
@@ -1407,7 +1524,10 @@
    "text": "The difference between innovation and improvement\n\nthe story of innovation",
    "links": [
     "failure-is-the-model"
-   ]
+   ],
+   "rel": {
+    "failure-is-the-model": "leads"
+   }
   },
   {
    "id": "makesense-transform-an-experience",
@@ -1486,11 +1606,16 @@
    "type": "idea",
    "parent": "technology",
    "links": [
-    "physical-and-digital"
+    "physical-and-digital",
+    "x-first-body"
    ],
    "src": "Alter mind map",
    "text": "What is felt in a virtual world against what happens in the physical one, and how each changes the other.",
-   "draft": true
+   "draft": true,
+   "rel": {
+    "physical-and-digital": "part-of",
+    "x-first-body": "opposite"
+   }
   },
   {
    "id": "vr-2",
@@ -1519,7 +1644,10 @@
    ],
    "src": "Alter mind map",
    "text": "Artificial intelligence: the technology that turns tools into partners, and maybe into entities.",
-   "draft": true
+   "draft": true,
+   "rel": {
+    "human-and-machine": "echo"
+   }
   },
   {
    "id": "iot",
@@ -1549,7 +1677,10 @@
    ],
    "src": "Alter mind map",
    "text": "Systems that learn patterns from data instead of following written rules.",
-   "draft": true
+   "draft": true,
+   "rel": {
+    "qualifiedself": "echo"
+   }
   },
   {
    "id": "haptic-feedback",
@@ -1571,7 +1702,11 @@
    ],
    "src": "Alter mind map",
    "text": "A smooth move between the physical and the digital, in both directions.",
-   "draft": true
+   "draft": true,
+   "rel": {
+    "physical-and-digital": "part-of",
+    "physi-digi-liminal": "leads"
+   }
   },
   {
    "id": "makers-movement",
@@ -1610,7 +1745,10 @@
    ],
    "src": "Alter mind map",
    "text": "When the output of a system feeds back into it and changes what comes next. A key idea for entities that respond to people, and people who respond back.",
-   "url": "https://en.wikipedia.org/wiki/Feedback"
+   "url": "https://en.wikipedia.org/wiki/Feedback",
+   "rel": {
+    "w-doppelganger": "feeds"
+   }
   },
   {
    "id": "haptic-feedback-2",
@@ -1649,7 +1787,10 @@
    ],
    "src": "Alter mind map",
    "text": "What makes an experiment valid: a clear question, controls, and results others can repeat.",
-   "url": "https://en.wikipedia.org/wiki/Experiment"
+   "url": "https://en.wikipedia.org/wiki/Experiment",
+   "rel": {
+    "a-call-to-action-or-an-experiment-to-try-at-home": "feeds"
+   }
   },
   {
    "id": "buddhism",
@@ -1678,7 +1819,10 @@
    ],
    "src": "Alter mind map",
    "text": "The unease people feel when a robot or figure looks almost, but not quite, human. Masahiro Mori, 1970.",
-   "url": "https://en.wikipedia.org/wiki/Uncanny_valley"
+   "url": "https://en.wikipedia.org/wiki/Uncanny_valley",
+   "rel": {
+    "w-doppelganger": "feeds"
+   }
   },
   {
    "id": "fetishism",
@@ -1708,7 +1852,10 @@
    ],
    "src": "Alter mind map",
    "text": "Knowledge held in the body and the hands, learned by doing rather than by being told.",
-   "url": "https://en.wikipedia.org/wiki/Embodied_cognition"
+   "url": "https://en.wikipedia.org/wiki/Embodied_cognition",
+   "rel": {
+    "w-doppelganger": "feeds"
+   }
   },
   {
    "id": "phenomenology",
@@ -1756,7 +1903,10 @@
    ],
    "src": "Alter mind map",
    "url": "https://en.m.wikipedia.org/wiki/Liminality",
-   "text": "The in-between stage of a ritual or a change, when the old order has gone and the new one has not yet arrived."
+   "text": "The in-between stage of a ritual or a change, when the old order has gone and the new one has not yet arrived.",
+   "rel": {
+    "the-in-between": "feeds"
+   }
   },
   {
    "id": "pema-ch-dr-n-outside-your-comfort-zone",
@@ -1822,7 +1972,10 @@
    ],
    "src": "Alter mind map",
    "url": "https://en.wikipedia.org/wiki/Sense_of_place",
-   "text": "The meaning and attachment people feel towards a place, beyond its physical features."
+   "text": "The meaning and attachment people feel towards a place, beyond its physical features.",
+   "rel": {
+    "private-and-public": "feeds"
+   }
   },
   {
    "id": "gap-theory",
@@ -1960,7 +2113,10 @@
    ],
    "src": "Alter mind map",
    "text": "In the age of artificial intelligence, the death of the author is no longer relevant, because the author and the reader are in an intimate relationship.",
-   "url": "https://en.wikipedia.org/wiki/The_Death_of_the_Author"
+   "url": "https://en.wikipedia.org/wiki/The_Death_of_the_Author",
+   "rel": {
+    "w-solidsilhouette": "feeds"
+   }
   },
   {
    "id": "known",
@@ -1981,7 +2137,10 @@
    ],
    "src": "Alter mind map",
    "text": "Guy Debord, 1967. Social life replaced by its representation: relations between people mediated by images.",
-   "url": "https://en.wikipedia.org/wiki/The_Society_of_the_Spectacle"
+   "url": "https://en.wikipedia.org/wiki/The_Society_of_the_Spectacle",
+   "rel": {
+    "medium-and-message": "feeds"
+   }
   },
   {
    "id": "placebo",
@@ -1993,7 +2152,10 @@
    ],
    "src": "Alter mind map",
    "url": "https://gizmodo.com/awesome-doctors-give-children-superhero-formula-to-figh-511578948?autoplay=1",
-   "text": "A treatment with no active ingredient that still works because of belief and story: experience shaped by expectation."
+   "text": "A treatment with no active ingredient that still works because of belief and story: experience shaped by expectation.",
+   "rel": {
+    "drugs": "feeds"
+   }
   },
   {
    "id": "mcluhan-the-medium-is-the-massage",
@@ -2005,7 +2167,10 @@
    ],
    "src": "Alter mind map",
    "text": "Marshall McLuhan and Quentin Fiore, 1967. The medium shapes people more than the content it carries.",
-   "url": "https://en.wikipedia.org/wiki/The_Medium_Is_the_Massage"
+   "url": "https://en.wikipedia.org/wiki/The_Medium_Is_the_Massage",
+   "rel": {
+    "medium-and-message": "feeds"
+   }
   },
   {
    "id": "hakim-bey-t-a-z",
@@ -2035,7 +2200,10 @@
    ],
    "src": "Alter mind map",
    "text": "Naomi Klein, 1999. How brands came to sell identity and lifestyle rather than products.",
-   "url": "https://en.wikipedia.org/wiki/No_Logo"
+   "url": "https://en.wikipedia.org/wiki/No_Logo",
+   "rel": {
+    "no-logo": "feeds"
+   }
   },
   {
    "id": "howard-s-becker-becoming-a-marihuana-user",
@@ -2055,7 +2223,10 @@
    ],
    "src": "Alter mind map",
    "text": "Daniel Kahneman on the experiencing self and the remembering self: how we remember an experience is not how we lived it.",
-   "url": "https://en.wikipedia.org/wiki/Daniel_Kahneman"
+   "url": "https://en.wikipedia.org/wiki/Daniel_Kahneman",
+   "rel": {
+    "memory": "feeds"
+   }
   },
   {
    "id": "liad-mudrik-the-twins-disaster-memory",
@@ -2092,7 +2263,10 @@
    ],
    "src": "Alter mind map",
    "text": "Yuval Noah Harari, 2015. What happens to humans when data and algorithms know them better than they know themselves.",
-   "url": "https://en.wikipedia.org/wiki/Homo_Deus:_A_Brief_History_of_Tomorrow"
+   "url": "https://en.wikipedia.org/wiki/Homo_Deus:_A_Brief_History_of_Tomorrow",
+   "rel": {
+    "human-and-machine": "feeds"
+   }
   },
   {
    "id": "situationists",
@@ -2105,7 +2279,11 @@
    ],
    "src": "Alter mind map",
    "text": "The Situationist International (1957 to 1972): artists and thinkers who built situations to break everyday routine.",
-   "url": "https://en.wikipedia.org/wiki/Situationist_International"
+   "url": "https://en.wikipedia.org/wiki/Situationist_International",
+   "rel": {
+    "w-guerillagreen": "feeds",
+    "w-letraset": "feeds"
+   }
   },
   {
    "id": "pavlov-experiment",
@@ -2117,7 +2295,10 @@
    ],
    "src": "Alter mind map",
    "text": "the famous pavlov experiment is a classic way to experiment with experience and story !!!",
-   "url": "https://en.wikipedia.org/wiki/Classical_conditioning"
+   "url": "https://en.wikipedia.org/wiki/Classical_conditioning",
+   "rel": {
+    "skinner-box": "echo"
+   }
   },
   {
    "id": "plato-the-allegory-of-the-cave",
@@ -2129,7 +2310,10 @@
    ],
    "src": "Alter mind map",
    "text": "Prisoners who take shadows on a wall for reality: Plato on perception and truth.",
-   "url": "https://en.wikipedia.org/wiki/Allegory_of_the_cave"
+   "url": "https://en.wikipedia.org/wiki/Allegory_of_the_cave",
+   "rel": {
+    "virtual-vs-actual": "feeds"
+   }
   },
   {
    "id": "herbert-marcuse-one-dimensional-man",
@@ -2396,7 +2580,10 @@
     "physical-and-digital"
    ],
    "url": "https://graffitiresearchlab.com/",
-   "text": "A group that gives open-source tools for writing on the city with light and electronics."
+   "text": "A group that gives open-source tools for writing on the city with light and electronics.",
+   "rel": {
+    "physical-and-digital": "feeds"
+   }
   },
   {
    "id": "olafur-eliasson",
@@ -2415,7 +2602,10 @@
     "data-and-consciousness"
    ],
    "url": "https://www.domesticstreamers.com/",
-   "text": "A Barcelona studio that turns data into experiences people can touch and talk about."
+   "text": "A Barcelona studio that turns data into experiences people can touch and talk about.",
+   "rel": {
+    "data-and-consciousness": "feeds"
+   }
   },
   {
    "id": "zach-gage",
@@ -2458,7 +2648,10 @@
     "cycles-and-innovation"
    ],
    "url": "https://extrapolationfactory.com/",
-   "text": "A studio of futures research that turns possible futures into objects and workshops."
+   "text": "A studio of futures research that turns possible futures into objects and workshops.",
+   "rel": {
+    "cycles-and-innovation": "feeds"
+   }
   },
   {
    "id": "works",
@@ -2482,7 +2675,12 @@
     "story",
     "people-from-different-disciplines",
     "discussion-and-hands-on-experience"
-   ]
+   ],
+   "rel": {
+    "story": "example",
+    "people-from-different-disciplines": "example",
+    "discussion-and-hands-on-experience": "example"
+   }
   },
   {
    "id": "w-letraset",
@@ -2500,7 +2698,10 @@
    "why": {
     "w-houseproud": "Both open a crack between private and public and let the person in the street speak."
    },
-   "img": "https://saronpaz.com/images/letraset/thumb.webp"
+   "img": "https://saronpaz.com/images/letraset/thumb.webp",
+   "rel": {
+    "w-houseproud": "echo"
+   }
   },
   {
    "id": "w-storystore",
@@ -2518,7 +2719,10 @@
    "why": {
     "w-piece-de-resistance": "In both, the story is the value and the object only carries it."
    },
-   "img": "https://saronpaz.com/images/storystore/thumb.webp"
+   "img": "https://saronpaz.com/images/storystore/thumb.webp",
+   "rel": {
+    "w-piece-de-resistance": "echo"
+   }
   },
   {
    "id": "w-houseproud",
@@ -2536,7 +2740,10 @@
    "why": {
     "w-intercourse": "The window and the plate: two thresholds where home meets whoever is outside."
    },
-   "img": "https://saronpaz.com/images/houseproud/thumb.webp"
+   "img": "https://saronpaz.com/images/houseproud/thumb.webp",
+   "rel": {
+    "w-intercourse": "echo"
+   }
   },
   {
    "id": "w-guerillagreen",
@@ -2554,7 +2761,10 @@
    "why": {
     "w-letraset": "Both invite the public to change a city space without asking permission."
    },
-   "img": "https://saronpaz.com/images/guerillagreen/thumb.webp"
+   "img": "https://saronpaz.com/images/guerillagreen/thumb.webp",
+   "rel": {
+    "w-letraset": "echo"
+   }
   },
   {
    "id": "w-solidsilhouette",
@@ -2574,6 +2784,10 @@
    "why": {
     "w-face2face": "In both, a person's outline becomes an object you can hold.",
     "w-doppelganger": "In both, a machine hands visitors back a version of their own body."
+   },
+   "rel": {
+    "w-face2face": "echo",
+    "w-doppelganger": "echo"
    }
   },
   {
@@ -2594,6 +2808,11 @@
    "url": "https://saronpaz.com/portfolio/doppelganger/",
    "why": {
     "w-piece-de-resistance": "In both, the audience drives the machine, and their movement is part of the work."
+   },
+   "rel": {
+    "w-piece-de-resistance": "echo",
+    "entities-not-tools": "example",
+    "entities": "example"
    }
   },
   {
@@ -2612,6 +2831,9 @@
    "url": "https://saronpaz.com/portfolio/intercourse/",
    "why": {
     "w-storystore": "Both are about the ritual around an everyday object, not the object itself."
+   },
+   "rel": {
+    "w-storystore": "echo"
    }
   },
   {
@@ -2628,6 +2850,9 @@
    "img": "img/face2face.jpg",
    "why": {
     "w-intercourse": "Two objects for the table, born from a meeting between people."
+   },
+   "rel": {
+    "w-intercourse": "echo"
    }
   },
   {
@@ -2646,7 +2871,10 @@
    },
    "year": "2017",
    "place": "Klarna",
-   "img": "https://saronpaz.com/images/backoffice/thumb.webp"
+   "img": "https://saronpaz.com/images/backoffice/thumb.webp",
+   "rel": {
+    "w-storystore": "echo"
+   }
   },
   {
    "id": "w-oneliner",
@@ -2662,7 +2890,13 @@
     "creative",
     "visual",
     "people-from-different-disciplines"
-   ]
+   ],
+   "rel": {
+    "human-and-machine": "example",
+    "creative": "example",
+    "visual": "example",
+    "people-from-different-disciplines": "example"
+   }
   },
   {
    "id": "w-subtext",
@@ -2676,7 +2910,11 @@
    "links": [
     "physical-and-digital",
     "senses-and-sensors"
-   ]
+   ],
+   "rel": {
+    "physical-and-digital": "example",
+    "senses-and-sensors": "example"
+   }
   },
   {
    "id": "w-powers-of-soap",
@@ -2689,7 +2927,11 @@
     "order-and-chaos",
     "nature-and-nurture"
    ],
-   "url": "https://studiosybrandy.nl/"
+   "url": "https://studiosybrandy.nl/",
+   "rel": {
+    "order-and-chaos": "example",
+    "nature-and-nurture": "example"
+   }
   },
   {
    "id": "w-familyleafs",
@@ -2702,7 +2944,11 @@
     "memory",
     "nature-and-nurture"
    ],
-   "url": "https://studiosybrandy.nl/"
+   "url": "https://studiosybrandy.nl/",
+   "rel": {
+    "memory": "example",
+    "nature-and-nurture": "example"
+   }
   },
   {
    "id": "w-being-encounter",
@@ -2715,7 +2961,11 @@
     "nature-and-nurture",
     "senses-and-sensors"
    ],
-   "url": "https://sonjabaeumel.at/"
+   "url": "https://sonjabaeumel.at/",
+   "rel": {
+    "nature-and-nurture": "example",
+    "senses-and-sensors": "example"
+   }
   },
   {
    "id": "w-basler-totentanz",
@@ -2729,7 +2979,11 @@
     "history-2"
    ],
    "year": "2014",
-   "url": "https://ulrikerehm.nl/"
+   "url": "https://ulrikerehm.nl/",
+   "rel": {
+    "tradition": "example",
+    "history-2": "example"
+   }
   },
   {
    "id": "w-schaukel",
@@ -2743,7 +2997,11 @@
     "order-and-chaos"
    ],
    "year": "2013",
-   "url": "https://ulrikerehm.nl/"
+   "url": "https://ulrikerehm.nl/",
+   "rel": {
+    "active-object": "example",
+    "order-and-chaos": "example"
+   }
   },
   {
    "id": "w-waiting-for-the-people",
@@ -2756,7 +3014,11 @@
     "public-sphere",
     "private-and-public"
    ],
-   "url": "https://www.talerez.com/"
+   "url": "https://www.talerez.com/",
+   "rel": {
+    "public-sphere": "example",
+    "private-and-public": "example"
+   }
   },
   {
    "id": "w-event-horizon",
@@ -2769,7 +3031,11 @@
     "museums",
     "science-fiction"
    ],
-   "url": "https://www.talerez.com/"
+   "url": "https://www.talerez.com/",
+   "rel": {
+    "museums": "example",
+    "science-fiction": "example"
+   }
   },
   {
    "id": "w-the-cherry-orchard",
@@ -2782,7 +3048,11 @@
     "performing-arts",
     "memory"
    ],
-   "url": "https://www.iraeduardovna.com/"
+   "url": "https://www.iraeduardovna.com/",
+   "rel": {
+    "performing-arts": "example",
+    "memory": "example"
+   }
   },
   {
    "id": "w-a-thousand-years",
@@ -2795,7 +3065,11 @@
     "motion-picture",
     "history-2"
    ],
-   "url": "https://www.iraeduardovna.com/"
+   "url": "https://www.iraeduardovna.com/",
+   "rel": {
+    "motion-picture": "example",
+    "history-2": "example"
+   }
   },
   {
    "id": "w-wilder-weeds",
@@ -2808,7 +3082,11 @@
     "nature-and-nurture",
     "public-sphere"
    ],
-   "url": "https://helloheela.tumblr.com/"
+   "url": "https://helloheela.tumblr.com/",
+   "rel": {
+    "nature-and-nurture": "example",
+    "public-sphere": "example"
+   }
   },
   {
    "id": "w-scherven-brengen-geluk",
@@ -2820,7 +3098,10 @@
    "links": [
     "cycles-and-innovation"
    ],
-   "url": "https://www.jenniferdejonge.nl/"
+   "url": "https://www.jenniferdejonge.nl/",
+   "rel": {
+    "cycles-and-innovation": "example"
+   }
   },
   {
    "id": "w-paper-light",
@@ -2832,7 +3113,10 @@
    "links": [
     "medium-and-message"
    ],
-   "url": "https://www.jenniferdejonge.nl/"
+   "url": "https://www.jenniferdejonge.nl/",
+   "rel": {
+    "medium-and-message": "example"
+   }
   },
   {
    "id": "w-the-idea-of-a-tree",
@@ -2847,7 +3131,12 @@
     "human-and-machine"
    ],
    "year": "2008",
-   "url": "https://mischertraxler.com/"
+   "url": "https://mischertraxler.com/",
+   "rel": {
+    "nature-and-nurture": "example",
+    "data-and-consciousness": "example",
+    "human-and-machine": "example"
+   }
   },
   {
    "id": "w-curiosity-cloud",
@@ -2861,7 +3150,11 @@
     "nature-and-nurture"
    ],
    "year": "2015",
-   "url": "https://mischertraxler.com/"
+   "url": "https://mischertraxler.com/",
+   "rel": {
+    "senses-and-sensors": "example",
+    "nature-and-nurture": "example"
+   }
   },
   {
    "id": "w-we-deserve-better",
@@ -2874,7 +3167,10 @@
     "arts"
    ],
    "year": "2026",
-   "url": "https://www.inbalhoffman.com/"
+   "url": "https://www.inbalhoffman.com/",
+   "rel": {
+    "arts": "example"
+   }
   },
   {
    "id": "w-pixels-to-dots",
@@ -2887,7 +3183,10 @@
     "physical-and-digital"
    ],
    "year": "2013",
-   "url": "https://www.designdiorama.com/jakobs-anneke/"
+   "url": "https://www.designdiorama.com/jakobs-anneke/",
+   "rel": {
+    "physical-and-digital": "example"
+   }
   },
   {
    "id": "w-fragment",
@@ -2899,7 +3198,10 @@
    "links": [
     "designers"
    ],
-   "url": "https://www.instagram.com/earnest_studio/"
+   "url": "https://www.instagram.com/earnest_studio/",
+   "rel": {
+    "designers": "example"
+   }
   },
   {
    "id": "w-ore-streams",
@@ -2913,7 +3215,11 @@
     "technology"
    ],
    "year": "2017",
-   "url": "https://formafantasma.com/"
+   "url": "https://formafantasma.com/",
+   "rel": {
+    "cycles-and-innovation": "example",
+    "technology": "example"
+   }
   },
   {
    "id": "w-cambio",
@@ -2927,7 +3233,11 @@
     "economics"
    ],
    "year": "2020",
-   "url": "https://formafantasma.com/"
+   "url": "https://formafantasma.com/",
+   "rel": {
+    "nature-and-nurture": "example",
+    "economics": "example"
+   }
   },
   {
    "id": "w-technological-dreams-series-no-1-robots",
@@ -2941,7 +3251,11 @@
     "science-fiction"
    ],
    "year": "2007",
-   "url": "https://dunneandraby.co.uk/"
+   "url": "https://dunneandraby.co.uk/",
+   "rel": {
+    "human-and-machine": "example",
+    "science-fiction": "example"
+   }
   },
   {
    "id": "w-united-micro-kingdoms",
@@ -2955,7 +3269,11 @@
     "future-the-before-story"
    ],
    "year": "2013",
-   "url": "https://dunneandraby.co.uk/"
+   "url": "https://dunneandraby.co.uk/",
+   "rel": {
+    "science-fiction": "example",
+    "future-the-before-story": "example"
+   }
   },
   {
    "id": "w-blueprint",
@@ -2969,7 +3287,11 @@
     "medium-and-message"
    ],
    "year": "2010",
-   "url": "https://www.glithero.com/"
+   "url": "https://www.glithero.com/",
+   "rel": {
+    "nature-and-nurture": "example",
+    "medium-and-message": "example"
+   }
   },
   {
    "id": "w-rain-room",
@@ -2984,7 +3306,12 @@
     "experience"
    ],
    "year": "2012",
-   "url": "https://www.random-international.com/"
+   "url": "https://www.random-international.com/",
+   "rel": {
+    "senses-and-sensors": "example",
+    "human-and-machine": "example",
+    "experience": "example"
+   }
   },
   {
    "id": "w-kayak",
@@ -2998,7 +3325,11 @@
     "order-and-chaos"
    ],
    "year": "2000",
-   "url": "https://www.romansigner.ch/"
+   "url": "https://www.romansigner.ch/",
+   "rel": {
+    "performing-arts": "example",
+    "order-and-chaos": "example"
+   }
   },
   {
    "id": "w-accessories-for-lonely-men",
@@ -3011,7 +3342,11 @@
     "human-and-machine",
     "empathy"
    ],
-   "year": "2001"
+   "year": "2001",
+   "rel": {
+    "human-and-machine": "example",
+    "empathy": "example"
+   }
   },
   {
    "id": "w-international-space-orchestra",
@@ -3025,7 +3360,11 @@
     "science-fiction"
    ],
    "year": "2012",
-   "url": "https://nellyben.com/"
+   "url": "https://nellyben.com/",
+   "rel": {
+    "people-from-different-disciplines": "example",
+    "science-fiction": "example"
+   }
   },
   {
    "id": "w-the-soyuz-chair",
@@ -3038,7 +3377,11 @@
     "simulators",
     "experience"
    ],
-   "url": "https://nellyben.com/"
+   "url": "https://nellyben.com/",
+   "rel": {
+    "simulators": "example",
+    "experience": "example"
+   }
   },
   {
    "id": "w-zeit-ist-keine-autobahn",
@@ -3051,7 +3394,11 @@
     "order-and-chaos",
     "active-object"
    ],
-   "url": "https://sailstorfer.com/"
+   "url": "https://sailstorfer.com/",
+   "rel": {
+    "order-and-chaos": "example",
+    "active-object": "example"
+   }
   },
   {
    "id": "w-otamatone",
@@ -3065,7 +3412,11 @@
     "music"
    ],
    "year": "2009",
-   "url": "https://www.maywadenki.com/"
+   "url": "https://www.maywadenki.com/",
+   "rel": {
+    "play-game": "example",
+    "music": "example"
+   }
   },
   {
    "id": "w-nonsense-machines",
@@ -3078,7 +3429,11 @@
     "performing-arts",
     "human-and-machine"
    ],
-   "url": "https://www.maywadenki.com/"
+   "url": "https://www.maywadenki.com/",
+   "rel": {
+    "performing-arts": "example",
+    "human-and-machine": "example"
+   }
   },
   {
    "id": "w-spamt",
@@ -3092,7 +3447,11 @@
     "tinkering"
    ],
    "year": "1997",
-   "url": "https://www.guixe.com/"
+   "url": "https://www.guixe.com/",
+   "rel": {
+    "designers": "example",
+    "tinkering": "example"
+   }
   },
   {
    "id": "w-food-facility",
@@ -3106,7 +3465,11 @@
     "retail"
    ],
    "year": "2005",
-   "url": "https://www.guixe.com/"
+   "url": "https://www.guixe.com/",
+   "rel": {
+    "public-sphere": "example",
+    "retail": "example"
+   }
   },
   {
    "id": "w-smoke",
@@ -3120,7 +3483,11 @@
     "cycles-and-innovation"
    ],
    "year": "2002",
-   "url": "https://maartenbaas.com/"
+   "url": "https://maartenbaas.com/",
+   "rel": {
+    "order-and-chaos": "example",
+    "cycles-and-innovation": "example"
+   }
   },
   {
    "id": "w-real-time",
@@ -3134,7 +3501,11 @@
     "performing-arts"
    ],
    "year": "2009",
-   "url": "https://maartenbaas.com/"
+   "url": "https://maartenbaas.com/",
+   "rel": {
+    "human-and-machine": "example",
+    "performing-arts": "example"
+   }
   },
   {
    "id": "w-led-throwies",
@@ -3148,7 +3519,11 @@
     "maker-movement"
    ],
    "year": "2006",
-   "url": "https://graffitiresearchlab.com/"
+   "url": "https://graffitiresearchlab.com/",
+   "rel": {
+    "public-sphere": "example",
+    "maker-movement": "example"
+   }
   },
   {
    "id": "w-l-a-s-e-r-tag",
@@ -3162,7 +3537,11 @@
     "physical-and-digital"
    ],
    "year": "2007",
-   "url": "https://graffitiresearchlab.com/"
+   "url": "https://graffitiresearchlab.com/",
+   "rel": {
+    "public-sphere": "example",
+    "physical-and-digital": "example"
+   }
   },
   {
    "id": "w-the-weather-project",
@@ -3177,7 +3556,12 @@
     "art-museums"
    ],
    "year": "2003",
-   "url": "https://olafureliasson.net/"
+   "url": "https://olafureliasson.net/",
+   "rel": {
+    "senses-and-sensors": "example",
+    "experience": "example",
+    "art-museums": "example"
+   }
   },
   {
    "id": "w-little-sun",
@@ -3191,7 +3575,11 @@
     "public-sphere"
    ],
    "year": "2012",
-   "url": "https://olafureliasson.net/"
+   "url": "https://olafureliasson.net/",
+   "rel": {
+    "cycles-and-innovation": "example",
+    "public-sphere": "example"
+   }
   },
   {
    "id": "w-the-room-of-change",
@@ -3205,7 +3593,11 @@
     "nature-and-nurture"
    ],
    "year": "2019",
-   "url": "https://www.domesticstreamers.com/"
+   "url": "https://www.domesticstreamers.com/",
+   "rel": {
+    "data-and-consciousness": "example",
+    "nature-and-nurture": "example"
+   }
   },
   {
    "id": "w-spelltower",
@@ -3219,7 +3611,11 @@
     "play-game"
    ],
    "year": "2011",
-   "url": "https://stfj.net/"
+   "url": "https://stfj.net/",
+   "rel": {
+    "games": "example",
+    "play-game": "example"
+   }
   },
   {
    "id": "w-lose-lose",
@@ -3233,7 +3629,11 @@
     "physical-and-digital"
    ],
    "year": "2009",
-   "url": "https://stfj.net/"
+   "url": "https://stfj.net/",
+   "rel": {
+    "video-games": "example",
+    "physical-and-digital": "example"
+   }
   },
   {
    "id": "w-the-secret-life-of-machines",
@@ -3247,7 +3647,11 @@
     "tinkering"
    ],
    "year": "1988",
-   "url": "https://www.timhunkin.com/"
+   "url": "https://www.timhunkin.com/",
+   "rel": {
+    "know-how": "example",
+    "tinkering": "example"
+   }
   },
   {
    "id": "w-under-the-pier-show",
@@ -3260,7 +3664,11 @@
     "games",
     "human-and-machine"
    ],
-   "url": "https://www.timhunkin.com/"
+   "url": "https://www.timhunkin.com/",
+   "rel": {
+    "games": "example",
+    "human-and-machine": "example"
+   }
   },
   {
    "id": "w-pixelator",
@@ -3273,7 +3681,11 @@
     "public-sphere",
     "advertisement"
    ],
-   "url": "https://jasoneppink.com/"
+   "url": "https://jasoneppink.com/",
+   "rel": {
+    "public-sphere": "example",
+    "advertisement": "example"
+   }
   },
   {
    "id": "w-the-hotel",
@@ -3287,7 +3699,11 @@
     "observation-and-interpretation"
    ],
    "year": "1981",
-   "url": "https://www.perrotin.com/en/artists/sophie-calle"
+   "url": "https://www.perrotin.com/en/artists/sophie-calle",
+   "rel": {
+    "private-and-public": "example",
+    "observation-and-interpretation": "example"
+   }
   },
   {
    "id": "w-take-care-of-yourself",
@@ -3301,7 +3717,11 @@
     "observation-and-interpretation"
    ],
    "year": "2007",
-   "url": "https://www.perrotin.com/en/artists/sophie-calle"
+   "url": "https://www.perrotin.com/en/artists/sophie-calle",
+   "rel": {
+    "people-from-different-disciplines": "example",
+    "observation-and-interpretation": "example"
+   }
   },
   {
    "id": "w-99-futures",
@@ -3315,7 +3735,11 @@
     "retail"
    ],
    "year": "2013",
-   "url": "https://extrapolationfactory.com/"
+   "url": "https://extrapolationfactory.com/",
+   "rel": {
+    "future-the-before-story": "example",
+    "retail": "example"
+   }
   },
   {
    "id": "the-age-of-story-and-experience",
@@ -3327,7 +3751,12 @@
     "growing-up-stages",
     "story",
     "experience"
-   ]
+   ],
+   "rel": {
+    "growing-up-stages": "echo",
+    "story": "leads",
+    "experience": "echo"
+   }
   },
   {
    "id": "chapters-draft",
@@ -3342,7 +3771,15 @@
     "experience",
     "experiments",
     "innovation"
-   ]
+   ],
+   "rel": {
+    "sources": "echo",
+    "media": "echo",
+    "story": "echo",
+    "experience": "echo",
+    "experiments": "echo",
+    "innovation": "echo"
+   }
   },
   {
    "id": "we-make-the-entities",
@@ -3352,7 +3789,10 @@
    "text": "We make the entities. The entities, in turn, change us. (Saron Paz)",
    "links": [
     "entities-relations-making"
-   ]
+   ],
+   "rel": {
+    "entities-relations-making": "example"
+   }
   },
   {
    "id": "entities-relations-making",
@@ -3365,7 +3805,13 @@
     "humanrecentered",
     "designtinkering",
     "the-third-space"
-   ]
+   ],
+   "rel": {
+    "alter": "echo",
+    "humanrecentered": "echo",
+    "designtinkering": "echo",
+    "the-third-space": "leads"
+   }
   },
   {
    "id": "research-components",
@@ -3377,7 +3823,12 @@
     "the-in-between",
     "martin-buber-i-and-thou",
     "maker-movement"
-   ]
+   ],
+   "rel": {
+    "the-in-between": "echo",
+    "martin-buber-i-and-thou": "draws-on",
+    "maker-movement": "echo"
+   }
   },
   {
    "id": "entities-and-creative-engagers",
@@ -3388,7 +3839,11 @@
    "links": [
     "creativeengagers",
     "creative-engagement"
-   ]
+   ],
+   "rel": {
+    "creativeengagers": "echo",
+    "creative-engagement": "echo"
+   }
   },
   {
    "id": "core-ideas",
@@ -3408,7 +3863,13 @@
     "experience",
     "consciousness",
     "data-and-consciousness"
-   ]
+   ],
+   "rel": {
+    "antonio-damasio": "draws-on",
+    "experience": "echo",
+    "consciousness": "echo",
+    "data-and-consciousness": "echo"
+   }
   },
   {
    "id": "the-space-between",
@@ -3423,7 +3884,15 @@
     "dealing-with-the-in-between",
     "the-encounter-itself",
     "the-third-space"
-   ]
+   ],
+   "rel": {
+    "martin-buber-i-and-thou": "draws-on",
+    "winnicott-playing-and-reality": "draws-on",
+    "the-in-between": "echo",
+    "dealing-with-the-in-between": "echo",
+    "the-encounter-itself": "echo",
+    "the-third-space": "leads"
+   }
   },
   {
    "id": "a-new-kind-of-flow",
@@ -3434,7 +3903,11 @@
    "links": [
     "csikszentmihalyi-optimal-experience",
     "creative"
-   ]
+   ],
+   "rel": {
+    "csikszentmihalyi-optimal-experience": "draws-on",
+    "creative": "echo"
+   }
   },
   {
    "id": "temporary-autonomous-zone",
@@ -3445,7 +3918,11 @@
    "links": [
     "hakim-bey-t-a-z",
     "research-sites"
-   ]
+   ],
+   "rel": {
+    "hakim-bey-t-a-z": "draws-on",
+    "research-sites": "echo"
+   }
   },
   {
    "id": "play-as-a-way-of-knowing",
@@ -3457,7 +3934,12 @@
     "winnicott-playing-and-reality",
     "resnick-lifelong-kindergarten",
     "play-game"
-   ]
+   ],
+   "rel": {
+    "winnicott-playing-and-reality": "draws-on",
+    "resnick-lifelong-kindergarten": "draws-on",
+    "play-game": "echo"
+   }
   },
   {
    "id": "the-phd-as-collaboration",
@@ -3469,7 +3951,12 @@
     "w-oneliner",
     "human-and-machine",
     "the-mirror"
-   ]
+   ],
+   "rel": {
+    "w-oneliner": "shown-in",
+    "human-and-machine": "echo",
+    "the-mirror": "echo"
+   }
   },
   {
    "id": "research-sites",
@@ -3479,7 +3966,10 @@
    "text": "Workshops and interactive installations are the main research method and the source of data. Each is a temporary autonomous zone in which people build entities, create and play with them. First come workshops for adults in design and maker learning settings; the installations widen the research to more spaces, including the world of work, where play enters the development process.",
    "links": [
     "temporary-autonomous-zone"
-   ]
+   ],
+   "rel": {
+    "temporary-autonomous-zone": "echo"
+   }
   },
   {
    "id": "building-workshops",
@@ -3490,7 +3980,11 @@
    "links": [
     "entity-building-workshop",
     "makers"
-   ]
+   ],
+   "rel": {
+    "entity-building-workshop": "shown-in",
+    "makers": "echo"
+   }
   },
   {
    "id": "interactive-installations",
@@ -3501,7 +3995,11 @@
    "links": [
     "public-sphere",
     "experience"
-   ]
+   ],
+   "rel": {
+    "public-sphere": "echo",
+    "experience": "echo"
+   }
   },
   {
    "id": "research-tool",
@@ -3513,7 +4011,12 @@
     "elisa-giaccardi-things-as-co-ethnographers",
     "qualifiedself",
     "from-quantified-to-qualified"
-   ]
+   ],
+   "rel": {
+    "elisa-giaccardi-things-as-co-ethnographers": "draws-on",
+    "qualifiedself": "echo",
+    "from-quantified-to-qualified": "echo"
+   }
   },
   {
    "id": "layer-traces",
@@ -3522,8 +4025,13 @@
    "parent": "research-tool",
    "text": "Touch, closeness, duration, hesitation, return. Changes in language: from \"the device did\" to \"it knows\". Gathered by sensors and the entity's action log.",
    "links": [
-    "senses-and-sensors"
-   ]
+    "senses-and-sensors",
+    "research-tool"
+   ],
+   "rel": {
+    "senses-and-sensors": "echo",
+    "research-tool": "part-of"
+   }
   },
   {
    "id": "layer-feeling",
@@ -3534,8 +4042,15 @@
    "links": [
     "claire-petitmengin-micro-phenomenology",
     "phenomenology",
-    "a-new-kind-of-flow"
-   ]
+    "a-new-kind-of-flow",
+    "research-tool"
+   ],
+   "rel": {
+    "claire-petitmengin-micro-phenomenology": "draws-on",
+    "phenomenology": "draws-on",
+    "a-new-kind-of-flow": "echo",
+    "research-tool": "part-of"
+   }
   },
   {
    "id": "layer-meaning",
@@ -3544,8 +4059,13 @@
    "parent": "research-tool",
    "text": "What it means to the person. A shared interpretation by the person and the entity at the end of each meeting.",
    "links": [
-    "observation-and-interpretation"
-   ]
+    "observation-and-interpretation",
+    "research-tool"
+   ],
+   "rel": {
+    "observation-and-interpretation": "echo",
+    "research-tool": "part-of"
+   }
   },
   {
    "id": "analysis-and-output",
@@ -3556,7 +4076,11 @@
    "links": [
     "david-williamson-shaffer-quantitative-ethnography",
     "qualifiedself"
-   ]
+   ],
+   "rel": {
+    "david-williamson-shaffer-quantitative-ethnography": "draws-on",
+    "qualifiedself": "echo"
+   }
   },
   {
    "id": "the-mirror",
@@ -3568,8 +4092,16 @@
     "desjardins-and-ball-first-person-research",
     "self-awareness",
     "alter-ego",
-    "x-the-mirror"
-   ]
+    "x-the-mirror",
+    "research-tool"
+   ],
+   "rel": {
+    "desjardins-and-ball-first-person-research": "draws-on",
+    "self-awareness": "echo",
+    "alter-ego": "echo",
+    "x-the-mirror": "leads",
+    "research-tool": "part-of"
+   }
   },
   {
    "id": "entities",
@@ -3581,7 +4113,12 @@
     "the-space-between",
     "humanrecentered",
     "everyone-a-ceo"
-   ]
+   ],
+   "rel": {
+    "the-space-between": "echo",
+    "humanrecentered": "echo",
+    "everyone-a-ceo": "echo"
+   }
   },
   {
    "id": "computer-to-entity",
@@ -3592,7 +4129,10 @@
    "links": [
     "human-and-machine"
    ],
-   "draft": true
+   "draft": true,
+   "rel": {
+    "human-and-machine": "echo"
+   }
   },
   {
    "id": "entities-not-tools",
@@ -3601,9 +4141,14 @@
    "parent": "entities",
    "text": "A tool is used; an entity is met. Once a system senses, remembers, answers and changes over time, people stop using it and start relating to it. Hebrew has no neutral gender, so a speaker gives a system a gender without noticing: the language already treats it as someone.",
    "links": [
-    "w-doppelganger"
+    "w-doppelganger",
+    "computer-to-entity"
    ],
-   "draft": true
+   "draft": true,
+   "rel": {
+    "w-doppelganger": "shown-in",
+    "computer-to-entity": "opposite"
+   }
   },
   {
    "id": "variables-of-an-entity",
@@ -3614,7 +4159,10 @@
    "links": [
     "animatronics"
    ],
-   "draft": true
+   "draft": true,
+   "rel": {
+    "animatronics": "echo"
+   }
   },
   {
    "id": "the-relationship-is-the-unit",
@@ -3625,7 +4173,11 @@
    "links": [
     "martin-buber-i-and-thou",
     "the-space-between"
-   ]
+   ],
+   "rel": {
+    "martin-buber-i-and-thou": "draws-on",
+    "the-space-between": "echo"
+   }
   },
   {
    "id": "inspire-build-tweak-invent",
@@ -3636,7 +4188,11 @@
    "links": [
     "tinkering",
     "makers"
-   ]
+   ],
+   "rel": {
+    "tinkering": "echo",
+    "makers": "echo"
+   }
   },
   {
    "id": "for-me-with-me-by-me",
@@ -3648,7 +4204,12 @@
     "active",
     "passive",
     "creative"
-   ]
+   ],
+   "rel": {
+    "active": "echo",
+    "passive": "echo",
+    "creative": "echo"
+   }
   },
   {
    "id": "three-tendencies",
@@ -3659,7 +4220,10 @@
    "links": [
     "open-questions"
    ],
-   "status": "in progress"
+   "status": "in progress",
+   "rel": {
+    "open-questions": "echo"
+   }
   },
   {
    "id": "creative-engagement",
@@ -3670,7 +4234,11 @@
    "links": [
     "people-from-different-disciplines",
     "play-game"
-   ]
+   ],
+   "rel": {
+    "people-from-different-disciplines": "echo",
+    "play-game": "echo"
+   }
   },
   {
    "id": "entity-mediated-engagement",
@@ -3682,7 +4250,12 @@
     "work-environment",
     "advertisement",
     "entities"
-   ]
+   ],
+   "rel": {
+    "work-environment": "echo",
+    "advertisement": "echo",
+    "entities": "echo"
+   }
   },
   {
    "id": "measuring-relationships",
@@ -3694,7 +4267,12 @@
     "liad-mudrik-the-twins-disaster-memory",
     "from-quantified-to-qualified",
     "analysis-and-output"
-   ]
+   ],
+   "rel": {
+    "liad-mudrik-the-twins-disaster-memory": "draws-on",
+    "from-quantified-to-qualified": "echo",
+    "analysis-and-output": "leads"
+   }
   },
   {
    "id": "alter",
@@ -3706,7 +4284,12 @@
     "experience-story",
     "experiments",
     "alternative"
-   ]
+   ],
+   "rel": {
+    "experience-story": "echo",
+    "experiments": "echo",
+    "alternative": "echo"
+   }
   },
   {
    "id": "open-questions",
@@ -3716,7 +4299,10 @@
    "text": "The questions are shown openly as part of the site: research in process, not finished products.",
    "links": [
     "q-third-space"
-   ]
+   ],
+   "rel": {
+    "q-third-space": "asked-by"
+   }
   },
   {
    "id": "q-new-employee",
@@ -3727,7 +4313,11 @@
    "links": [
     "work-environment",
     "entity-mediated-engagement"
-   ]
+   ],
+   "rel": {
+    "work-environment": "asks",
+    "entity-mediated-engagement": "asks"
+   }
   },
   {
    "id": "q-three-tendencies",
@@ -3738,7 +4328,10 @@
     "three-tendencies"
    ],
    "text": "The research proposes three tendencies of makers: Globe Explorers, Garage Inventors, Mad Scientists. Will they hold up against what the workshops show?",
-   "draft": true
+   "draft": true,
+   "rel": {
+    "three-tendencies": "asks"
+   }
   },
   {
    "id": "q-one-project",
@@ -3748,7 +4341,10 @@
    "text": "Are the entities argument and the research on Creative Engagers one project?",
    "links": [
     "entities-and-creative-engagers"
-   ]
+   ],
+   "rel": {
+    "entities-and-creative-engagers": "asks"
+   }
   },
   {
    "id": "q-name-of-the-method",
@@ -3758,7 +4354,10 @@
    "text": "The name is still open. \"Creative Engagement\" is close to marketing language.",
    "links": [
     "creative-engagement"
-   ]
+   ],
+   "rel": {
+    "creative-engagement": "asks"
+   }
   },
   {
    "id": "q-when-entity",
@@ -3768,7 +4367,10 @@
    "text": "When does an artificial object become an Entity, and potentially an Other?",
    "links": [
     "entities"
-   ]
+   ],
+   "rel": {
+    "entities": "asks"
+   }
   },
   {
    "id": "w-point-of-view",
@@ -3783,7 +4385,10 @@
    "year": "2018",
    "place": "San Fransisco Arts Comission",
    "url": "https://saronpaz.com/portfolio/pointofview/",
-   "img": "https://saronpaz.com/images/pointofview/thumb.webp"
+   "img": "https://saronpaz.com/images/pointofview/thumb.webp",
+   "rel": {
+    "public-sphere": "example"
+   }
   },
   {
    "id": "w-simonsays",
@@ -3799,7 +4404,11 @@
    "year": "2017",
    "place": "Intel",
    "url": "https://saronpaz.com/portfolio/simonsays/",
-   "img": "https://saronpaz.com/images/simonsays/thumb.webp"
+   "img": "https://saronpaz.com/images/simonsays/thumb.webp",
+   "rel": {
+    "public-sphere": "example",
+    "play-game": "example"
+   }
   },
   {
    "id": "w-hexagonshifters",
@@ -3810,7 +4419,10 @@
    "links": [
     "public-sphere"
    ],
-   "by": "Saron Paz"
+   "by": "Saron Paz",
+   "rel": {
+    "public-sphere": "example"
+   }
   },
   {
    "id": "w-mirrormirror",
@@ -3826,7 +4438,11 @@
    "year": "2016",
    "place": "Hansen House, Jerusalem",
    "url": "https://saronpaz.com/portfolio/mirrormirror/",
-   "img": "https://saronpaz.com/images/mirrormirror/thumb.webp"
+   "img": "https://saronpaz.com/images/mirrormirror/thumb.webp",
+   "rel": {
+    "public-sphere": "example",
+    "the-mirror": "example"
+   }
   },
   {
    "id": "w-mondaymakers",
@@ -3842,7 +4458,12 @@
    "by": "Saron Paz",
    "year": "2024–2026",
    "place": "monday.com",
-   "url": "https://saronpaz.com/portfolio/mondaymakers/"
+   "url": "https://saronpaz.com/portfolio/mondaymakers/",
+   "rel": {
+    "work-environment": "example",
+    "inspire-build-tweak-invent": "example",
+    "live-lab": "example"
+   }
   },
   {
    "id": "entity-building-workshop",
@@ -3853,7 +4474,10 @@
    "links": [
     "building-workshops"
    ],
-   "by": "Saron Paz"
+   "by": "Saron Paz",
+   "rel": {
+    "building-workshops": "example"
+   }
   },
   {
    "id": "w-zumu-artists-lab",
@@ -3864,7 +4488,10 @@
    "links": [
     "research-sites"
    ],
-   "by": "Saron Paz"
+   "by": "Saron Paz",
+   "rel": {
+    "research-sites": "example"
+   }
   },
   {
    "id": "w-abuja-accra-innovation-centres",
@@ -3876,7 +4503,11 @@
     "maker-movement",
     "education"
    ],
-   "by": "Saron Paz"
+   "by": "Saron Paz",
+   "rel": {
+    "maker-movement": "example",
+    "education": "example"
+   }
   },
   {
    "id": "antonio-damasio",
@@ -3887,7 +4518,10 @@
    "links": [
     "experience-and-consciousness"
    ],
-   "url": "https://en.wikipedia.org/wiki/Antonio_Damasio"
+   "url": "https://en.wikipedia.org/wiki/Antonio_Damasio",
+   "rel": {
+    "experience-and-consciousness": "feeds"
+   }
   },
   {
    "id": "martin-buber-i-and-thou",
@@ -3898,7 +4532,10 @@
    "links": [
     "the-space-between"
    ],
-   "url": "https://en.wikipedia.org/wiki/I_and_Thou"
+   "url": "https://en.wikipedia.org/wiki/I_and_Thou",
+   "rel": {
+    "the-space-between": "feeds"
+   }
   },
   {
    "id": "emmanuel-levinas",
@@ -3909,7 +4546,10 @@
     "entities"
    ],
    "text": "Philosopher of the face-to-face encounter: the face of the Other calls us to responsibility.",
-   "url": "https://en.wikipedia.org/wiki/Emmanuel_Levinas"
+   "url": "https://en.wikipedia.org/wiki/Emmanuel_Levinas",
+   "rel": {
+    "entities": "feeds"
+   }
   },
   {
    "id": "resnick-lifelong-kindergarten",
@@ -3921,7 +4561,11 @@
     "play-as-a-way-of-knowing",
     "seymour-papert-constructionism"
    ],
-   "url": "https://mitpress.mit.edu/9780262536134/lifelong-kindergarten/"
+   "url": "https://mitpress.mit.edu/9780262536134/lifelong-kindergarten/",
+   "rel": {
+    "play-as-a-way-of-knowing": "feeds",
+    "seymour-papert-constructionism": "echo"
+   }
   },
   {
    "id": "seymour-papert-constructionism",
@@ -3932,7 +4576,10 @@
    "links": [
     "designtinkering"
    ],
-   "url": "https://en.wikipedia.org/wiki/Constructionism_(learning_theory)"
+   "url": "https://en.wikipedia.org/wiki/Constructionism_(learning_theory)",
+   "rel": {
+    "designtinkering": "feeds"
+   }
   },
   {
    "id": "lucy-suchman-human-machine-reconfigurations",
@@ -3943,7 +4590,11 @@
    "links": [
     "human-and-machine",
     "the-relationship-is-the-unit"
-   ]
+   ],
+   "rel": {
+    "human-and-machine": "feeds",
+    "the-relationship-is-the-unit": "feeds"
+   }
   },
   {
    "id": "sherry-turkle-the-second-self",
@@ -3954,7 +4605,10 @@
    "links": [
     "the-mirror"
    ],
-   "url": "https://en.wikipedia.org/wiki/Sherry_Turkle"
+   "url": "https://en.wikipedia.org/wiki/Sherry_Turkle",
+   "rel": {
+    "the-mirror": "feeds"
+   }
   },
   {
    "id": "more-than-human-design",
@@ -3965,7 +4619,11 @@
    "links": [
     "humanrecentered",
     "research-components"
-   ]
+   ],
+   "rel": {
+    "humanrecentered": "feeds",
+    "research-components": "feeds"
+   }
   },
   {
    "id": "elisa-giaccardi-things-as-co-ethnographers",
@@ -3975,7 +4633,10 @@
    "links": [
     "research-tool"
    ],
-   "text": "Elisa Giaccardi and others: things fitted with sensors and cameras give researchers a view of everyday life from the object's side."
+   "text": "Elisa Giaccardi and others: things fitted with sensors and cameras give researchers a view of everyday life from the object's side.",
+   "rel": {
+    "research-tool": "feeds"
+   }
   },
   {
    "id": "claire-petitmengin-micro-phenomenology",
@@ -3985,7 +4646,10 @@
    "links": [
     "layer-feeling"
    ],
-   "text": "An interview method that helps a person describe a lived moment in fine detail, before it turns into opinion."
+   "text": "An interview method that helps a person describe a lived moment in fine detail, before it turns into opinion.",
+   "rel": {
+    "layer-feeling": "feeds"
+   }
   },
   {
    "id": "david-williamson-shaffer-quantitative-ethnography",
@@ -3995,7 +4659,10 @@
    "links": [
     "analysis-and-output"
    ],
-   "text": "A method that joins close reading of what people say and do with statistics, including Epistemic Network Analysis."
+   "text": "A method that joins close reading of what people say and do with statistics, including Epistemic Network Analysis.",
+   "rel": {
+    "analysis-and-output": "feeds"
+   }
   },
   {
    "id": "desjardins-and-ball-first-person-research",
@@ -4005,7 +4672,10 @@
    "links": [
     "the-mirror"
    ],
-   "text": "Audrey Desjardins and Aubree Ball on first-person research in design: the designer studies their own lived experience."
+   "text": "Audrey Desjardins and Aubree Ball on first-person research in design: the designer studies their own lived experience.",
+   "rel": {
+    "the-mirror": "feeds"
+   }
   },
   {
    "id": "richard-sennett-the-craftsman",
@@ -4017,7 +4687,11 @@
     "embodied-knowledge"
    ],
    "text": "Richard Sennett, 2008. The craftsman's skill and thinking grow through the hand and through repetition.",
-   "url": "https://en.wikipedia.org/wiki/The_Craftsman"
+   "url": "https://en.wikipedia.org/wiki/The_Craftsman",
+   "rel": {
+    "makers": "feeds",
+    "embodied-knowledge": "echo"
+   }
   },
   {
    "id": "tim-ingold-making",
@@ -4029,7 +4703,11 @@
     "anthropology-of-objects"
    ],
    "text": "Tim Ingold, 2013. Making as a correspondence between maker and material, not a plan imposed on matter.",
-   "url": "https://en.wikipedia.org/wiki/Tim_Ingold"
+   "url": "https://en.wikipedia.org/wiki/Tim_Ingold",
+   "rel": {
+    "makers": "feeds",
+    "anthropology-of-objects": "echo"
+   }
   },
   {
    "id": "donald-schon-the-reflective-practitioner",
@@ -4040,7 +4718,10 @@
     "the-mirror"
    ],
    "text": "Donald Schön, 1983. Professionals think in action, reflecting while they work.",
-   "url": "https://en.wikipedia.org/wiki/The_Reflective_Practitioner"
+   "url": "https://en.wikipedia.org/wiki/The_Reflective_Practitioner",
+   "rel": {
+    "the-mirror": "feeds"
+   }
   },
   {
    "id": "data-physicalization",
@@ -4051,7 +4732,10 @@
    "links": [
     "analysis-and-output"
    ],
-   "url": "https://dataphys.org/"
+   "url": "https://dataphys.org/",
+   "rel": {
+    "analysis-and-output": "feeds"
+   }
   },
   {
    "id": "johan-huizinga-homo-ludens",
@@ -4063,7 +4747,11 @@
     "play-as-a-way-of-knowing",
     "play-game"
    ],
-   "url": "https://en.wikipedia.org/wiki/Homo_Ludens"
+   "url": "https://en.wikipedia.org/wiki/Homo_Ludens",
+   "rel": {
+    "play-as-a-way-of-knowing": "feeds",
+    "play-game": "feeds"
+   }
   },
   {
    "id": "roger-caillois-man-play-and-games",
@@ -4075,7 +4763,11 @@
     "play-as-a-way-of-knowing",
     "games"
    ],
-   "url": "https://en.wikipedia.org/wiki/Man,_Play_and_Games"
+   "url": "https://en.wikipedia.org/wiki/Man,_Play_and_Games",
+   "rel": {
+    "play-as-a-way-of-knowing": "feeds",
+    "games": "feeds"
+   }
   },
   {
    "id": "w-actionlaser",
@@ -4093,7 +4785,13 @@
     "museums",
     "maker-movement",
     "makers"
-   ]
+   ],
+   "rel": {
+    "human-and-machine": "example",
+    "museums": "example",
+    "maker-movement": "example",
+    "makers": "example"
+   }
   },
   {
    "id": "w-actionpainter",
@@ -4111,7 +4809,13 @@
     "creative",
     "visual",
     "physi-digi"
-   ]
+   ],
+   "rel": {
+    "human-and-machine": "example",
+    "creative": "example",
+    "visual": "example",
+    "physi-digi": "example"
+   }
   },
   {
    "id": "w-artists-of-the-world-unite",
@@ -4128,7 +4832,12 @@
     "museums",
     "retail",
     "economics"
-   ]
+   ],
+   "rel": {
+    "museums": "example",
+    "retail": "example",
+    "economics": "example"
+   }
   },
   {
    "id": "w-bitween",
@@ -4145,7 +4854,12 @@
     "play-game",
     "games",
     "physi-digi"
-   ]
+   ],
+   "rel": {
+    "play-game": "example",
+    "games": "example",
+    "physi-digi": "example"
+   }
   },
   {
    "id": "w-boombox",
@@ -4162,7 +4876,12 @@
     "music",
     "people-from-different-disciplines",
     "discussion-and-hands-on-experience"
-   ]
+   ],
+   "rel": {
+    "music": "example",
+    "people-from-different-disciplines": "example",
+    "discussion-and-hands-on-experience": "example"
+   }
   },
   {
    "id": "w-boomshack",
@@ -4180,7 +4899,13 @@
     "music",
     "physical-and-digital",
     "people-from-different-disciplines"
-   ]
+   ],
+   "rel": {
+    "public-sphere": "example",
+    "music": "example",
+    "physical-and-digital": "example",
+    "people-from-different-disciplines": "example"
+   }
   },
   {
    "id": "w-brainmatters",
@@ -4195,7 +4920,10 @@
    "img": "https://saronpaz.com/images/brainmatters-2/thumb.webp",
    "links": [
     "human-and-machine"
-   ]
+   ],
+   "rel": {
+    "human-and-machine": "example"
+   }
   },
   {
    "id": "w-causeandeffect",
@@ -4213,7 +4941,13 @@
     "maker-movement",
     "makers",
     "physical-and-digital"
-   ]
+   ],
+   "rel": {
+    "human-and-machine": "example",
+    "maker-movement": "example",
+    "makers": "example",
+    "physical-and-digital": "example"
+   }
   },
   {
    "id": "w-characterflow",
@@ -4231,7 +4965,13 @@
     "human-and-machine",
     "creative",
     "visual"
-   ]
+   ],
+   "rel": {
+    "public-sphere": "example",
+    "human-and-machine": "example",
+    "creative": "example",
+    "visual": "example"
+   }
   },
   {
    "id": "w-commonsense",
@@ -4248,7 +4988,12 @@
     "people-from-different-disciplines",
     "discussion-and-hands-on-experience",
     "physi-digi"
-   ]
+   ],
+   "rel": {
+    "people-from-different-disciplines": "example",
+    "discussion-and-hands-on-experience": "example",
+    "physi-digi": "example"
+   }
   },
   {
    "id": "w-deusexmachina",
@@ -4265,7 +5010,12 @@
     "human-and-machine",
     "retail",
     "economics"
-   ]
+   ],
+   "rel": {
+    "human-and-machine": "example",
+    "retail": "example",
+    "economics": "example"
+   }
   },
   {
    "id": "w-dotdotdot",
@@ -4281,7 +5031,13 @@
     "creative",
     "visual",
     "people-from-different-disciplines"
-   ]
+   ],
+   "rel": {
+    "physical-and-digital": "example",
+    "creative": "example",
+    "visual": "example",
+    "people-from-different-disciplines": "example"
+   }
   },
   {
    "id": "w-dutyfree",
@@ -4298,7 +5054,12 @@
     "people-from-different-disciplines",
     "discussion-and-hands-on-experience",
     "physi-digi"
-   ]
+   ],
+   "rel": {
+    "people-from-different-disciplines": "example",
+    "discussion-and-hands-on-experience": "example",
+    "physi-digi": "example"
+   }
   },
   {
    "id": "w-eyecandy",
@@ -4314,7 +5075,13 @@
     "human-and-machine",
     "physical-and-digital",
     "play-game"
-   ]
+   ],
+   "rel": {
+    "public-sphere": "example",
+    "human-and-machine": "example",
+    "physical-and-digital": "example",
+    "play-game": "example"
+   }
   },
   {
    "id": "w-grandgesture",
@@ -4331,7 +5098,12 @@
     "human-and-machine",
     "physical-and-digital",
     "senses-and-sensors"
-   ]
+   ],
+   "rel": {
+    "human-and-machine": "example",
+    "physical-and-digital": "example",
+    "senses-and-sensors": "example"
+   }
   },
   {
    "id": "w-haphazard",
@@ -4345,7 +5117,10 @@
    "img": "https://saronpaz.com/images/haphazard/thumb.webp",
    "links": [
     "physical-and-digital"
-   ]
+   ],
+   "rel": {
+    "physical-and-digital": "example"
+   }
   },
   {
    "id": "w-jerusalem-mini-maker-faire",
@@ -4363,7 +5138,13 @@
     "human-and-machine",
     "museums",
     "maker-movement"
-   ]
+   ],
+   "rel": {
+    "music": "example",
+    "human-and-machine": "example",
+    "museums": "example",
+    "maker-movement": "example"
+   }
   },
   {
    "id": "w-keynote",
@@ -4377,7 +5158,10 @@
    "img": "https://saronpaz.com/images/keynote/thumb.webp",
    "links": [
     "work-environment"
-   ]
+   ],
+   "rel": {
+    "work-environment": "example"
+   }
   },
   {
    "id": "w-leapoffaith",
@@ -4393,7 +5177,11 @@
    "links": [
     "human-and-machine",
     "the-itch"
-   ]
+   ],
+   "rel": {
+    "human-and-machine": "example",
+    "the-itch": "example"
+   }
   },
   {
    "id": "w-lineofsight",
@@ -4407,7 +5195,11 @@
    "links": [
     "physical-and-digital",
     "physi-digi"
-   ]
+   ],
+   "rel": {
+    "physical-and-digital": "example",
+    "physi-digi": "example"
+   }
   },
   {
    "id": "w-makelab-global-network",
@@ -4425,7 +5217,13 @@
     "games",
     "human-and-machine",
     "maker-movement"
-   ]
+   ],
+   "rel": {
+    "play-game": "example",
+    "games": "example",
+    "human-and-machine": "example",
+    "maker-movement": "example"
+   }
   },
   {
    "id": "w-makeree",
@@ -4443,7 +5241,13 @@
     "maker-movement",
     "makers",
     "physical-and-digital"
-   ]
+   ],
+   "rel": {
+    "human-and-machine": "example",
+    "maker-movement": "example",
+    "makers": "example",
+    "physical-and-digital": "example"
+   }
   },
   {
    "id": "w-massmess",
@@ -4459,7 +5263,11 @@
    "links": [
     "retail",
     "economics"
-   ]
+   ],
+   "rel": {
+    "retail": "example",
+    "economics": "example"
+   }
   },
   {
    "id": "w-mischief",
@@ -4475,7 +5283,12 @@
     "physical-and-digital",
     "play-game",
     "growing-up-stages"
-   ]
+   ],
+   "rel": {
+    "physical-and-digital": "example",
+    "play-game": "example",
+    "growing-up-stages": "example"
+   }
   },
   {
    "id": "w-misuse",
@@ -4502,7 +5315,11 @@
    "links": [
     "play-game",
     "games"
-   ]
+   ],
+   "rel": {
+    "play-game": "example",
+    "games": "example"
+   }
   },
   {
    "id": "w-musraramix",
@@ -4518,7 +5335,11 @@
    "links": [
     "physi-digi",
     "senses-and-sensors"
-   ]
+   ],
+   "rel": {
+    "physi-digi": "example",
+    "senses-and-sensors": "example"
+   }
   },
   {
    "id": "w-priceless",
@@ -4533,7 +5354,11 @@
    "links": [
     "retail",
     "economics"
-   ]
+   ],
+   "rel": {
+    "retail": "example",
+    "economics": "example"
+   }
   },
   {
    "id": "w-saysomething",
@@ -4550,7 +5375,13 @@
     "games",
     "work-environment",
     "physi-digi"
-   ]
+   ],
+   "rel": {
+    "play-game": "example",
+    "games": "example",
+    "work-environment": "example",
+    "physi-digi": "example"
+   }
   },
   {
    "id": "w-sideeffect",
@@ -4565,7 +5396,11 @@
    "links": [
     "human-and-machine",
     "physical-and-digital"
-   ]
+   ],
+   "rel": {
+    "human-and-machine": "example",
+    "physical-and-digital": "example"
+   }
   },
   {
    "id": "w-sitespecific",
@@ -4582,7 +5417,12 @@
     "public-sphere",
     "physical-and-digital",
     "physi-digi"
-   ]
+   ],
+   "rel": {
+    "public-sphere": "example",
+    "physical-and-digital": "example",
+    "physi-digi": "example"
+   }
   },
   {
    "id": "w-spacedout",
@@ -4599,7 +5439,12 @@
     "play-game",
     "games",
     "physical-and-digital"
-   ]
+   ],
+   "rel": {
+    "play-game": "example",
+    "games": "example",
+    "physical-and-digital": "example"
+   }
   },
   {
    "id": "w-showtell",
@@ -4615,7 +5460,11 @@
    "links": [
     "human-and-machine",
     "physi-digi"
-   ]
+   ],
+   "rel": {
+    "human-and-machine": "example",
+    "physi-digi": "example"
+   }
   },
   {
    "id": "w-sunscreen",
@@ -4632,7 +5481,13 @@
     "maker-movement",
     "makers",
     "physical-and-digital"
-   ]
+   ],
+   "rel": {
+    "public-sphere": "example",
+    "maker-movement": "example",
+    "makers": "example",
+    "physical-and-digital": "example"
+   }
   },
   {
    "id": "w-takeaway",
@@ -4648,7 +5503,12 @@
     "human-and-machine",
     "memorabilia",
     "tourism"
-   ]
+   ],
+   "rel": {
+    "human-and-machine": "example",
+    "memorabilia": "example",
+    "tourism": "example"
+   }
   },
   {
    "id": "w-thinktank",
@@ -4663,7 +5523,10 @@
    "img": "https://saronpaz.com/images/thinktank/thumb.webp",
    "links": [
     "human-and-machine"
-   ]
+   ],
+   "rel": {
+    "human-and-machine": "example"
+   }
   },
   {
    "id": "w-tiptone",
@@ -4678,7 +5541,10 @@
    "img": "https://saronpaz.com/images/tiptone/thumb.webp",
    "links": [
     "music"
-   ]
+   ],
+   "rel": {
+    "music": "example"
+   }
   },
   {
    "id": "w-two-works-one-thought",
@@ -4692,7 +5558,10 @@
    "place": "Facebook",
    "links": [
     "posts"
-   ]
+   ],
+   "rel": {
+    "posts": "example"
+   }
   },
   {
    "id": "w-userfriendly",
@@ -4707,7 +5576,10 @@
    "img": "https://saronpaz.com/images/userfriendly/thumb.webp",
    "links": [
     "human-and-machine"
-   ]
+   ],
+   "rel": {
+    "human-and-machine": "example"
+   }
   },
   {
    "id": "posts",
@@ -4718,7 +5590,11 @@
    "links": [
     "notes",
     "w-two-works-one-thought"
-   ]
+   ],
+   "rel": {
+    "notes": "echo",
+    "w-two-works-one-thought": "shown-in"
+   }
   },
   {
    "id": "psychological-safety",
@@ -4765,7 +5641,14 @@
     "innovation",
     "psychological-safety",
     "experiments"
-   ]
+   ],
+   "rel": {
+    "w-mondaymakers": "shown-in",
+    "work-environment": "echo",
+    "innovation": "echo",
+    "psychological-safety": "draws-on",
+    "experiments": "echo"
+   }
   },
   {
    "id": "failure-is-the-model",
@@ -4779,7 +5662,13 @@
     "psychological-safety",
     "innovation",
     "creating-a-valid-scientific-experiment"
-   ]
+   ],
+   "rel": {
+    "live-lab": "leads",
+    "psychological-safety": "draws-on",
+    "innovation": "echo",
+    "creating-a-valid-scientific-experiment": "draws-on"
+   }
   },
   {
    "id": "change-the-variable",
@@ -4794,7 +5683,14 @@
     "w-mondaymakers",
     "multipotentialites",
     "tinkering"
-   ]
+   ],
+   "rel": {
+    "experiments": "leads",
+    "order-and-chaos": "opposite",
+    "w-mondaymakers": "shown-in",
+    "multipotentialites": "echo",
+    "tinkering": "echo"
+   }
   },
   {
    "id": "senses-as-advantage",
@@ -4808,8 +5704,17 @@
     "moravec-paradox",
     "embodied-knowledge",
     "mind-body-mind",
-    "haptic-feedback"
-   ]
+    "haptic-feedback",
+    "ai"
+   ],
+   "rel": {
+    "senses-and-sensors": "echo",
+    "moravec-paradox": "draws-on",
+    "embodied-knowledge": "draws-on",
+    "mind-body-mind": "echo",
+    "haptic-feedback": "echo",
+    "ai": "opposite"
+   }
   },
   {
    "id": "jack-of-all-trades",
@@ -4823,7 +5728,13 @@
     "people-from-different-disciplines",
     "designtinkering",
     "makers-movement"
-   ]
+   ],
+   "rel": {
+    "multipotentialites": "echo",
+    "people-from-different-disciplines": "echo",
+    "designtinkering": "echo",
+    "makers-movement": "echo"
+   }
   },
   {
    "id": "learning-by-doing",
@@ -4838,7 +5749,14 @@
     "schools",
     "tinkering",
     "seymour-papert-constructionism"
-   ]
+   ],
+   "rel": {
+    "know-how": "echo",
+    "apprentice": "echo",
+    "schools": "echo",
+    "tinkering": "echo",
+    "seymour-papert-constructionism": "draws-on"
+   }
   },
   {
    "id": "projects-build-judgment",
@@ -4852,7 +5770,13 @@
     "play-game",
     "maker-movement",
     "inspire-build-tweak-invent"
-   ]
+   ],
+   "rel": {
+    "peter-principle": "draws-on",
+    "play-game": "echo",
+    "maker-movement": "echo",
+    "inspire-build-tweak-invent": "echo"
+   }
   },
   {
    "id": "physi-digi-liminal",
@@ -4870,7 +5794,17 @@
     "w-spacedout",
     "makers-movement",
     "edges-physical-digital"
-   ]
+   ],
+   "rel": {
+    "physi-digi": "echo",
+    "physical-and-digital": "echo",
+    "liminal-states": "draws-on",
+    "newtons-third-law": "draws-on",
+    "w-actionpainter": "shown-in",
+    "w-spacedout": "shown-in",
+    "makers-movement": "echo",
+    "edges-physical-digital": "leads"
+   }
   },
   {
    "id": "makers-time-to-shine",
@@ -4885,7 +5819,14 @@
     "makers",
     "w-jerusalem-mini-maker-faire",
     "w-makelab-global-network"
-   ]
+   ],
+   "rel": {
+    "makers-movement": "echo",
+    "maker-movement": "echo",
+    "makers": "echo",
+    "w-jerusalem-mini-maker-faire": "shown-in",
+    "w-makelab-global-network": "shown-in"
+   }
   },
   {
    "id": "everyone-a-ceo",
@@ -4901,7 +5842,15 @@
     "peter-principle",
     "w-userfriendly",
     "q-new-employee"
-   ]
+   ],
+   "rel": {
+    "entities": "echo",
+    "entities-not-tools": "echo",
+    "computer-to-entity": "echo",
+    "peter-principle": "draws-on",
+    "w-userfriendly": "shown-in",
+    "q-new-employee": "leads"
+   }
   },
   {
    "id": "robots-as-mirrors",
@@ -4917,7 +5866,15 @@
     "w-backoffice",
     "the-mirror",
     "alter-ego"
-   ]
+   ],
+   "rel": {
+    "humanrecentered": "echo",
+    "w-doppelganger": "shown-in",
+    "animatronics": "echo",
+    "w-backoffice": "shown-in",
+    "the-mirror": "leads",
+    "alter-ego": "echo"
+   }
   },
   {
    "id": "qualified-not-quantified",
@@ -4932,7 +5889,14 @@
     "data-and-consciousness",
     "feedback-loop",
     "work-environment"
-   ]
+   ],
+   "rel": {
+    "qualifiedself": "echo",
+    "measuring-relationships": "leads",
+    "data-and-consciousness": "echo",
+    "feedback-loop": "draws-on",
+    "work-environment": "echo"
+   }
   },
   {
    "id": "devices-tell-stories",
@@ -4947,7 +5911,14 @@
     "wellbeing",
     "story",
     "self-awareness"
-   ]
+   ],
+   "rel": {
+    "iot": "echo",
+    "qualifiedself-2": "echo",
+    "wellbeing": "echo",
+    "story": "echo",
+    "self-awareness": "echo"
+   }
   },
   {
    "id": "undoing-the-notion-of-work",
@@ -4961,7 +5932,13 @@
     "experience",
     "work-environment",
     "w-two-works-one-thought"
-   ]
+   ],
+   "rel": {
+    "private-and-public": "opposite",
+    "experience": "echo",
+    "work-environment": "echo",
+    "w-two-works-one-thought": "shown-in"
+   }
   },
   {
    "id": "the-itch",
@@ -4974,8 +5951,16 @@
     "w-leapoffaith",
     "w-two-works-one-thought",
     "experience",
-    "creative-engagement"
-   ]
+    "creative-engagement",
+    "key-distinction"
+   ],
+   "rel": {
+    "w-leapoffaith": "shown-in",
+    "w-two-works-one-thought": "shown-in",
+    "experience": "from",
+    "creative-engagement": "echo",
+    "key-distinction": "opposite"
+   }
   },
   {
    "id": "stories-are-what-we-keep",
@@ -4992,7 +5977,16 @@
     "w-storystore",
     "w-piece-de-resistance",
     "w-zumu-artists-lab"
-   ]
+   ],
+   "rel": {
+    "story": "echo",
+    "memory": "echo",
+    "past-the-after-story": "echo",
+    "daniel-kahneman-memory-experience": "draws-on",
+    "w-storystore": "shown-in",
+    "w-piece-de-resistance": "shown-in",
+    "w-zumu-artists-lab": "shown-in"
+   }
   },
   {
    "id": "the-encounter-itself",
@@ -5009,7 +6003,16 @@
     "entities",
     "the-relationship-is-the-unit",
     "the-third-space"
-   ]
+   ],
+   "rel": {
+    "the-space-between": "echo",
+    "martin-buber-i-and-thou": "draws-on",
+    "w-intercourse": "shown-in",
+    "w-doppelganger": "shown-in",
+    "entities": "echo",
+    "the-relationship-is-the-unit": "echo",
+    "the-third-space": "leads"
+   }
   },
   {
    "id": "q-innovation-failure",
@@ -5021,7 +6024,10 @@
    "text": "Innovation is 90% failure. Nobody advertises that.",
    "links": [
     "failure-is-the-model"
-   ]
+   ],
+   "rel": {
+    "failure-is-the-model": "example"
+   }
   },
   {
    "id": "q-fired-twice",
@@ -5033,7 +6039,10 @@
    "text": "I've been fired. Twice. Both times for roughly the same reason. I kept making things that weren't in my job description.",
    "links": [
     "change-the-variable"
-   ]
+   ],
+   "rel": {
+    "change-the-variable": "example"
+   }
   },
   {
    "id": "q-fish-snorkel",
@@ -5045,7 +6054,10 @@
    "text": "In the digital realm we can only be consumers... It's like encountering a fish in the water with goggles and a snorkel.",
    "links": [
     "senses-as-advantage"
-   ]
+   ],
+   "rel": {
+    "senses-as-advantage": "example"
+   }
   },
   {
    "id": "p-li-live-lab",
@@ -5060,7 +6072,11 @@
    "links": [
     "live-lab",
     "failure-is-the-model"
-   ]
+   ],
+   "rel": {
+    "live-lab": "example",
+    "failure-is-the-model": "example"
+   }
   },
   {
    "id": "p-li-fired-twice",
@@ -5075,7 +6091,11 @@
    "links": [
     "change-the-variable",
     "w-mondaymakers"
-   ]
+   ],
+   "rel": {
+    "change-the-variable": "example",
+    "w-mondaymakers": "echo"
+   }
   },
   {
    "id": "p-li-kids-ai-1",
@@ -5089,7 +6109,10 @@
    "text": "Senses and the body as the human edge after AI.",
    "links": [
     "senses-as-advantage"
-   ]
+   ],
+   "rel": {
+    "senses-as-advantage": "example"
+   }
   },
   {
    "id": "p-li-kids-ai-2",
@@ -5103,7 +6126,10 @@
    "text": "Many skills, combined, instead of one mastered.",
    "links": [
     "jack-of-all-trades"
-   ]
+   ],
+   "rel": {
+    "jack-of-all-trades": "example"
+   }
   },
   {
    "id": "p-li-kids-ai-3",
@@ -5117,7 +6143,10 @@
    "text": "Self-learning and know-how by doing; mentor and apprentice.",
    "links": [
     "learning-by-doing"
-   ]
+   ],
+   "rel": {
+    "learning-by-doing": "example"
+   }
   },
   {
    "id": "p-li-kids-ai-4",
@@ -5131,7 +6160,10 @@
    "text": "Running projects builds the judgment to lead an AI-augmented crew.",
    "links": [
     "projects-build-judgment"
-   ]
+   ],
+   "rel": {
+    "projects-build-judgment": "example"
+   }
   },
   {
    "id": "p-li-kids-ai-5",
@@ -5146,7 +6178,11 @@
    "links": [
     "physi-digi-liminal",
     "makers-time-to-shine"
-   ]
+   ],
+   "rel": {
+    "physi-digi-liminal": "example",
+    "makers-time-to-shine": "example"
+   }
   },
   {
    "id": "p-li-lifelong-learning",
@@ -5160,7 +6196,10 @@
    "text": "IoT health and wellness devices as storytellers.",
    "links": [
     "devices-tell-stories"
-   ]
+   ],
+   "rel": {
+    "devices-tell-stories": "example"
+   }
   },
   {
    "id": "p-li-human-recentered",
@@ -5175,7 +6214,11 @@
    "links": [
     "robots-as-mirrors",
     "humanrecentered"
-   ]
+   ],
+   "rel": {
+    "robots-as-mirrors": "example",
+    "humanrecentered": "example"
+   }
   },
   {
    "id": "p-li-feedback-loops",
@@ -5190,7 +6233,11 @@
    "links": [
     "qualified-not-quantified",
     "qualifiedself"
-   ]
+   ],
+   "rel": {
+    "qualified-not-quantified": "example",
+    "qualifiedself": "example"
+   }
   },
   {
    "id": "p-li-give-take",
@@ -5204,7 +6251,10 @@
    "text": "PhysiDigi goes both ways: ActionPainter, sliders, SpacedOut.",
    "links": [
     "physi-digi-liminal"
-   ]
+   ],
+   "rel": {
+    "physi-digi-liminal": "example"
+   }
   },
   {
    "id": "p-li-ai-buddy",
@@ -5218,7 +6268,10 @@
    "text": "Everyone becomes a manager of AI agents; the era of entities.",
    "links": [
     "everyone-a-ceo"
-   ]
+   ],
+   "rel": {
+    "everyone-a-ceo": "example"
+   }
   },
   {
    "id": "p-fb-undoing-work",
@@ -5232,7 +6285,10 @@
    "text": "Which of the things I do counts as work.",
    "links": [
     "undoing-the-notion-of-work"
-   ]
+   ],
+   "rel": {
+    "undoing-the-notion-of-work": "example"
+   }
   },
   {
    "id": "p-fb-two-works-1",
@@ -5247,7 +6303,11 @@
    "links": [
     "the-itch",
     "w-two-works-one-thought"
-   ]
+   ],
+   "rel": {
+    "the-itch": "example",
+    "w-two-works-one-thought": "echo"
+   }
   },
   {
    "id": "p-fb-two-works-2",
@@ -5262,7 +6322,11 @@
    "links": [
     "stories-are-what-we-keep",
     "w-two-works-one-thought"
-   ]
+   ],
+   "rel": {
+    "stories-are-what-we-keep": "example",
+    "w-two-works-one-thought": "echo"
+   }
   },
   {
    "id": "p-fb-two-works-3",
@@ -5277,7 +6341,11 @@
    "links": [
     "the-encounter-itself",
     "w-two-works-one-thought"
-   ]
+   ],
+   "rel": {
+    "the-encounter-itself": "example",
+    "w-two-works-one-thought": "echo"
+   }
   },
   {
    "id": "the-third-space",
@@ -5294,7 +6362,14 @@
    ],
    "src": "The Third Space, working document 01, 6 Dec 2026",
    "draft": true,
-   "diagram": "  PHYSICAL                 DIGITAL\n  matter  \\             /  data\n  touch    \\   THIRD   /   memory\n  energy    >  SPACE  <    computation\n  body     /           \\   simulation\n          /             \\\n     action · meaning · mutual dependence"
+   "diagram": "  PHYSICAL                 DIGITAL\n  matter  \\             /  data\n  touch    \\   THIRD   /   memory\n  energy    >  SPACE  <    computation\n  body     /           \\   simulation\n          /             \\\n     action · meaning · mutual dependence",
+   "rel": {
+    "the-space-between": "echo",
+    "the-relationship-is-the-unit": "from",
+    "entities": "echo",
+    "martin-buber-i-and-thou": "draws-on",
+    "emmanuel-levinas": "draws-on"
+   }
   },
   {
    "id": "q-third-space",
@@ -5306,7 +6381,10 @@
     "the-third-space"
    ],
    "src": "The Third Space, working document 01, 6 Dec 2026",
-   "draft": true
+   "draft": true,
+   "rel": {
+    "the-third-space": "asks"
+   }
   },
   {
    "id": "q-new-kind-of-relationship",
@@ -5319,7 +6397,11 @@
     "q-when-entity"
    ],
    "src": "The Third Space, working document 01, 6 Dec 2026",
-   "draft": true
+   "draft": true,
+   "rel": {
+    "the-third-space": "asks",
+    "q-when-entity": "asks"
+   }
   },
   {
    "id": "needs-and-lack",
@@ -5333,7 +6415,12 @@
     "variables-of-an-entity"
    ],
    "src": "The Third Space, working document 01, 6 Dec 2026",
-   "draft": true
+   "draft": true,
+   "rel": {
+    "experience-and-consciousness": "echo",
+    "thomas-nagel-what-is-it-like-to-be-a-bat": "draws-on",
+    "variables-of-an-entity": "echo"
+   }
   },
   {
    "id": "functional-tendencies",
@@ -5347,7 +6434,12 @@
     "entities-not-tools"
    ],
    "src": "The Third Space, working document 01, 6 Dec 2026",
-   "draft": true
+   "draft": true,
+   "rel": {
+    "needs-and-lack": "opposite",
+    "computer-to-entity": "echo",
+    "entities-not-tools": "echo"
+   }
   },
   {
    "id": "who-examines",
@@ -5362,7 +6454,13 @@
     "emmanuel-levinas"
    ],
    "src": "The Third Space, working document 01, 6 Dec 2026",
-   "draft": true
+   "draft": true,
+   "rel": {
+    "the-space-between": "echo",
+    "layer-feeling": "echo",
+    "claire-petitmengin-micro-phenomenology": "draws-on",
+    "emmanuel-levinas": "draws-on"
+   }
   },
   {
    "id": "key-distinction",
@@ -5375,7 +6473,10 @@
    "links": [
     "who-examines"
    ],
-   "src": "The Third Space, working document 01, 6 Dec 2026"
+   "src": "The Third Space, working document 01, 6 Dec 2026",
+   "rel": {
+    "who-examines": "part-of"
+   }
   },
   {
    "id": "thirteen-research-areas",
@@ -5389,7 +6490,12 @@
     "ship-of-theseus"
    ],
    "src": "The Third Space, working document 01, 6 Dec 2026",
-   "draft": true
+   "draft": true,
+   "rel": {
+    "play-as-a-way-of-knowing": "echo",
+    "the-relationship-is-the-unit": "echo",
+    "ship-of-theseus": "draws-on"
+   }
   },
   {
    "id": "third-space-experiments",
@@ -5403,7 +6509,12 @@
     "action-research"
    ],
    "src": "The Third Space, working document 01, 6 Dec 2026",
-   "draft": true
+   "draft": true,
+   "rel": {
+    "building-workshops": "echo",
+    "interactive-installations": "echo",
+    "action-research": "draws-on"
+   }
   },
   {
    "id": "x-first-body",
@@ -5416,7 +6527,11 @@
     "embodied-knowledge"
    ],
    "src": "The Third Space, working document 01, 6 Dec 2026",
-   "draft": true
+   "draft": true,
+   "rel": {
+    "physi-digi-liminal": "echo",
+    "embodied-knowledge": "draws-on"
+   }
   },
   {
    "id": "x-the-dance",
@@ -5429,7 +6544,11 @@
     "a-new-kind-of-flow"
    ],
    "src": "The Third Space, working document 01, 6 Dec 2026",
-   "draft": true
+   "draft": true,
+   "rel": {
+    "play-as-a-way-of-knowing": "echo",
+    "a-new-kind-of-flow": "echo"
+   }
   },
   {
    "id": "x-absence",
@@ -5442,7 +6561,11 @@
     "margaret-mahler"
    ],
    "src": "The Third Space, working document 01, 6 Dec 2026",
-   "draft": true
+   "draft": true,
+   "rel": {
+    "memory": "echo",
+    "margaret-mahler": "draws-on"
+   }
   },
   {
    "id": "x-first-need",
@@ -5454,7 +6577,10 @@
     "needs-and-lack"
    ],
    "src": "The Third Space, working document 01, 6 Dec 2026",
-   "draft": true
+   "draft": true,
+   "rel": {
+    "needs-and-lack": "from"
+   }
   },
   {
    "id": "x-before-language",
@@ -5467,7 +6593,11 @@
     "medium-and-message"
    ],
    "src": "The Third Space, working document 01, 6 Dec 2026",
-   "draft": true
+   "draft": true,
+   "rel": {
+    "bialik-language-closing-and-disclosing": "draws-on",
+    "medium-and-message": "echo"
+   }
   },
   {
    "id": "x-third-creation",
@@ -5480,7 +6610,11 @@
     "w-actionpainter"
    ],
    "src": "The Third Space, working document 01, 6 Dec 2026",
-   "draft": true
+   "draft": true,
+   "rel": {
+    "creative": "echo",
+    "w-actionpainter": "shown-in"
+   }
   },
   {
    "id": "x-the-other",
@@ -5493,7 +6627,11 @@
     "staying-with-the-trouble"
    ],
    "src": "The Third Space, working document 01, 6 Dec 2026",
-   "draft": true
+   "draft": true,
+   "rel": {
+    "nature-and-nurture": "echo",
+    "staying-with-the-trouble": "draws-on"
+   }
   },
   {
    "id": "x-the-mirror",
@@ -5504,10 +6642,17 @@
    "links": [
     "the-mirror",
     "w-mirrormirror",
-    "w-doppelganger"
+    "w-doppelganger",
+    "third-space-experiments"
    ],
    "src": "The Third Space, working document 01, 6 Dec 2026",
-   "draft": true
+   "draft": true,
+   "rel": {
+    "the-mirror": "echo",
+    "w-mirrormirror": "shown-in",
+    "w-doppelganger": "shown-in",
+    "third-space-experiments": "part-of"
+   }
   },
   {
    "id": "edges-physical-digital",
@@ -5523,7 +6668,13 @@
    ],
    "src": "The Third Space, working document 01, 6 Dec 2026",
    "draft": true,
-   "diagram": "  [ matter ]----+          +----[ data ]\n  [ touch  ]----+          +----[ memory ]\n                +==[ 3rd ]=+\n  [ energy ]----+          +----[ compute ]\n  [ body   ]----+          +----[ simulation ]"
+   "diagram": "  [ matter ]----+          +----[ data ]\n  [ touch  ]----+          +----[ memory ]\n                +==[ 3rd ]=+\n  [ energy ]----+          +----[ compute ]\n  [ body   ]----+          +----[ simulation ]",
+   "rel": {
+    "physi-digi-liminal": "echo",
+    "physical-and-digital": "echo",
+    "virtual-vs-actual": "echo",
+    "ship-of-theseus": "draws-on"
+   }
   },
   {
    "id": "one-body-two-intelligences",
@@ -5534,10 +6685,17 @@
    "links": [
     "alter-ego",
     "mind-body-mind",
-    "x-first-body"
+    "x-first-body",
+    "edges-physical-digital"
    ],
    "src": "The Third Space, working document 01, 6 Dec 2026",
-   "draft": true
+   "draft": true,
+   "rel": {
+    "alter-ego": "echo",
+    "mind-body-mind": "echo",
+    "x-first-body": "from",
+    "edges-physical-digital": "part-of"
+   }
   },
   {
    "id": "four-viewpoints",
@@ -5555,7 +6713,15 @@
    ],
    "src": "The Third Space, working document 01, 6 Dec 2026",
    "draft": true,
-   "diagram": "            +-----------------+\n            |   THE PERSON    |\n            | report, feeling |\n            +--------+--------+\n                     |\n +-----------+  +----+--------+  +------------+\n | THE SYSTEM|--| THE SHARED  |--| OBSERVER   |\n | report,   |  | INTERACTION |  | outside    |\n | actions   |  +----+--------+  | analysis   |\n +-----------+       |           +------------+\n            +--------+--------+\n            |  MEASURED DATA  |\n            | movement, time, |\n            |  coordination   |\n            +-----------------+"
+   "diagram": "            +-----------------+\n            |   THE PERSON    |\n            | report, feeling |\n            +--------+--------+\n                     |\n +-----------+  +----+--------+  +------------+\n | THE SYSTEM|--| THE SHARED  |--| OBSERVER   |\n | report,   |  | INTERACTION |  | outside    |\n | actions   |  +----+--------+  | analysis   |\n +-----------+       |           +------------+\n            +--------+--------+\n            |  MEASURED DATA  |\n            | movement, time, |\n            |  coordination   |\n            +-----------------+",
+   "rel": {
+    "research-tool": "echo",
+    "layer-traces": "echo",
+    "layer-feeling": "echo",
+    "layer-meaning": "echo",
+    "david-williamson-shaffer-quantitative-ethnography": "draws-on",
+    "creating-a-valid-scientific-experiment": "draws-on"
+   }
   },
   {
    "id": "third-space-platform",
@@ -5570,7 +6736,12 @@
    ],
    "src": "The Third Space, working document 01, 6 Dec 2026",
    "draft": true,
-   "diagram": "        +------------------------+\n        | AI AGENT               |\n        | memory · goals · choice|\n        +-----------+------------+\n                    |\n        +-----------+------------+\n        | RASPBERRY PI / MAC     |\n        | runs and logs sessions |\n        +-----------+------------+\n                    |\n +---------+   +----+----+   +-----------+\n | SENSE   |-->|  ESP32  |-->| ACT       |\n | camera  |   | real-   |   | motors    |\n | mic     |   | time    |   | light     |\n | touch   |   | control |   | sound     |\n +----^----+   +---------+   +-----+-----+\n      |                            |\n      +---- PERSON + ROOM <--------+"
+   "diagram": "        +------------------------+\n        | AI AGENT               |\n        | memory · goals · choice|\n        +-----------+------------+\n                    |\n        +-----------+------------+\n        | RASPBERRY PI / MAC     |\n        | runs and logs sessions |\n        +-----------+------------+\n                    |\n +---------+   +----+----+   +-----------+\n | SENSE   |-->|  ESP32  |-->| ACT       |\n | camera  |   | real-   |   | motors    |\n | mic     |   | time    |   | light     |\n | touch   |   | control |   | sound     |\n +----^----+   +---------+   +-----+-----+\n      |                            |\n      +---- PERSON + ROOM <--------+",
+   "rel": {
+    "iot": "echo",
+    "hci": "echo",
+    "makers-movement": "echo"
+   }
   },
   {
    "id": "first-experiment-third-space",
@@ -5585,7 +6756,12 @@
    ],
    "src": "The Third Space, working document 01, 6 Dec 2026",
    "draft": true,
-   "diagram": "   PERSON                      SYSTEM\n     |                            |\n     |  act -->  +---------+  <-- act\n     |           | SHARED  |      |\n     | <-- feel  | OBJECT  |  feel -->\n     |           +---------+      |\n   shared control, no sole owner"
+   "diagram": "   PERSON                      SYSTEM\n     |                            |\n     |  act -->  +---------+  <-- act\n     |           | SHARED  |      |\n     | <-- feel  | OBJECT  |  feel -->\n     |           +---------+      |\n   shared control, no sole owner",
+   "rel": {
+    "x-the-dance": "from",
+    "q-new-kind-of-relationship": "leads",
+    "ceremonies": "echo"
+   }
   },
   {
    "id": "participatory-sense-making",
@@ -5600,7 +6776,11 @@
     "the-third-space",
     "who-examines"
    ],
-   "src": "The Third Space, working document 01, 6 Dec 2026"
+   "src": "The Third Space, working document 01, 6 Dec 2026",
+   "rel": {
+    "the-third-space": "feeds",
+    "who-examines": "feeds"
+   }
   }
  ]
 }

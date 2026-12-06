@@ -80,6 +80,28 @@ form textarea{min-height:96px;resize:vertical}
 #out,#jout{grid-column:1/-1;display:none;gap:8px}
 #out.on,#jout.on{display:grid}
 .body{white-space:pre-line}
+.zbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding:10px max(16px,3vw) 0;font-size:20px}
+.zbar span{color:var(--mute)}
+.zbar button{border:2px solid var(--ink);background:var(--bg);border-radius:0;min-width:46px;min-height:40px;padding:2px 12px;cursor:pointer;font-size:22px}
+.zbar button[aria-pressed=true]{background:var(--ink);color:var(--bg);text-shadow:none}
+.zbar .lvl{min-width:auto}
+#key{display:none;margin:0 max(16px,3vw);font-size:19px}
+#key.on{display:block}
+.walk.solo .room{grid-area:1/1/4/4;max-height:none;min-height:60vh;justify-content:flex-start}
+.walk.close .room p,.walk.close .room .body{font-size:clamp(26px,2.4vw,32px);max-width:56ch}
+.map{font:clamp(17px,1.9vw,22px)/1.3 VT323,monospace;white-space:pre;overflow-x:auto;margin:0}
+.map button{font:inherit;background:none;border:0;padding:0 2px;color:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.map button:hover,.map button:focus-visible{background:var(--ink);color:var(--bg);text-shadow:none}
+.map .here{background:var(--ink);color:var(--bg);text-shadow:none;padding:0 4px}
+.map .dim{color:var(--mute)}
+.exit .sym{font-size:19px;letter-spacing:1px}
+.exit.r-leads{border-width:4px;border-style:solid}
+.exit.r-opp{border-width:6px;border-style:double}
+.exit.r-ex{border-width:3px;border-style:dotted}
+.exit.r-src{border-width:2px;border-style:dashed}
+.exit.r-src b{text-decoration:underline wavy;text-underline-offset:5px;text-decoration-thickness:1px}
+.exit.r-ask{border-width:2px;border-style:dashed;border-radius:0 18px 0 18px}
+.exit.r-echo{border-width:1px;border-style:dashed}
 .diagram{white-space:pre;font:clamp(14px,2.6vw,20px)/1.15 VT323,monospace;margin:14px 0;max-width:100%}
 pre{overflow-x:auto;margin:0;background:var(--card);border-inline-start:6px solid var(--ink);padding:16px;font:19px/1.3 VT323,monospace;white-space:pre-wrap}
 .grow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:24px 48px;padding:clamp(28px,4vw,56px) max(16px,4vw);border-bottom:2px solid var(--ink)}
@@ -110,6 +132,14 @@ footer{padding:18px max(16px,4vw);display:flex;flex-wrap:wrap;gap:8px 24px;justi
   </div>
 </header>
 
+<div class="zbar" role="toolbar" aria-label="Zoom">
+  <span>ZOOM&gt;</span>
+  <button id="zin" aria-label="Zoom in">[+]</button>
+  <button class="lvl" data-z="0">CLOSE</button><button class="lvl" data-z="1">READ</button><button class="lvl" data-z="2">AROUND</button><button class="lvl" data-z="3">BRANCH</button><button class="lvl" data-z="4">ALL</button>
+  <button id="zout" aria-label="Zoom out">[-]</button>
+  <button id="keybtn" class="lvl" aria-expanded="false">KEY</button>
+</div>
+<pre class="map" id="key" aria-label="Kinds of relation"></pre>
 <main class="walk" id="walk" aria-live="polite">
   <article class="room" id="room"><p class="kind">Loading…</p></article>
 </main>
@@ -171,7 +201,7 @@ footer{padding:18px max(16px,4vw);display:flex;flex-wrap:wrap;gap:8px 24px;justi
     <h2>How this space grows</h2>
     <ol>
       <li>Every idea, quote, source or work is one entry in <b>ideas.json</b>.</li>
-      <li><b>parent</b> sets its branch. <b>links</b> connects it to anything else on the map, and the line shows both ways.</li>
+      <li><b>parent</b> sets its branch. <b>links</b> connects it to anything else on the map, and the line shows both ways. <b>rel</b> names the kind of link: leads, opposite, example, draws-on, part-of, asks or echo.</li>
       <li>Entries with the same name connect by themselves, like VR under Technology and VR under Alternative.</li>
       <li>Saron can also just send a thought, a quote or a link in the chat, and it goes onto the map with its connections.</li>
     </ol>
@@ -195,6 +225,27 @@ const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&
 const norm=s=>s.toLowerCase().replace(/\(.*?\)/g,"").replace(/[^a-z0-9]+/g," ").trim();
 const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
 const $=id=>document.getElementById(id);
+const REL={
+ leads:{f:"leads to",b:"comes from",sym:"══>",bs:"<══",cls:"r-leads"},
+ opposite:{f:"in tension with",b:"in tension with",sym:"<─>",bs:"<─>",cls:"r-opp"},
+ example:{f:"an example of",b:"shown in",sym:"··>",bs:"<··",cls:"r-ex"},
+ "draws-on":{f:"draws on",b:"feeds",sym:"~~>",bs:"<~~",cls:"r-src"},
+ "part-of":{f:"part of",b:"includes",sym:"─┤",bs:"├─",cls:""},
+ asks:{f:"asks about",b:"asked by",sym:"?─>",bs:"<─?",cls:"r-ask"},
+ echo:{f:"echoes",b:"echoes",sym:"- -",bs:"- -",cls:"r-echo"}};
+const INV={from:"leads","shown-in":"example",feeds:"draws-on",includes:"part-of","asked-by":"asks"};
+const ORDER=["part-of","leads","opposite","asks","example","draws-on","echo"];
+let relOf=function(a,b){
+  if(byId[a].parent===b)return{k:"part-of",d:"f"};
+  if(byId[b].parent===a)return{k:"part-of",d:"b"};
+  let r=(byId[a].rel||{})[b];if(r)return INV[r]?{k:INV[r],d:"b"}:{k:r,d:"f"};
+  r=(byId[b].rel||{})[a];if(r)return INV[r]?{k:INV[r],d:"f"}:{k:r,d:"b"};
+  return{k:"echo",d:"f"};
+}
+const relLabel=x=>REL[x.k][x.d];
+const _relOf=relOf;relOf=(a,b)=>{const r=_relOf(a,b);if(r.k==="echo"||r.k==="opposite")r.d="f";return r};
+const relSym=x=>x.d==="f"?REL[x.k].sym:REL[x.k].bs;
+const ZN=["CLOSE","READ","AROUND","BRANCH","ALL"];let zoom=1;
 let N=[],byId={},kids={},cross={},cur="creativeengagers",page=0,trail=[],arrivedFrom=null,timers=[];
 const dotOf=n=>n.type==="circle"?COL[n.color]:DOT[n.type]||"var(--bg)";
 const whyOf=(a,b)=>(byId[a]?.why||{})[b]||(byId[b]?.why||{})[a]||"";
@@ -212,6 +263,12 @@ function build(data){
 
 function exitsOf(id){
   const others=[...(kids[id]||[]).map(k=>({id:k,rel:"inside"})),...cross[id].map(k=>({id:k,rel:"linked"}))];
+  others.forEach(o=>o.r=relOf(id,o.id));
+  const w=o=>ORDER.indexOf(o.r.k)*2+(o.r.d==="b"?1:0)+(o.rel==="inside"?-0.5:0);
+  others.sort((a,b)=>w(a)-w(b));
+  const g={};others.forEach(o=>{const k=o.r.k+o.r.d;(g[k]=g[k]||[]).push(o)});
+  const gs=Object.values(g),mixed=[];for(let i=0;mixed.length<others.length;i++)gs.forEach(x=>{if(x[i])mixed.push(x[i])});
+  others.splice(0,others.length,...mixed);
   const per=7,pages=Math.max(1,Math.ceil(others.length/per));
   return{list:others.slice((page%pages)*per,(page%pages)*per+per),pages,total:others.length};
 }
@@ -225,9 +282,46 @@ function go(id,dir){
   render(dir);
 }
 
+function tree(id,pre,depth,out){
+  const ks=kids[id]||[];
+  ks.forEach((k,i)=>{const last=i===ks.length-1,m=byId[k];
+    out.push(`${pre}${last?"└── ":"├── "}${k===cur?`<span class="here">${esc(m.title)} ◄ YOU ARE HERE</span>`:`<button data-go="${esc(k)}" data-z="1">${esc(m.title)}</button>`}${(kids[k]||[]).length&&depth>=5?` <span class="dim">(+${count(k)})</span>`:""}`);
+    if(depth<5)tree(k,pre+(last?"    ":"│   "),depth+1,out)});
+}
+function count(id){return(kids[id]||[]).reduce((s,k)=>s+1+count(k),0)}
+function renderMap(){
+  const n=byId[cur],room=$("room");let html="";
+  if(zoom===2){
+    const ex=[...(n.parent&&byId[n.parent]?[n.parent]:[]),...(kids[cur]||[]),...cross[cur]].map(id=>({id,r:relOf(cur,id)}));
+    const groups={};ex.forEach(x=>{const g=x.r.k+"|"+x.r.d;(groups[g]=groups[g]||[]).push(x)});
+    const keys=Object.keys(groups).sort((a,b)=>(ORDER.indexOf(a.split("|")[0])*2+(a.endsWith("b")?1:0))-(ORDER.indexOf(b.split("|")[0])*2+(b.endsWith("b")?1:0)));
+    const t=n.title.toUpperCase(),bar="─".repeat(Math.min(t.length+2,40));
+    const lines=t.length>38?[`<span class="here">${esc(t)}</span>`]:[`┌${bar}┐`,`│ <span class="here">${esc(t)}</span> │`,`└${bar}┘`];
+    keys.forEach((g,gi)=>{const items=groups[g],r=items[0].r,lastG=gi===keys.length-1;
+      lines.push(`${lastG?"└":"├"}${relSym(r)} ${esc(relLabel(r))}`);
+      items.forEach((x,i)=>lines.push(`${lastG?" ":"│"}    ${i===items.length-1?"└─":"├─"} <button data-go="${esc(x.id)}" data-z="2">${esc(byId[x.id].title)}</button> <span class="dim">[${esc(TYPES[byId[x.id].type]||"")}]</span>`))});
+    if(!ex.length)lines.push("  (nothing linked here yet)");
+    html=`<p class="kind">ZOOM: AROUND · everything this place touches, by kind of relation</p><div class="map">${lines.join("\n")}</div><p class="small">Pick a name to move there and keep looking around. [+] to read it.</p>`;
+  }else if(zoom===3){
+    let top=cur;while(byId[top].parent&&byId[top].parent!=="creativeengagers"&&byId[byId[top].parent])top=byId[top].parent;
+    if(top==="creativeengagers")top=cur;
+    const out=[top===cur?`<span class="here">${esc(byId[top].title)} ◄ YOU ARE HERE</span>`:`<button data-go="${esc(top)}" data-z="1">${esc(byId[top].title)}</button>`];tree(top,"",1,out);
+    html=`<p class="kind">ZOOM: BRANCH · the branch this place grows on (${count(top)} entries)</p><div class="map">${out.join("\n")}</div>`;
+  }else{
+    const r="creativeengagers",out=[`<button data-go="${r}" data-z="1">${esc(byId[r].title)}</button>`],ks=kids[r]||[];
+    let top=cur;while(byId[top].parent&&byId[top].parent!==r&&byId[byId[top].parent])top=byId[top].parent;
+    ks.forEach((k,i)=>out.push(`${i===ks.length-1?"└── ":"├── "}<button data-go="${esc(k)}" data-z="3">${esc(byId[k].title)}</button> <span class="dim">${"·".repeat(Math.min(Math.ceil(count(k)/4),30))} ${count(k)}</span>${k===top?' <span class="here">◄ YOU</span>':""}`));
+    html=`<p class="kind">ZOOM: ALL · every branch of the space and how big it is (${N.length} entries)</p><div class="map">${out.join("\n")}</div><p class="small">Pick a branch to see it whole.</p>`;
+  }
+  room.innerHTML=html;room.classList.remove("go");void room.offsetWidth;room.classList.add("go");
+}
 function render(dir){
   timers.forEach(clearTimeout);timers=[];
   const n=byId[cur],room=$("room"),walk=$("walk");
+  walk.classList.toggle("solo",zoom!==1);walk.classList.toggle("close",zoom===0);
+  document.querySelectorAll(".zbar [data-z]").forEach(b=>b.setAttribute("aria-pressed",String(+b.dataset.z===zoom)));
+  if(zoom>=2){walk.querySelectorAll(".exit").forEach(e=>e.remove());renderMap();
+    $("trail").innerHTML=`<span>PATH&gt;</span>`+trail.map(t=>`<button data-trail="${esc(t)}"${t===cur?' aria-current="step"':""}>${esc(byId[t].title)}</button>`).join("");return}
   const [bg,fg]=["var(--bg)","var(--ink)"];
   room.style.setProperty("--fieldbg",bg);room.style.setProperty("--fieldink",fg);
   const d=DIRS.find(x=>x[0]===dir);room.style.setProperty("--fx",d?d[2]:0);room.style.setProperty("--fy",d?d[3]:0);
@@ -241,18 +335,19 @@ function render(dir){
     ${n.diagram?`<pre class="diagram" role="img" aria-label="Diagram: ${esc(n.title)}">${esc(n.diagram)}</pre>`:""}
     ${why?`<p class="small" style="color:inherit;opacity:.85">Why you came here: ${esc(why)}</p>`:""}
     ${n.url?`<a href="${esc(n.url)}">${n.type==="person"?"Visit their site":"See the work"} ↗</a>`:""}
-    ${ex.pages>1?`<button class="more" id="more">Other paths (${ex.total-ex.list.length} more)</button>`:""}`;
+    ${ex.pages>1&&zoom===1?`<button class="more" id="more">Other paths (${ex.total-ex.list.length} more)</button>`:""}`;
   room.classList.remove("go");void room.offsetWidth;room.classList.add("go");
   walk.querySelectorAll(".exit").forEach(e=>e.remove());
+  if(zoom===0){$("trail").innerHTML=`<span>PATH&gt;</span>`+trail.map(t=>`<button data-trail="${esc(t)}"${t===cur?' aria-current="step"':""}>${esc(byId[t].title)}</button>`).join("");return}
   const slots=[];
   if(n.parent&&byId[n.parent])slots.push({id:n.parent,rel:"back"});else slots.push(null);
   ex.list.forEach(x=>slots.push(x));
   DIRS.forEach(([name,arr,dx,dy],k)=>{
     const s=slots[k],b=document.createElement("button");
-    b.className="exit "+name+(s?"":" empty");b.style.setProperty("--dx",dx);b.style.setProperty("--dy",dy);
+    b.className="exit "+name+(s?"":" empty")+(s&&s.r?" "+REL[s.r.k].cls:"");b.style.setProperty("--dx",dx);b.style.setProperty("--dy",dy);
     if(s){const m=byId[s.id];b.dataset.go=s.id;b.dataset.dir=name;
       b.setAttribute("aria-label",`${s.rel==="back"?"Back to":"Go to"} ${m.title}`);
-      b.innerHTML=`<span class="arr" aria-hidden="true">${arr}</span><span class="t"><b>${esc(m.title)}</b><small><i style="background:${dotOf(m)}"></i>${s.rel==="back"?"[BACK]":s.rel==="inside"?"["+esc(TYPES[m.type]||"")+"] inside":"["+esc(TYPES[m.type]||"")+"] linked"}</small></span>`;}
+      b.innerHTML=`<span class="arr" aria-hidden="true">${arr}</span><span class="t"><b>${esc(m.title)}</b><small><i style="background:${dotOf(m)}"></i>${s.rel==="back"?"[BACK] part of":`<span class="sym">${esc(relSym(s.r))}</span> ${esc(relLabel(s.r))} [${esc(TYPES[m.type]||"")}]`}</small></span>`;}
     else b.tabIndex=-1;
     walk.appendChild(b);
     if(s)timers.push(setTimeout(()=>b.classList.add("in"),reduce?0:350+k*140));
@@ -262,15 +357,29 @@ function render(dir){
 }
 
 document.addEventListener("click",e=>{
-  const x=e.target.closest("[data-go]");if(x){go(x.dataset.go,x.dataset.dir);return}
+  const x=e.target.closest("[data-go]");if(x){if(x.dataset.z)zoom=+x.dataset.z;go(x.dataset.go,x.dataset.dir);return}
+  const z=e.target.closest(".zbar [data-z]");if(z){zoom=+z.dataset.z;render(null);return}
   const t=e.target.closest("[data-trail]");if(t){go(t.dataset.trail,null)}
 });
 document.addEventListener("keydown",e=>{
   if(e.target.closest("input,textarea,select"))return;
+  if(e.key==="+"||e.key==="="){zoom=Math.max(0,zoom-1);render(null);return}
+  if(e.key==="-"||e.key==="_"){zoom=Math.min(4,zoom+1);render(null);return}
   const map={ArrowUp:"up",ArrowDown:"down",ArrowLeft:"left",ArrowRight:"right"}[e.key];if(!map)return;
   const b=document.querySelector(`.exit.${map}[data-go]`);if(b){e.preventDefault();go(b.dataset.go,map)}
 });
-$("home").onclick=()=>go("creativeengagers",null);
+$("home").onclick=()=>{zoom=1;go("creativeengagers",null)};
+$("zin").onclick=()=>{zoom=Math.max(0,zoom-1);render(null)};
+$("zout").onclick=()=>{zoom=Math.min(4,zoom+1);render(null)};
+$("keybtn").onclick=()=>{const k=$("key"),on=k.classList.toggle("on");$("keybtn").setAttribute("aria-expanded",String(on));$("keybtn").setAttribute("aria-pressed",String(on))};
+$("key").textContent=["KINDS OF RELATION (the frame of each signpost shows it too)",
+ "─┤  part of / includes     thin solid frame   a branch and what grows on it",
+ "══> leads to / comes from  thick frame        one thought grows into the next",
+ "<─> in tension with        double frame       two pulls that need each other",
+ "··> an example of / shown in  dotted frame    a work or post that shows an idea",
+ "~~> draws on / feeds       dashed, wavy name  a source or person behind it",
+ "?─> asks about / asked by  dashed, cut corners an open question",
+ "- - echoes                 faint dashed       they rhyme"].join("\n");
 $("surprise").onclick=()=>{const pool=N.filter(n=>n.type!=="root"&&(n.text||n.type==="person"||n.type==="source"));go(pool[Math.floor(Math.random()*pool.length)].id,"down")};
 window.addEventListener("hashchange",()=>{const h=location.hash.replace(/^#n-/,"");if(byId[h]&&h!==cur)go(h,null)});
 document.querySelectorAll("input[name=kind]").forEach(r=>r.addEventListener("change",()=>{const f=document.querySelector("input[name=kind]:checked").value==="future";$("j-desc-label").textContent=f?"What would it be, and what would it take to make it":"What is it, and how did you make it"}));
