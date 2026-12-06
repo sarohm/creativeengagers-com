@@ -85,10 +85,24 @@ form textarea{min-height:96px;resize:vertical}
 .zbar button{border:2px solid var(--ink);background:var(--bg);border-radius:0;min-width:46px;min-height:40px;padding:2px 12px;cursor:pointer;font-size:22px}
 .zbar button[aria-pressed=true]{background:var(--ink);color:var(--bg);text-shadow:none}
 .zbar .lvl{min-width:auto}
+@media(max-width:600px){.zbar{gap:6px}.zbar button{min-height:36px;padding:0 8px;font-size:19px}.zbar>span{display:none}}
 #key{display:none;margin:0 max(16px,3vw);font-size:19px}
 #key.on{display:block}
 .walk.solo .room{grid-area:1/1/4/4;max-height:none;min-height:60vh;justify-content:flex-start}
 .walk.close .room p,.walk.close .room .body{font-size:clamp(26px,2.4vw,32px);max-width:56ch}
+.land{width:100%;height:min(68vh,760px);border:1px dashed var(--line);touch-action:none}
+.land svg{width:100%;height:100%;display:block;cursor:grab;font-family:VT323,monospace}
+.land text{fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:.25em;pointer-events:none}
+.land text.rl{fill:var(--mute)}
+@media(max-width:600px){.land text.rl{display:none}}
+.land .nd{cursor:pointer}
+.land .nd:hover circle,.land .nd:hover rect,.land .nd:hover polygon,.land .nd:focus-visible circle{fill:var(--ink);stroke-width:4}
+.land .nd.here circle,.land .nd.here rect,.land .nd.here polygon{animation:blink 1s steps(1) infinite}
+.land .isl{fill:rgba(57,255,106,.025);stroke:var(--line)}
+.land .isl.on{fill:rgba(57,255,106,.06);stroke:var(--mute)}
+.room.zout{animation:zout .6s ease both}.room.zin{animation:zin .6s ease both}
+@keyframes zout{from{opacity:0;transform:scale(1.18)}to{opacity:1;transform:none}}
+@keyframes zin{from{opacity:0;transform:scale(.85)}to{opacity:1;transform:none}}
 .map{font:clamp(17px,1.9vw,22px)/1.3 VT323,monospace;white-space:pre;overflow-x:auto;margin:0}
 .map button{font:inherit;background:none;border:0;padding:0 2px;color:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 .map button:hover,.map button:focus-visible{background:var(--ink);color:var(--bg);text-shadow:none}
@@ -282,39 +296,121 @@ function go(id,dir){
   render(dir);
 }
 
-function tree(id,pre,depth,out){
-  const ks=kids[id]||[];
-  ks.forEach((k,i)=>{const last=i===ks.length-1,m=byId[k];
-    out.push(`${pre}${last?"└── ":"├── "}${k===cur?`<span class="here">${esc(m.title)} ◄ YOU ARE HERE</span>`:`<button data-go="${esc(k)}" data-z="1">${esc(m.title)}</button>`}${(kids[k]||[]).length&&depth>=5?` <span class="dim">(+${count(k)})</span>`:""}`);
-    if(depth<5)tree(k,pre+(last?"    ":"│   "),depth+1,out)});
-}
 function count(id){return(kids[id]||[]).reduce((s,k)=>s+1+count(k),0)}
-function renderMap(){
-  const n=byId[cur],room=$("room");let html="";
-  if(zoom===2){
-    const ex=[...(n.parent&&byId[n.parent]?[n.parent]:[]),...(kids[cur]||[]),...cross[cur]].map(id=>({id,r:relOf(cur,id)}));
-    const groups={};ex.forEach(x=>{const g=x.r.k+"|"+x.r.d;(groups[g]=groups[g]||[]).push(x)});
-    const keys=Object.keys(groups).sort((a,b)=>(ORDER.indexOf(a.split("|")[0])*2+(a.endsWith("b")?1:0))-(ORDER.indexOf(b.split("|")[0])*2+(b.endsWith("b")?1:0)));
-    const t=n.title.toUpperCase(),bar="─".repeat(Math.min(t.length+2,40));
-    const lines=t.length>38?[`<span class="here">${esc(t)}</span>`]:[`┌${bar}┐`,`│ <span class="here">${esc(t)}</span> │`,`└${bar}┘`];
-    keys.forEach((g,gi)=>{const items=groups[g],r=items[0].r,lastG=gi===keys.length-1;
-      lines.push(`${lastG?"└":"├"}${relSym(r)} ${esc(relLabel(r))}`);
-      items.forEach((x,i)=>lines.push(`${lastG?" ":"│"}    ${i===items.length-1?"└─":"├─"} <button data-go="${esc(x.id)}" data-z="2">${esc(byId[x.id].title)}</button> <span class="dim">[${esc(TYPES[byId[x.id].type]||"")}]</span>`))});
-    if(!ex.length)lines.push("  (nothing linked here yet)");
-    html=`<p class="kind">ZOOM: AROUND · everything this place touches, by kind of relation</p><div class="map">${lines.join("\n")}</div><p class="small">Pick a name to move there and keep looking around. [+] to read it.</p>`;
-  }else if(zoom===3){
-    let top=cur;while(byId[top].parent&&byId[top].parent!=="creativeengagers"&&byId[byId[top].parent])top=byId[top].parent;
-    if(top==="creativeengagers")top=cur;
-    const out=[top===cur?`<span class="here">${esc(byId[top].title)} ◄ YOU ARE HERE</span>`:`<button data-go="${esc(top)}" data-z="1">${esc(byId[top].title)}</button>`];tree(top,"",1,out);
-    html=`<p class="kind">ZOOM: BRANCH · the branch this place grows on (${count(top)} entries)</p><div class="map">${out.join("\n")}</div>`;
-  }else{
-    const r="creativeengagers",out=[`<button data-go="${r}" data-z="1">${esc(byId[r].title)}</button>`],ks=kids[r]||[];
-    let top=cur;while(byId[top].parent&&byId[top].parent!==r&&byId[byId[top].parent])top=byId[top].parent;
-    ks.forEach((k,i)=>out.push(`${i===ks.length-1?"└── ":"├── "}<button data-go="${esc(k)}" data-z="3">${esc(byId[k].title)}</button> <span class="dim">${"·".repeat(Math.min(Math.ceil(count(k)/4),30))} ${count(k)}</span>${k===top?' <span class="here">◄ YOU</span>':""}`));
-    html=`<p class="kind">ZOOM: ALL · every branch of the space and how big it is (${N.length} entries)</p><div class="map">${out.join("\n")}</div><p class="small">Pick a branch to see it whole.</p>`;
-  }
-  room.innerHTML=html;room.classList.remove("go");void room.offsetWidth;room.classList.add("go");
+const SVGNS="http://www.w3.org/2000/svg";
+let POS=null,ISL=[],cam=null,camAnim=0;
+const short=(t,n)=>t.length>n?t.slice(0,n-1)+"…":t;
+function topOf(id){let t=id;while(byId[t].parent&&byId[t].parent!=="creativeengagers"&&byId[byId[t].parent])t=byId[t].parent;return t}
+function layout(){
+  POS={};ISL=[];const root="creativeengagers";
+  const tops=(kids[root]||[]).slice();
+  tops.forEach(t=>{
+    // radial tree inside the island: each leaf gets a slice, a parent sits in the middle of its children
+    const leaves={},dep={};let maxD=0;
+    const walkL=(id,d)=>{dep[id]=d;maxD=Math.max(maxD,d);const ks=kids[id]||[];leaves[id]=ks.length?ks.reduce((s,k)=>s+walkL(k,d+1),0):1;return leaves[id]};
+    walkL(t,0);
+    const perDepth={};for(const id in dep)perDepth[dep[id]]=(perDepth[dep[id]]||0)+1;
+    let r=0;const R=[0];for(let d=1;d<=maxD;d++){r=Math.max(r+230,leaves[t]*105/(2*Math.PI)*(d===maxD?1:d/maxD),perDepth[d]*105/(2*Math.PI));R[d]=r}
+    const local={};
+    const place=(id,a0,a1)=>{const a=(a0+a1)/2,d=dep[id];local[id]=d?[Math.cos(a)*R[d],Math.sin(a)*R[d]]:[0,0];
+      let c=a0;(kids[id]||[]).forEach(k=>{const w=(a1-a0)*leaves[k]/leaves[id];place(k,c,c+w);c+=w})};
+    place(t,-Math.PI/2,1.5*Math.PI);
+    ISL.push({id:t,r:r+140,local,n:1+count(t)});
+  });
+  // place islands on a spiral, big ones first, without overlap
+  ISL.sort((a,b)=>b.r-a.r);const placed=[];
+  ISL.forEach((s,i)=>{
+    if(!i){s.x=0;s.y=0}else{for(let a=0,rr=0;;a+=0.35,rr+=14){const x=Math.cos(a)*rr,y=Math.sin(a)*rr*0.8;
+      if(placed.every(p=>Math.hypot(p.x-x,p.y-y)>p.r+s.r+60)){s.x=x;s.y=y;break}}}
+    placed.push(s);for(const id in s.local)POS[id]=[s.x+s.local[id][0],s.y+s.local[id][1]];
+  });
+  POS[root]=[0,0];
 }
+function bboxOf(ids,pad){let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;ids.forEach(i=>{const p=POS[i];if(!p)return;x0=Math.min(x0,p[0]);y0=Math.min(y0,p[1]);x1=Math.max(x1,p[0]);y1=Math.max(y1,p[1])});
+  return[x0-pad,y0-pad,x1-x0+2*pad,y1-y0+2*pad]}
+function fit(b,W,H){const s=Math.max(b[2]/W,b[3]/H);const w=W*s,h=H*s;return[b[0]-(w-b[2])/2,b[1]-(h-b[3])/2,w,h]}
+const LINE={"part-of":{w:1.5,dash:""},leads:{w:4,dash:""},opposite:{w:7,dash:"",dbl:1},example:{w:2.5,dash:"1 7"},"draws-on":{w:2,dash:"",wave:1},asks:{w:2,dash:"12 7"},echo:{w:1.5,dash:"4 7",op:.55}};
+function wavePath(x1,y1,x2,y2,amp){const dx=x2-x1,dy=y2-y1,L=Math.hypot(dx,dy)||1,nx=-dy/L,ny=dx/L,steps=Math.max(4,Math.round(L/26));let d=`M${x1},${y1}`;
+  for(let i=1;i<=steps;i++){const t=i/steps,s=(i%2?1:-1)*amp;d+=` Q${x1+dx*(t-.5/steps)+nx*s},${y1+dy*(t-.5/steps)+ny*s} ${x1+dx*t},${y1+dy*t}`}return d}
+function edge(g,a,b,r,u){const L=LINE[r.k]||LINE.echo,[x1,y1]=a,[x2,y2]=b,sw=L.w*u;
+  const mk=(tag,at)=>{const e=document.createElementNS(SVGNS,tag);for(const k in at)e.setAttribute(k,at[k]);g.appendChild(e);return e};
+  const base={stroke:"var(--ink)",fill:"none","stroke-width":sw,"stroke-linecap":"round",opacity:L.op||.9};
+  if(L.dash)base["stroke-dasharray"]=L.dash.split(" ").map(v=>v*u).join(" ");
+  if(L.wave)mk("path",{...base,d:wavePath(x1,y1,x2,y2,6*u)});else mk("line",{...base,x1,y1,x2,y2});
+  if(L.dbl)mk("line",{x1,y1,x2,y2,stroke:"var(--bg)","stroke-width":sw*.4});
+  if(r.k==="leads"){const ang=Math.atan2(y2-y1,x2-x1)+(r.d==="b"?Math.PI:0),[tx,ty]=r.d==="b"?[x1+(x2-x1)*.25,y1+(y2-y1)*.25]:[x1+(x2-x1)*.75,y1+(y2-y1)*.75],s=12*u;
+    mk("path",{d:`M${tx+Math.cos(ang)*s},${ty+Math.sin(ang)*s} L${tx+Math.cos(ang+2.5)*s},${ty+Math.sin(ang+2.5)*s} L${tx+Math.cos(ang-2.5)*s},${ty+Math.sin(ang-2.5)*s}Z`,fill:"var(--ink)"})}
+}
+function node(g,id,x,y,u,o){
+  const n=byId[id],a=document.createElementNS(SVGNS,"g");a.setAttribute("class","nd"+(id===cur?" here":""));a.dataset.land=id;
+  a.setAttribute("tabindex","0");a.setAttribute("role","button");a.setAttribute("aria-label",n.title);
+  const t=document.createElementNS(SVGNS,"title");t.textContent=n.title+" ["+(TYPES[n.type]||"")+"]";a.appendChild(t);
+  const sz=(o.dot||4)*u,sh=document.createElementNS(SVGNS,n.type==="work"||n.type==="note"?"rect":n.type==="question"?"polygon":"circle");
+  if(sh.tagName==="rect"){sh.setAttribute("x",x-sz);sh.setAttribute("y",y-sz);sh.setAttribute("width",2*sz);sh.setAttribute("height",2*sz)}
+  else if(sh.tagName==="polygon")sh.setAttribute("points",`${x},${y-sz*1.3} ${x+sz*1.3},${y} ${x},${y+sz*1.3} ${x-sz*1.3},${y}`);
+  else{sh.setAttribute("cx",x);sh.setAttribute("cy",y);sh.setAttribute("r",sz)}
+  sh.setAttribute("fill",n.type==="source"||n.type==="person"?"var(--bg)":"var(--ink)");sh.setAttribute("stroke","var(--ink)");sh.setAttribute("stroke-width",1.5*u);a.appendChild(sh);
+  if(o.label){const tx=document.createElementNS(SVGNS,"text");tx.setAttribute("x",x);tx.setAttribute("y",y+sz+(o.fs||16)*u*1.05);tx.setAttribute("text-anchor","middle");
+    tx.setAttribute("font-size",(o.fs||16)*u);tx.textContent=o.label;a.appendChild(tx)}
+  g.appendChild(a);return a;
+}
+function renderMap(){
+  if(!POS)layout();
+  const n=byId[cur],room=$("room");
+  const hint=zoom===2?"AROUND · the places this one touches, and how":zoom===3?"BRANCH · the island this place sits on":"ALL · the whole landscape";
+  room.innerHTML=`<p class="kind">ZOOM: ${hint}</p><div class="land"><svg id="land" role="group" aria-label="${esc(hint)}"></svg></div><p class="small">${zoom===2?"Pick a place to step to it.":"Pick a place to fly to it; pick it again to come closer."} Drag to look around, scroll to zoom.</p>`;
+  const svg=$("land"),W=svg.clientWidth||900,H=svg.clientHeight||600,g=document.createElementNS(SVGNS,"g");svg.appendChild(g);
+  let vb;
+  if(zoom===2){
+    // a local constellation around the current place
+    const ex=[...(n.parent&&byId[n.parent]?[n.parent]:[]),...(kids[cur]||[]),...cross[cur]].map(id=>({id,r:relOf(cur,id)}));
+    const SECT={"part-of|f":-90,"part-of|b":90,"leads|f":0,"leads|b":180,"opposite|f":30,"asks|f":-30,"asks|b":-150,"example|f":-60,"example|b":135,"draws-on|f":-120,"draws-on|b":45,"echo|f":150};
+    const grp={};ex.forEach(x=>{const k=x.r.k+"|"+x.r.d;(grp[k]=grp[k]||[]).push(x)});
+    const u=1,mob=W<600,rx=W/2-(mob?70:150),ry=H/2-(mob?50:60);
+    const keysG=Object.keys(grp).sort((p,q)=>(ORDER.indexOf(p.split("|")[0])*2+(p.endsWith("b")?1:0))-(ORDER.indexOf(q.split("|")[0])*2+(q.endsWith("b")?1:0)));
+    const tot=ex.length||1,pts=[];let a0=-Math.PI/2-(grp[keysG[0]]?.length||1)/tot*Math.PI;
+    keysG.forEach(k=>{const xs=grp[k],arc=2*Math.PI*xs.length/tot;
+      xs.forEach((x,i)=>{const a=a0+arc*(i+.5)/xs.length,rr=xs.length>3&&i%2?.66:1;pts.push({...x,p:[Math.cos(a)*rx*rr,Math.sin(a)*ry*rr]})});a0+=arc});
+    pts.forEach(x=>edge(g,[0,0],x.p,x.r,u));
+    pts.forEach(x=>node(g,x.id,x.p[0],x.p[1],u,{dot:6,label:short(byId[x.id].title,mob?16:24),fs:mob?14:18}));
+    pts.forEach(x=>{const mx=x.p[0]*.5,my=x.p[1]*.5,t=document.createElementNS(SVGNS,"text");t.setAttribute("x",mx);t.setAttribute("y",my-6*u);t.setAttribute("text-anchor","middle");t.setAttribute("font-size",(mob?11:14)*u);t.setAttribute("class","rl");t.textContent=relLabel(x.r);g.insertBefore(t,g.firstChild)});
+    node(g,cur,0,0,u,{dot:12,label:n.title.toUpperCase(),fs:mob?18:26});
+    vb=[-W/2,-H/2,W,H];
+  }else{
+    const top=topOf(cur),isl=ISL.find(s=>s.id===top);
+    vb=zoom===3?fit([isl.x-isl.r,isl.y-isl.r,2*isl.r,2*isl.r],W,H):fit(bboxOf(ISL.flatMap(s=>[[s.x-s.r,s.y-s.r],[s.x+s.r,s.y+s.r]]).map((p,i)=>{POS["__"+i]=p;return"__"+i}),40),W,H);
+    const u=vb[2]/W;
+    // island grounds
+    ISL.forEach(s=>{const c=document.createElementNS(SVGNS,"circle");c.setAttribute("cx",s.x);c.setAttribute("cy",s.y);c.setAttribute("r",s.r);c.setAttribute("class","isl"+(s.id===top?" on":""));c.setAttribute("stroke-width",1.2*u);c.setAttribute("stroke-dasharray",`${2*u} ${6*u}`);g.appendChild(c)});
+    // tree lines
+    N.forEach(m=>{if(m.parent&&POS[m.parent]&&POS[m.id]&&m.parent!=="creativeengagers"){const inTop=topOf(m.id)===top;if(zoom===4||inTop){const l=document.createElementNS(SVGNS,"line");const[a,b]=[POS[m.parent],POS[m.id]];l.setAttribute("x1",a[0]);l.setAttribute("y1",a[1]);l.setAttribute("x2",b[0]);l.setAttribute("y2",b[1]);l.setAttribute("stroke","var(--line)");l.setAttribute("stroke-width",1.2*u);g.appendChild(l)}}});
+    // relations of the current place, in their own line styles
+    cross[cur].forEach(o=>{if(POS[o])edge(g,POS[cur],POS[o],relOf(cur,o),u*.8)});
+    N.forEach(m=>{if(!POS[m.id]||m.id==="creativeengagers")return;const inTop=topOf(m.id)===top,isTop=m.id===topOf(m.id),linked=cross[cur].includes(m.id);
+      const lab=zoom===3?(inTop||linked?short(m.title,24):""):(isTop?m.title.toUpperCase():linked||m.id===cur?short(m.title,24):"");
+      node(g,m.id,POS[m.id][0],POS[m.id][1],u,{dot:zoom===4?(isTop?5:2.5):(inTop?4.5:2.5),label:lab,fs:zoom===4&&isTop?17:15})});
+    for(const k in POS)if(k.startsWith("__"))delete POS[k];
+  }
+  const here=g.querySelector(".nd.here");if(here)g.appendChild(here);
+  // camera: fly from the last view
+  const from=cam&&cam.z!==zoom?null:cam&&cam.vb;cam={vb,z:zoom};setVB(svg,from||vb);if(from)fly(svg,from,vb);
+  pan(svg);
+  room.classList.remove("go","zout","zin");void room.offsetWidth;room.classList.add(lastZ!==null&&lastZ<zoom?"zout":lastZ!==null&&lastZ>zoom?"zin":"go");lastZ=zoom;
+}
+let lastZ=null;
+function setVB(svg,v){svg.setAttribute("viewBox",v.join(" "))}
+function fly(svg,a,b){cancelAnimationFrame(camAnim);const t0=performance.now(),D=reduce?0:700;
+  const step=t=>{const k=D?Math.min(1,(t-t0)/D):1,e=k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;setVB(svg,a.map((v,i)=>v+(b[i]-v)*e));if(k<1)camAnim=requestAnimationFrame(step)};camAnim=requestAnimationFrame(step)}
+function pan(svg){let drag=null;
+  svg.onpointerdown=e=>{if(e.target.closest(".nd"))return;drag={x:e.clientX,y:e.clientY,vb:svg.getAttribute("viewBox").split(" ").map(Number)};svg.setPointerCapture(e.pointerId)};
+  svg.onpointermove=e=>{if(!drag)return;const s=drag.vb[2]/svg.clientWidth;setVB(svg,[drag.vb[0]-(e.clientX-drag.x)*s,drag.vb[1]-(e.clientY-drag.y)*s,drag.vb[2],drag.vb[3]])};
+  svg.onpointerup=()=>{if(drag)cam.vb=svg.getAttribute("viewBox").split(" ").map(Number);drag=null};
+  svg.onwheel=e=>{e.preventDefault();const v=svg.getAttribute("viewBox").split(" ").map(Number),f=e.deltaY>0?1.15:1/1.15,r=svg.getBoundingClientRect(),
+    px=v[0]+(e.clientX-r.left)/r.width*v[2],py=v[1]+(e.clientY-r.top)/r.height*v[3];
+    const nv=[px-(px-v[0])*f,py-(py-v[1])*f,v[2]*f,v[3]*f];setVB(svg,nv);cam.vb=nv;};
+}
+const cam0=svg=>svg.clientWidth*2;
+
 function render(dir){
   timers.forEach(clearTimeout);timers=[];
   const n=byId[cur],room=$("room"),walk=$("walk");
@@ -358,11 +454,16 @@ function render(dir){
 
 document.addEventListener("click",e=>{
   const x=e.target.closest("[data-go]");if(x){if(x.dataset.z)zoom=+x.dataset.z;go(x.dataset.go,x.dataset.dir);return}
+  const ln=e.target.closest("[data-land]");if(ln){const id=ln.dataset.land;
+    if(zoom===4&&id===topOf(id)&&id!==cur){zoom=3;go(id,null);return}
+    if(id===cur){zoom=Math.max(1,zoom-1);render(null);return}
+    go(id,null);return}
   const z=e.target.closest(".zbar [data-z]");if(z){zoom=+z.dataset.z;render(null);return}
   const t=e.target.closest("[data-trail]");if(t){go(t.dataset.trail,null)}
 });
 document.addEventListener("keydown",e=>{
   if(e.target.closest("input,textarea,select"))return;
+  if(e.key==="Enter"&&e.target.closest("[data-land]")){e.target.closest("[data-land]").dispatchEvent(new MouseEvent("click",{bubbles:true}));return}
   if(e.key==="+"||e.key==="="){zoom=Math.max(0,zoom-1);render(null);return}
   if(e.key==="-"||e.key==="_"){zoom=Math.min(4,zoom+1);render(null);return}
   const map={ArrowUp:"up",ArrowDown:"down",ArrowLeft:"left",ArrowRight:"right"}[e.key];if(!map)return;
