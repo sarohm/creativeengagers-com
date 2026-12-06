@@ -144,15 +144,12 @@ footer{padding:18px max(16px,4vw);display:flex;flex-wrap:wrap;gap:8px 24px;justi
  .exit.left.in{transform:rotate(180deg)}
  .exit.ul,.exit.ur,.exit.dl,.exit.dr{display:none}
  .exit.left .arr,.exit.right .arr{display:none}
- .exit.peek{background:linear-gradient(var(--ink),var(--ink)) no-repeat left/calc(var(--hold,0)*100%) 100%,var(--card);border-width:3px}
  .room .more{font-size:18px}
  .join,.add,.grow{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){
  header{padding:8px 12px;gap:8px}.logo h1{font-size:24px}
  .hdr .btn{min-height:36px;padding:2px 10px;font-size:18px}
  .trail{font-size:17px;padding:8px 12px}.trail button{font-size:17px;min-height:32px;padding:2px 8px}}
-#tilt{display:none}
-@media(hover:none) and (pointer:coarse){#tilt{display:inline-block}}
 @media(max-width:600px){form,.paths{grid-template-columns:minmax(0,1fr)}.hdr{margin-inline-start:0}}
 @media(prefers-reduced-motion:reduce){.logo h1::after{animation:none}.exit{transition:none;opacity:1;transform:none}.room.go{animation:none}}
 </style>
@@ -174,7 +171,6 @@ footer{padding:18px max(16px,4vw);display:flex;flex-wrap:wrap;gap:8px 24px;justi
   <button class="lvl" data-z="0">CLOSE</button><button class="lvl" data-z="1">READ</button><button class="lvl" data-z="2">AROUND</button><button class="lvl" data-z="3">BRANCH</button><button class="lvl" data-z="4">ALL</button>
   <button id="zout" aria-label="Zoom out">[-]</button>
   <button id="keybtn" class="lvl" aria-expanded="false">KEY</button>
-  <button id="tilt" class="lvl" aria-pressed="false" title="Tilt the phone toward a side and hold to move there">TILT</button>
 </div>
 <pre class="map" id="key" aria-label="Kinds of relation"></pre>
 <main class="walk" id="walk" aria-live="polite">
@@ -528,7 +524,7 @@ $("suggest").addEventListener("submit",e=>{
   $("copy").onclick=()=>navigator.clipboard.writeText(text).then(()=>$("copy").textContent="Copied").catch(()=>$("copy").textContent="Copy was blocked, select the text instead");
 });
 
-/* phone: swipe to move, pinch to zoom, tilt and hold to move */
+/* phone: swipe to move, pinch to zoom */
 {
   const walk=$("walk");let t0=null,pinch0=null;
   const dist=t=>Math.hypot(t[0].clientX-t[1].clientX,t[0].clientY-t[1].clientY);
@@ -543,27 +539,6 @@ $("suggest").addEventListener("submit",e=>{
       if(dy>0&&room.scrollTop<=2)exitGo("up");
       else if(dy<0&&room.scrollTop+room.clientHeight>=room.scrollHeight-2)exitGo("down")}
   },{passive:true});
-  // tilt
-  let on=false,base=null,dir=null,hold=0,last=0,lock=false;
-  const clear=()=>document.querySelectorAll(".exit.peek").forEach(b=>{b.classList.remove("peek");b.style.setProperty("--hold",0)});
-  const onOri=e=>{if(e.beta==null)return;if(!base){base=[e.beta,e.gamma];last=performance.now();return}
-    const now=performance.now(),dt=(now-last)/1000;last=now;
-    const gx=e.gamma-base[1],by=e.beta-base[0],room=$("room");
-    if(zoom<=1)room.style.transform=`translate(${Math.max(-12,Math.min(12,gx*.6))}px,${Math.max(-12,Math.min(12,by*.6))}px)`;
-    const mag=Math.max(Math.abs(gx),Math.abs(by));
-    if(lock){if(mag<7)lock=false;clear();return}
-    let d=null;if(zoom===1&&mag>13)d=Math.abs(gx)>Math.abs(by)?(gx>0?"right":"left"):(by<0?"up":"down");
-    if(d!==dir){clear();dir=d;hold=0}
-    if(!d)return;
-    const b=document.querySelector(`.exit.${d}[data-go]`);if(!b){dir=null;return}
-    b.classList.add("peek");hold+=dt*(mag>24?1.6:.8);b.style.setProperty("--hold",Math.min(1,hold));
-    if(hold>=1){lock=true;dir=null;hold=0;clear();room.style.transform="";go(b.dataset.go,d)}
-  };
-  $("tilt").onclick=async()=>{
-    if(on){on=false;removeEventListener("deviceorientation",onOri);clear();$("room").style.transform="";$("tilt").setAttribute("aria-pressed","false");return}
-    try{if(typeof DeviceOrientationEvent!=="undefined"&&DeviceOrientationEvent.requestPermission){const r=await DeviceOrientationEvent.requestPermission();if(r!=="granted")return}}catch(err){return}
-    on=true;base=null;addEventListener("deviceorientation",onOri);$("tilt").setAttribute("aria-pressed","true");
-  };
 }
 fetch("ideas.json").then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(build).catch(err=>{$("room").innerHTML="<p>Could not load the space.</p>";console.error(err)});
 }
