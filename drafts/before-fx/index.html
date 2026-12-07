@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CreativeEngagers</title>
+<meta name="description" content="A journey through the ideas, quotes, sources, people and works behind Saron Paz's PhD research, Alter.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+<style>
+/* VOICE a slow walk through a mind: one thing at a time, room to read and to interpret
+   IDEA a 1980s green-screen terminal: you stand on one screen, typed signposts point to the screens around it
+   PICTURE the screen itself, set large, arrows on every side naming where they lead
+   COLOUR phosphor green on black in every theme; tags like [QUOTE] instead of colours
+   TYPE VT323 only, the look of an old terminal
+   LAYOUT laptop: 3 by 3 compass, room in the middle; phone: room, then the signposts as a list */
+:root{color-scheme:dark;--bg:#071007;--ink:#39ff6a;--mute:#22a845;--line:#145c26;--card:#0c1d0e;--red:#39ff6a;--blue:#39ff6a;--yellow:#39ff6a;--blend:normal}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:22px/1.35 VT323,"Courier New",monospace;text-shadow:0 0 4px rgba(57,255,106,.45);background-image:repeating-linear-gradient(0deg,rgba(0,0,0,.22) 0 1px,transparent 1px 3px);background-attachment:fixed;min-height:100vh;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{font-family:inherit;font-weight:700;letter-spacing:0;line-height:1.15;margin:0;text-wrap:balance}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:3px dashed var(--ink);outline-offset:3px}
+.blob{mix-blend-mode:var(--blend)}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px;padding:12px max(16px,4vw);border-bottom:2px solid var(--ink)}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;cursor:pointer;background:none;border:0;padding:0}
+.logo svg{width:44px;height:30px;flex:none}
+.logo h1{font-size:30px}
+.logo h1::after{content:"_";animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.btn{border:2px solid var(--ink);background:var(--ink);color:var(--bg);text-shadow:none;padding:9px 20px;min-height:46px;font-weight:700;cursor:pointer;justify-self:start;text-decoration:none;display:inline-flex;align-items:center}
+.ghost{background:var(--bg);color:var(--ink)}
+.hdr{margin-inline-start:auto;display:flex;flex-wrap:wrap;gap:8px}
+.walk{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.1fr) minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto;gap:14px;padding:18px max(16px,3vw);min-height:0}
+.exit{display:flex;flex-direction:column;justify-content:center;gap:4px;border:2px solid var(--ink);background:var(--bg);border-radius:0;padding:12px 16px;cursor:pointer;text-align:start;min-height:84px;opacity:0;transform:translate(calc(var(--dx)*-10px),calc(var(--dy)*-10px));transition:opacity .5s ease,transform .5s ease,background .2s}
+.exit.in{opacity:1;transform:none}
+.exit:hover,.exit:focus-visible{background:var(--ink);color:var(--bg);text-shadow:none}
+.exit:hover small,.exit:focus-visible small{color:var(--bg)}
+.exit .arr{font-size:30px;line-height:1;font-weight:700}
+.exit b{font-weight:400;font-size:26px;line-height:1.1}
+.exit small{font-size:19px;color:var(--mute);display:flex;gap:6px;align-items:center}
+.exit small i{display:none;width:10px;height:10px;border-radius:50%;outline:1.5px solid var(--ink);flex:none}
+.exit.empty{visibility:hidden}
+.exit.up{grid-area:1/2}.exit.down{grid-area:3/2}.exit.left{grid-area:2/1}.exit.right{grid-area:2/3}
+.exit.ul{grid-area:1/1}.exit.ur{grid-area:1/3}.exit.dl{grid-area:3/1}.exit.dr{grid-area:3/3}
+.exit.up,.exit.down{align-items:center;text-align:center}
+.exit.left,.exit.right{align-self:center}
+.exit.right,.exit.ur,.exit.dr{align-items:flex-end;text-align:end}
+.room{grid-area:2/2;border:2px solid var(--ink);border-radius:0;padding:clamp(22px,3.4vw,52px);display:flex;flex-direction:column;justify-content:center;gap:16px;background:var(--fieldbg,var(--bg));color:var(--fieldink,var(--ink));overflow:auto;min-height:44vh;max-height:66vh}
+.room.go{animation:enter .55s ease both}
+@keyframes enter{from{opacity:0;transform:translate(calc(var(--fx)*40px),calc(var(--fy)*40px))}to{opacity:1;transform:none}}
+.mark{display:none}
+.room .kind{font-size:22px;margin:0;color:var(--mute)}
+.room h2{font-size:clamp(40px,4.4vw,64px);overflow-wrap:anywhere;font-weight:400}
+.room p{margin:0;max-width:62ch;font-size:clamp(22px,1.8vw,26px)}
+.room blockquote{margin:0;font-style:italic;font-weight:400;font-size:clamp(24px,2.6vw,36px);line-height:1.2;max-width:30ch}
+.room img{max-height:36vh;max-width:100%;object-fit:cover;border:2px solid currentColor;border-radius:0;align-self:flex-start}
+.room a{font-weight:600}
+.more{align-self:flex-start;background:none;border:2px solid currentColor;color:inherit;border-radius:0;padding:6px 14px;min-height:40px;font-weight:600;cursor:pointer}
+.trail{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:12px max(16px,3vw);border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);font-size:20px}
+.trail span{color:var(--mute);margin-inline-end:4px}
+.trail button{border:1.5px solid var(--ink);background:var(--bg);border-radius:0;padding:3px 12px;min-height:36px;cursor:pointer;font-size:20px}
+.trail button[aria-current]{background:var(--ink);color:var(--bg)}
+.small{font-size:19px;color:var(--mute)}
+.join,.add{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:24px 48px;padding:clamp(28px,4vw,56px) max(16px,4vw);border-bottom:2px solid var(--ink)}
+.join h2,.add h2,.grow h2{font-size:clamp(28px,3vw,40px);margin-bottom:12px}
+.join p,.add p{margin:0 0 10px;max-width:60ch}
+.kind{font-size:19px;color:var(--mute);margin:0}
+form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+form label{display:grid;gap:4px;font-size:20px}
+form .wide{grid-column:1/-1}
+form input,form select,form textarea{font-size:20px;font-weight:400;border:2px solid var(--ink);border-radius:0;background:var(--bg);padding:9px 12px;min-height:46px;width:100%}
+form textarea{min-height:96px;resize:vertical}
+.paths{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;grid-column:1/-1}
+.paths label{border:2px solid var(--line);border-radius:0;padding:12px 14px;cursor:pointer;display:flex;gap:10px;align-items:flex-start;font-weight:400}
+.paths label:has(input:checked){border-color:var(--ink)}
+.paths input,.agree input{width:20px;height:20px;min-height:0;margin-top:3px;accent-color:#39ff6a;flex:none}
+.agree{display:flex!important;gap:10px;align-items:flex-start;font-weight:400!important}
+#out,#jout{grid-column:1/-1;display:none;gap:8px}
+#out.on,#jout.on{display:grid}
+.body{white-space:pre-line}
+.zbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding:10px max(16px,3vw) 0;font-size:20px}
+.zbar span{color:var(--mute)}
+.zbar button{border:2px solid var(--ink);background:var(--bg);border-radius:0;min-width:46px;min-height:40px;padding:2px 12px;cursor:pointer;font-size:22px}
+.zbar button[aria-pressed=true]{background:var(--ink);color:var(--bg);text-shadow:none}
+.zbar .lvl{min-width:auto}
+@media(max-width:600px){.zbar{gap:6px;flex-wrap:nowrap}.zbar button{min-height:36px;padding:0 8px;font-size:19px}.zbar>span{display:none}.zbar [data-z][aria-pressed=false]{display:none}.zbar [data-z][aria-pressed=true]{flex:1}
+ .zbar [data-z][aria-pressed=true]{background:var(--bg);color:var(--ink);text-shadow:inherit}}
+#key{display:none;margin:0 max(16px,3vw);font-size:19px}
+#key.on{display:block}
+.walk.solo .room{grid-area:1/1/4/4;max-height:none;min-height:60vh;justify-content:flex-start}
+.walk.close .room p,.walk.close .room .body{font-size:clamp(26px,2.4vw,32px);max-width:56ch}
+.land{width:100%;height:min(68vh,760px);border:1px dashed var(--line);touch-action:none}
+.land svg{width:100%;height:100%;display:block;cursor:grab;font-family:VT323,monospace}
+.land text{fill:var(--ink);paint-order:stroke;stroke:var(--bg);stroke-width:.25em;pointer-events:none}
+.land text.rl{fill:var(--mute)}
+@media(max-width:600px){.land text.rl{display:none}}
+.land .nd{cursor:pointer}
+.land .nd:hover circle,.land .nd:hover rect,.land .nd:hover polygon,.land .nd:focus-visible circle{fill:var(--ink);stroke-width:4}
+.land .nd.here circle,.land .nd.here rect,.land .nd.here polygon{animation:blink 1s steps(1) infinite}
+.land .isl{fill:rgba(57,255,106,.025);stroke:var(--line)}
+.land .isl.on{fill:rgba(57,255,106,.06);stroke:var(--mute)}
+.room.zout{animation:zout .6s ease both}.room.zin{animation:zin .6s ease both}
+@keyframes zout{from{opacity:0;transform:scale(1.18)}to{opacity:1;transform:none}}
+@keyframes zin{from{opacity:0;transform:scale(.85)}to{opacity:1;transform:none}}
+.map{font:clamp(17px,1.9vw,22px)/1.3 VT323,monospace;white-space:pre;overflow-x:auto;margin:0}
+.map button{font:inherit;background:none;border:0;padding:0 2px;color:inherit;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.map button:hover,.map button:focus-visible{background:var(--ink);color:var(--bg);text-shadow:none}
+.map .here{background:var(--ink);color:var(--bg);text-shadow:none;padding:0 4px}
+.map .dim{color:var(--mute)}
+.exit .sym{font-size:19px;letter-spacing:1px}
+.exit.r-leads{border-width:4px;border-style:solid}
+.exit.r-opp{border-width:6px;border-style:double}
+.exit.r-ex{border-width:3px;border-style:dotted}
+.exit.r-src{border-width:2px;border-style:dashed}
+.exit.r-src b{text-decoration:underline wavy;text-underline-offset:5px;text-decoration-thickness:1px}
+.exit.r-ask{border-width:2px;border-style:dashed;border-radius:0 18px 0 18px}
+.exit.r-echo{border-width:1px;border-style:dashed}
+.diagram{white-space:pre;font:clamp(14px,2.6vw,20px)/1.15 VT323,monospace;margin:14px 0;max-width:100%}
+pre{overflow-x:auto;margin:0;background:var(--card);border-inline-start:6px solid var(--ink);padding:16px;font:19px/1.3 VT323,monospace;white-space:pre-wrap}
+.grow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:24px 48px;padding:clamp(28px,4vw,56px) max(16px,4vw);border-bottom:2px solid var(--ink)}
+.grow ol{margin:0;padding-inline-start:20px}
+.grow li{margin-bottom:8px}
+
+footer{padding:18px max(16px,4vw);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;font-size:20px;color:var(--mute)}
+@media(max-width:860px){
+ /* phone: the place fills the screen; its neighbours peek in from the four edges */
+ .walk{display:block;position:relative;padding:0;margin:8px 10px;height:calc(100svh - 150px);min-height:440px;touch-action:pan-y}
+ .room{position:absolute;inset:36px 34px;min-height:0;max-height:none;padding:20px 18px;justify-content:flex-start;gap:12px;transition:transform .25s ease-out}
+ .walk.solo .room{inset:0}
+ .room h2{font-size:clamp(32px,9vw,44px)}
+ .exit{position:absolute;min-height:0;padding:0 8px;gap:6px;flex-direction:row!important;align-items:center!important;justify-content:center;text-align:center!important;overflow:hidden;white-space:nowrap;font-size:17px;
+   background:linear-gradient(var(--ink),var(--ink)) no-repeat left/calc(var(--hold,0)*100%) 100%,var(--bg)}
+ .exit .arr{font-size:20px;flex:none}
+ .exit .t{display:flex;flex-direction:row;gap:8px;align-items:center;overflow:hidden;min-width:0}
+ .exit b{font-size:19px;overflow:hidden;text-overflow:ellipsis}
+ .exit small{font-size:15px;flex:none}
+ .exit small .lbl{display:none}
+ .exit.up{top:0;left:34px;right:34px;height:32px}
+ .exit.down{bottom:0;left:34px;right:34px;height:32px}
+ .exit.left,.exit.right{top:36px;bottom:36px;width:30px;writing-mode:vertical-rl;align-self:auto}
+ .exit.left{left:0;transform:rotate(180deg)}.exit.right{right:0}
+ .exit.left.in{transform:rotate(180deg)}
+ .exit.ul,.exit.ur,.exit.dl,.exit.dr{display:none}
+ .exit.left .arr,.exit.right .arr{display:none}
+ .room .more{font-size:18px}
+ .join,.add,.grow{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){
+ header{padding:8px 12px;gap:8px}.logo h1{font-size:24px}
+ .hdr .btn{min-height:36px;padding:2px 10px;font-size:18px}
+ .trail{font-size:17px;padding:8px 12px}.trail button{font-size:17px;min-height:32px;padding:2px 8px}}
+@media(max-width:600px){form,.paths{grid-template-columns:minmax(0,1fr)}.hdr{margin-inline-start:0}}
+@media(prefers-reduced-motion:reduce){.logo h1::after{animation:none}.exit{transition:none;opacity:1;transform:none}.room.go{animation:none}}
+</style>
+</head>
+<body>
+<header>
+  <button class="logo" id="home" aria-label="Back to the start">
+    <h1>CreativeEngagers</h1>
+  </button>
+  <div class="hdr">
+    <button class="btn ghost" id="surprise">Somewhere random</button>
+    <a class="btn" href="#join" id="joinbtn">Join the community</a>
+  </div>
+</header>
+
+<div class="zbar" role="toolbar" aria-label="Zoom">
+  <span>ZOOM&gt;</span>
+  <button id="zin" aria-label="Zoom in">[+]</button>
+  <button class="lvl" data-z="0">CLOSE</button><button class="lvl" data-z="1">READ</button><button class="lvl" data-z="2">AROUND</button><button class="lvl" data-z="3">BRANCH</button><button class="lvl" data-z="4">ALL</button>
+  <button id="zout" aria-label="Zoom out">[-]</button>
+  <button id="keybtn" class="lvl" aria-expanded="false">KEY</button>
+</div>
+<pre class="map" id="key" aria-label="Kinds of relation"></pre>
+<main class="walk" id="walk" aria-live="polite">
+  <article class="room" id="room"><p class="kind">Loading…</p></article>
+</main>
+<nav class="trail" id="trail" aria-label="Your path"></nav>
+
+<section class="join" id="join">
+  <div>
+    <h2>Join the community</h2>
+    <p>You join with a project. It can be something you already made, or something you imagine and have not made yet.</p>
+    <p>Either way it becomes a work on the map, near the ideas it touches, so others wandering here can find you.</p>
+    <p class="kind">We read every project before it appears. Your name and email are never shown unless you say so.</p>
+  </div>
+  <form id="joinform">
+    <div class="paths" role="radiogroup" aria-label="Which project">
+      <label><input type="radio" name="kind" value="made" checked><span><b>A project I made</b><br><span class="small kind">Something that exists, even as a prototype.</span></span></label>
+      <label><input type="radio" name="kind" value="future"><span><b>A project I imagine</b><br><span class="small kind">An idea for a project, not made yet.</span></span></label>
+    </div>
+    <label>Project name<input id="j-title" required></label>
+    <label>Your name<input id="j-name" autocomplete="name" required></label>
+    <label class="wide"><span id="j-desc-label">What is it, and how did you make it</span><textarea id="j-desc" required></textarea></label>
+    <label class="wide">Which idea on the map is it close to (optional)<input id="j-near" list="titles" placeholder="Start typing, e.g. Human and machine"></label>
+    <label>Email<input id="j-email" type="email" autocomplete="email" required></label>
+    <label>Link (optional)<input id="j-link" inputmode="url"></label>
+    <label class="wide agree"><input type="checkbox" id="j-public"><span>Show my name with the project on the map.</span></label>
+    <button class="btn">Prepare my request</button>
+    <div id="jout" role="status">
+      <p class="kind">Copy this and send it to creativeengagers@gmail.com. A direct send button comes with the live site.</p>
+      <pre id="jout-text"></pre>
+      <button class="btn" type="button" id="jcopy">Copy</button>
+    </div>
+  </form>
+</section>
+
+<section class="add" id="add">
+  <div>
+    <h2>Suggest an idea</h2>
+    <p>Most of this space is the ground of one research project. A small part grows from others: an idea, a quote, a source or a work that belongs near something already here.</p>
+    <p>A good addition sits in the in-between: it links two fields that rarely meet, it was made or thought through by doing, and it puts people at the centre.</p>
+    <p class="kind">Suggestions are read before they appear, and your name shows only if you give it.</p>
+  </div>
+  <form id="suggest">
+    <label>What is it<input id="s-title" required placeholder="A title, a name, a book"></label>
+    <label>Kind<select id="s-type"><option value="idea">Idea</option><option value="quote">Quote</option><option value="source">Source</option><option value="work">Work or project</option></select></label>
+    <label class="wide">Near which entry<input id="s-near" list="titles" required placeholder="Start typing, e.g. Liminal states"><datalist id="titles"></datalist></label>
+    <label class="wide">Why does it belong there<textarea id="s-why" required placeholder="One or two sentences on the connection"></textarea></label>
+    <label>Your name (optional)<input id="s-name" autocomplete="name"></label>
+    <label>Link (optional)<input id="s-link" inputmode="url"></label>
+    <button class="btn">Prepare my suggestion</button>
+    <div id="out" role="status">
+      <p class="kind">Copy this and send it to creativeengagers@gmail.com. A direct send button comes with the live site.</p>
+      <pre id="out-text"></pre>
+      <button class="btn" type="button" id="copy">Copy</button>
+    </div>
+  </form>
+</section>
+
+<section class="grow">
+  <div>
+    <h2>How this space grows</h2>
+    <ol>
+      <li>Every idea, quote, source or work is one entry in <b>ideas.json</b>.</li>
+      <li><b>parent</b> sets its branch. <b>links</b> connects it to anything else on the map, and the line shows both ways. <b>rel</b> names the kind of link: leads, opposite, example, draws-on, part-of, asks or echo.</li>
+      <li>Entries with the same name connect by themselves, like VR under Technology and VR under Alternative.</li>
+      <li>Saron can also just send a thought, a quote or a link in the chat, and it goes onto the map with its connections.</li>
+    </ol>
+  </div>
+  <pre id="sample"></pre>
+</section>
+
+<footer>
+  <span>CreativeEngagers · a research space by Saron Paz</span>
+  <span>creativeengagers@gmail.com · <a href="https://saronpaz.com">saronpaz.com</a></span>
+</footer>
+
+<script>
+{
+const TYPES={root:"START",circle:"CIRCLE",idea:"IDEA",quote:"QUOTE",source:"SOURCE",note:"NOTE",work:"WORK",person:"PERSON",question:"QUESTION"};
+const DOT={quote:"var(--red)",source:"var(--blue)",work:"var(--yellow)",person:"var(--ink)",note:"var(--ink)",idea:"var(--bg)",root:"var(--ink)"};
+const COL={red:"var(--red)",blue:"var(--blue)",yellow:"var(--yellow)"};
+const FIELD={quote:["var(--red)","#111"],source:["var(--blue)","#fff"],work:["var(--yellow)","#111"],person:["var(--ink)","var(--bg)"],root:["var(--ink)","var(--bg)"]};
+const DIRS=[["up","↑",0,-1],["right","→",1,0],["down","↓",0,1],["left","←",-1,0],["ur","↗",1,-1],["dr","↘",1,1],["dl","↙",-1,1],["ul","↖",-1,-1]];
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const norm=s=>s.toLowerCase().replace(/\(.*?\)/g,"").replace(/[^a-z0-9]+/g," ").trim();
+const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const $=id=>document.getElementById(id);
+const REL={
+ leads:{f:"leads to",b:"comes from",sym:"══>",bs:"<══",cls:"r-leads"},
+ opposite:{f:"in tension with",b:"in tension with",sym:"<─>",bs:"<─>",cls:"r-opp"},
+ example:{f:"an example of",b:"shown in",sym:"··>",bs:"<··",cls:"r-ex"},
+ "draws-on":{f:"draws on",b:"feeds",sym:"~~>",bs:"<~~",cls:"r-src"},
+ "part-of":{f:"part of",b:"includes",sym:"─┤",bs:"├─",cls:""},
+ asks:{f:"asks about",b:"asked by",sym:"?─>",bs:"<─?",cls:"r-ask"},
+ echo:{f:"echoes",b:"echoes",sym:"- -",bs:"- -",cls:"r-echo"}};
+const INV={from:"leads","shown-in":"example",feeds:"draws-on",includes:"part-of","asked-by":"asks"};
+const ORDER=["part-of","leads","opposite","asks","example","draws-on","echo"];
+let relOf=function(a,b){
+  if(byId[a].parent===b)return{k:"part-of",d:"f"};
+  if(byId[b].parent===a)return{k:"part-of",d:"b"};
+  let r=(byId[a].rel||{})[b];if(r)return INV[r]?{k:INV[r],d:"b"}:{k:r,d:"f"};
+  r=(byId[b].rel||{})[a];if(r)return INV[r]?{k:INV[r],d:"f"}:{k:r,d:"b"};
+  return{k:"echo",d:"f"};
+}
+const relLabel=x=>REL[x.k][x.d];
+const _relOf=relOf;relOf=(a,b)=>{const r=_relOf(a,b);if(r.k==="echo"||r.k==="opposite")r.d="f";return r};
+const relSym=x=>x.d==="f"?REL[x.k].sym:REL[x.k].bs;
+const ZN=["CLOSE","READ","AROUND","BRANCH","ALL"];let zoom=1;
+const PHONE=matchMedia("(max-width:860px)");
+let N=[],byId={},kids={},cross={},cur="creativeengagers",page=0,trail=[],arrivedFrom=null,timers=[];
+const dotOf=n=>n.type==="circle"?COL[n.color]:DOT[n.type]||"var(--bg)";
+const whyOf=(a,b)=>(byId[a]?.why||{})[b]||(byId[b]?.why||{})[a]||"";
+
+function build(data){
+  N=data.nodes;N.forEach(n=>{byId[n.id]=n;cross[n.id]=new Set()});
+  N.forEach(n=>{if(n.parent&&byId[n.parent])(kids[n.parent]=kids[n.parent]||[]).push(n.id);(n.links||[]).forEach(l=>{if(byId[l]&&l!==n.id){cross[n.id].add(l);cross[l].add(n.id)}})});
+  const same={};N.forEach(n=>{if(n.type==="root")return;const k=norm(n.title);if(k.length<2)return;(same[k]=same[k]||[]).push(n.id)});
+  Object.values(same).forEach(ids=>{if(ids.length>1&&ids.length<8)ids.forEach(a=>ids.forEach(b=>{if(a!==b)cross[a].add(b)}))});
+  for(const k in cross)cross[k]=[...cross[k]].filter(x=>x!==byId[k].parent&&!(kids[k]||[]).includes(x));
+  $("titles").innerHTML=[...new Set(N.map(n=>n.title))].sort().map(t=>`<option value="${esc(t)}">`).join("");
+  $("sample").textContent=JSON.stringify({id:"liminality",title:"Liminality",type:"idea",parent:"notes",text:"A few sentences about the idea.",links:["the-in-between","liminal-states"]},null,2);
+  const h=location.hash.replace(/^#n-/,"");go(byId[h]?h:"creativeengagers",null);
+}
+
+function exitsOf(id){
+  const others=[...(kids[id]||[]).map(k=>({id:k,rel:"inside"})),...cross[id].map(k=>({id:k,rel:"linked"}))];
+  others.forEach(o=>o.r=relOf(id,o.id));
+  const w=o=>ORDER.indexOf(o.r.k)*2+(o.r.d==="b"?1:0)+(o.rel==="inside"?-0.5:0);
+  others.sort((a,b)=>w(a)-w(b));
+  const g={};others.forEach(o=>{const k=o.r.k+o.r.d;(g[k]=g[k]||[]).push(o)});
+  const gs=Object.values(g),mixed=[];for(let i=0;mixed.length<others.length;i++)gs.forEach(x=>{if(x[i])mixed.push(x[i])});
+  others.splice(0,others.length,...mixed);
+  const per=PHONE.matches?3:7,pages=Math.max(1,Math.ceil(others.length/per));
+  return{list:others.slice((page%pages)*per,(page%pages)*per+per),pages,total:others.length};
+}
+
+function go(id,dir){
+  const n=byId[id];if(!n)return;
+  if(id!==cur)page=0;
+  arrivedFrom=dir?{from:cur,dir}:null;cur=id;
+  const i=trail.indexOf(id);if(i>=0)trail=trail.slice(0,i+1);else trail.push(id);if(trail.length>14)trail=trail.slice(-14);
+  if(location.hash!=="#n-"+id)history.replaceState(null,"","#n-"+id);
+  render(dir);
+}
+
+function count(id){return(kids[id]||[]).reduce((s,k)=>s+1+count(k),0)}
+const SVGNS="http://www.w3.org/2000/svg";
+let POS=null,ISL=[],cam=null,camAnim=0;
+const short=(t,n)=>t.length>n?t.slice(0,n-1)+"…":t;
+function topOf(id){let t=id;while(byId[t].parent&&byId[t].parent!=="creativeengagers"&&byId[byId[t].parent])t=byId[t].parent;return t}
+function layout(){
+  POS={};ISL=[];const root="creativeengagers";
+  const tops=(kids[root]||[]).slice();
+  tops.forEach(t=>{
+    // radial tree inside the island: each leaf gets a slice, a parent sits in the middle of its children
+    const leaves={},dep={};let maxD=0;
+    const walkL=(id,d)=>{dep[id]=d;maxD=Math.max(maxD,d);const ks=kids[id]||[];leaves[id]=ks.length?ks.reduce((s,k)=>s+walkL(k,d+1),0):1;return leaves[id]};
+    walkL(t,0);
+    const perDepth={};for(const id in dep)perDepth[dep[id]]=(perDepth[dep[id]]||0)+1;
+    let r=0;const R=[0];for(let d=1;d<=maxD;d++){r=Math.max(r+230,leaves[t]*105/(2*Math.PI)*(d===maxD?1:d/maxD),perDepth[d]*105/(2*Math.PI));R[d]=r}
+    const local={};
+    const place=(id,a0,a1)=>{const a=(a0+a1)/2,d=dep[id];local[id]=d?[Math.cos(a)*R[d],Math.sin(a)*R[d]]:[0,0];
+      let c=a0;(kids[id]||[]).forEach(k=>{const w=(a1-a0)*leaves[k]/leaves[id];place(k,c,c+w);c+=w})};
+    place(t,-Math.PI/2,1.5*Math.PI);
+    ISL.push({id:t,r:r+140,local,n:1+count(t)});
+  });
+  // place islands on a spiral, big ones first, without overlap
+  ISL.sort((a,b)=>b.r-a.r);const placed=[];
+  ISL.forEach((s,i)=>{
+    if(!i){s.x=0;s.y=0}else{for(let a=0,rr=0;;a+=0.35,rr+=14){const x=Math.cos(a)*rr,y=Math.sin(a)*rr*0.8;
+      if(placed.every(p=>Math.hypot(p.x-x,p.y-y)>p.r+s.r+60)){s.x=x;s.y=y;break}}}
+    placed.push(s);for(const id in s.local)POS[id]=[s.x+s.local[id][0],s.y+s.local[id][1]];
+  });
+  POS[root]=[0,0];
+}
+function bboxOf(ids,pad){let x0=1e9,y0=1e9,x1=-1e9,y1=-1e9;ids.forEach(i=>{const p=POS[i];if(!p)return;x0=Math.min(x0,p[0]);y0=Math.min(y0,p[1]);x1=Math.max(x1,p[0]);y1=Math.max(y1,p[1])});
+  return[x0-pad,y0-pad,x1-x0+2*pad,y1-y0+2*pad]}
+function fit(b,W,H){const s=Math.max(b[2]/W,b[3]/H);const w=W*s,h=H*s;return[b[0]-(w-b[2])/2,b[1]-(h-b[3])/2,w,h]}
+const LINE={"part-of":{w:1.5,dash:""},leads:{w:4,dash:""},opposite:{w:7,dash:"",dbl:1},example:{w:2.5,dash:"1 7"},"draws-on":{w:2,dash:"",wave:1},asks:{w:2,dash:"12 7"},echo:{w:1.5,dash:"4 7",op:.55}};
+function wavePath(x1,y1,x2,y2,amp){const dx=x2-x1,dy=y2-y1,L=Math.hypot(dx,dy)||1,nx=-dy/L,ny=dx/L,steps=Math.max(4,Math.round(L/26));let d=`M${x1},${y1}`;
+  for(let i=1;i<=steps;i++){const t=i/steps,s=(i%2?1:-1)*amp;d+=` Q${x1+dx*(t-.5/steps)+nx*s},${y1+dy*(t-.5/steps)+ny*s} ${x1+dx*t},${y1+dy*t}`}return d}
+function edge(g,a,b,r,u){const L=LINE[r.k]||LINE.echo,[x1,y1]=a,[x2,y2]=b,sw=L.w*u;
+  const mk=(tag,at)=>{const e=document.createElementNS(SVGNS,tag);for(const k in at)e.setAttribute(k,at[k]);g.appendChild(e);return e};
+  const base={stroke:"var(--ink)",fill:"none","stroke-width":sw,"stroke-linecap":"round",opacity:L.op||.9};
+  if(L.dash)base["stroke-dasharray"]=L.dash.split(" ").map(v=>v*u).join(" ");
+  if(L.wave)mk("path",{...base,d:wavePath(x1,y1,x2,y2,6*u)});else mk("line",{...base,x1,y1,x2,y2});
+  if(L.dbl)mk("line",{x1,y1,x2,y2,stroke:"var(--bg)","stroke-width":sw*.4});
+  if(r.k==="leads"){const ang=Math.atan2(y2-y1,x2-x1)+(r.d==="b"?Math.PI:0),[tx,ty]=r.d==="b"?[x1+(x2-x1)*.25,y1+(y2-y1)*.25]:[x1+(x2-x1)*.75,y1+(y2-y1)*.75],s=12*u;
+    mk("path",{d:`M${tx+Math.cos(ang)*s},${ty+Math.sin(ang)*s} L${tx+Math.cos(ang+2.5)*s},${ty+Math.sin(ang+2.5)*s} L${tx+Math.cos(ang-2.5)*s},${ty+Math.sin(ang-2.5)*s}Z`,fill:"var(--ink)"})}
+}
+function node(g,id,x,y,u,o){
+  const n=byId[id],a=document.createElementNS(SVGNS,"g");a.setAttribute("class","nd"+(id===cur?" here":""));a.dataset.land=id;
+  a.setAttribute("tabindex","0");a.setAttribute("role","button");a.setAttribute("aria-label",n.title);
+  const t=document.createElementNS(SVGNS,"title");t.textContent=n.title+" ["+(TYPES[n.type]||"")+"]";a.appendChild(t);
+  const sz=(o.dot||4)*u,sh=document.createElementNS(SVGNS,n.type==="work"||n.type==="note"?"rect":n.type==="question"?"polygon":"circle");
+  if(sh.tagName==="rect"){sh.setAttribute("x",x-sz);sh.setAttribute("y",y-sz);sh.setAttribute("width",2*sz);sh.setAttribute("height",2*sz)}
+  else if(sh.tagName==="polygon")sh.setAttribute("points",`${x},${y-sz*1.3} ${x+sz*1.3},${y} ${x},${y+sz*1.3} ${x-sz*1.3},${y}`);
+  else{sh.setAttribute("cx",x);sh.setAttribute("cy",y);sh.setAttribute("r",sz)}
+  sh.setAttribute("fill",n.type==="source"||n.type==="person"?"var(--bg)":"var(--ink)");sh.setAttribute("stroke","var(--ink)");sh.setAttribute("stroke-width",1.5*u);a.appendChild(sh);
+  if(o.label){const tx=document.createElementNS(SVGNS,"text");tx.setAttribute("x",x);tx.setAttribute("y",y+sz+(o.fs||16)*u*1.05);tx.setAttribute("text-anchor","middle");
+    tx.setAttribute("font-size",(o.fs||16)*u);tx.textContent=o.label;a.appendChild(tx)}
+  g.appendChild(a);return a;
+}
+function renderMap(){
+  if(!POS)layout();
+  const n=byId[cur],room=$("room");
+  const hint=zoom===2?"AROUND · the places this one touches, and how":zoom===3?"BRANCH · the island this place sits on":"ALL · the whole landscape";
+  room.innerHTML=`<p class="kind">ZOOM: ${hint}</p><div class="land"><svg id="land" role="group" aria-label="${esc(hint)}"></svg></div><p class="small">${zoom===2?"Pick a place to step to it.":"Pick a place to fly to it; pick it again to come closer."} ${PHONE.matches?"Drag to look around, pinch to zoom.":"Drag to look around, scroll to zoom."}</p>`;
+  const svg=$("land"),W=svg.clientWidth||900,H=svg.clientHeight||600,g=document.createElementNS(SVGNS,"g");svg.appendChild(g);
+  let vb;
+  if(zoom===2){
+    // a local constellation around the current place
+    const ex=[...(n.parent&&byId[n.parent]?[n.parent]:[]),...(kids[cur]||[]),...cross[cur]].map(id=>({id,r:relOf(cur,id)}));
+    const SECT={"part-of|f":-90,"part-of|b":90,"leads|f":0,"leads|b":180,"opposite|f":30,"asks|f":-30,"asks|b":-150,"example|f":-60,"example|b":135,"draws-on|f":-120,"draws-on|b":45,"echo|f":150};
+    const grp={};ex.forEach(x=>{const k=x.r.k+"|"+x.r.d;(grp[k]=grp[k]||[]).push(x)});
+    const u=1,mob=W<600,rx=W/2-(mob?70:150),ry=H/2-(mob?50:60);
+    const keysG=Object.keys(grp).sort((p,q)=>(ORDER.indexOf(p.split("|")[0])*2+(p.endsWith("b")?1:0))-(ORDER.indexOf(q.split("|")[0])*2+(q.endsWith("b")?1:0)));
+    const tot=ex.length||1,pts=[];let a0=-Math.PI/2-(grp[keysG[0]]?.length||1)/tot*Math.PI;
+    keysG.forEach(k=>{const xs=grp[k],arc=2*Math.PI*xs.length/tot;
+      xs.forEach((x,i)=>{const a=a0+arc*(i+.5)/xs.length,rr=xs.length>3&&i%2?.66:1;pts.push({...x,p:[Math.cos(a)*rx*rr,Math.sin(a)*ry*rr]})});a0+=arc});
+    pts.forEach(x=>edge(g,[0,0],x.p,x.r,u));
+    pts.forEach(x=>node(g,x.id,x.p[0],x.p[1],u,{dot:6,label:short(byId[x.id].title,mob?16:24),fs:mob?14:18}));
+    pts.forEach(x=>{const mx=x.p[0]*.5,my=x.p[1]*.5,t=document.createElementNS(SVGNS,"text");t.setAttribute("x",mx);t.setAttribute("y",my-6*u);t.setAttribute("text-anchor","middle");t.setAttribute("font-size",(mob?11:14)*u);t.setAttribute("class","rl");t.textContent=relLabel(x.r);g.insertBefore(t,g.firstChild)});
+    node(g,cur,0,0,u,{dot:12,label:n.title.toUpperCase(),fs:mob?18:26});
+    vb=[-W/2,-H/2,W,H];
+  }else{
+    const top=topOf(cur),isl=ISL.find(s=>s.id===top);
+    vb=zoom===3?fit([isl.x-isl.r,isl.y-isl.r,2*isl.r,2*isl.r],W,H):fit(bboxOf(ISL.flatMap(s=>[[s.x-s.r,s.y-s.r],[s.x+s.r,s.y+s.r]]).map((p,i)=>{POS["__"+i]=p;return"__"+i}),40),W,H);
+    const u=vb[2]/W;
+    // island grounds
+    ISL.forEach(s=>{const c=document.createElementNS(SVGNS,"circle");c.setAttribute("cx",s.x);c.setAttribute("cy",s.y);c.setAttribute("r",s.r);c.setAttribute("class","isl"+(s.id===top?" on":""));c.setAttribute("stroke-width",1.2*u);c.setAttribute("stroke-dasharray",`${2*u} ${6*u}`);g.appendChild(c)});
+    // tree lines
+    N.forEach(m=>{if(m.parent&&POS[m.parent]&&POS[m.id]&&m.parent!=="creativeengagers"){const inTop=topOf(m.id)===top;if(zoom===4||inTop){const l=document.createElementNS(SVGNS,"line");const[a,b]=[POS[m.parent],POS[m.id]];l.setAttribute("x1",a[0]);l.setAttribute("y1",a[1]);l.setAttribute("x2",b[0]);l.setAttribute("y2",b[1]);l.setAttribute("stroke","var(--line)");l.setAttribute("stroke-width",1.2*u);g.appendChild(l)}}});
+    // relations of the current place, in their own line styles
+    cross[cur].forEach(o=>{if(POS[o])edge(g,POS[cur],POS[o],relOf(cur,o),u*.8)});
+    N.forEach(m=>{if(!POS[m.id]||m.id==="creativeengagers")return;const inTop=topOf(m.id)===top,isTop=m.id===topOf(m.id),linked=cross[cur].includes(m.id);
+      const lab=zoom===3?(inTop||linked?short(m.title,24):""):(isTop?m.title.toUpperCase():linked||m.id===cur?short(m.title,24):"");
+      node(g,m.id,POS[m.id][0],POS[m.id][1],u,{dot:zoom===4?(isTop?5:2.5):(inTop?4.5:2.5),label:lab,fs:zoom===4&&isTop?17:15})});
+    for(const k in POS)if(k.startsWith("__"))delete POS[k];
+  }
+  const here=g.querySelector(".nd.here");if(here)g.appendChild(here);
+  // camera: fly from the last view
+  const from=cam&&cam.z!==zoom?null:cam&&cam.vb;cam={vb,z:zoom};setVB(svg,from||vb);if(from)fly(svg,from,vb);
+  pan(svg);
+  room.classList.remove("go","zout","zin");void room.offsetWidth;room.classList.add(lastZ!==null&&lastZ<zoom?"zout":lastZ!==null&&lastZ>zoom?"zin":"go");lastZ=zoom;
+}
+let lastZ=null;
+function setVB(svg,v){svg.setAttribute("viewBox",v.join(" "))}
+function fly(svg,a,b){cancelAnimationFrame(camAnim);const t0=performance.now(),D=reduce?0:700;
+  const step=t=>{const k=D?Math.min(1,(t-t0)/D):1,e=k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;setVB(svg,a.map((v,i)=>v+(b[i]-v)*e));if(k<1)camAnim=requestAnimationFrame(step)};camAnim=requestAnimationFrame(step)}
+function pan(svg){let drag=null;const pts=new Map();let p0=null;
+  svg.addEventListener("pointerdown",e=>{pts.set(e.pointerId,[e.clientX,e.clientY]);if(pts.size===2){drag=null;const[a,b]=[...pts.values()];p0={d:Math.hypot(a[0]-b[0],a[1]-b[1]),vb:svg.getAttribute("viewBox").split(" ").map(Number),m:[(a[0]+b[0])/2,(a[1]+b[1])/2]}}});
+  svg.addEventListener("pointermove",e=>{if(!pts.has(e.pointerId))return;pts.set(e.pointerId,[e.clientX,e.clientY]);if(p0&&pts.size===2){const[a,b]=[...pts.values()],f=p0.d/Math.max(1,Math.hypot(a[0]-b[0],a[1]-b[1])),r=svg.getBoundingClientRect(),v=p0.vb,
+    px=v[0]+(p0.m[0]-r.left)/r.width*v[2],py=v[1]+(p0.m[1]-r.top)/r.height*v[3];const nv=[px-(px-v[0])*f,py-(py-v[1])*f,v[2]*f,v[3]*f];setVB(svg,nv);cam.vb=nv}});
+  const up=e=>{pts.delete(e.pointerId);if(pts.size<2)p0=null};svg.addEventListener("pointerup",up);svg.addEventListener("pointercancel",up);
+  svg.onpointerdown=e=>{if(e.target.closest(".nd"))return;drag={x:e.clientX,y:e.clientY,vb:svg.getAttribute("viewBox").split(" ").map(Number)};svg.setPointerCapture(e.pointerId)};
+  svg.onpointermove=e=>{if(!drag||p0)return;const s=drag.vb[2]/svg.clientWidth;setVB(svg,[drag.vb[0]-(e.clientX-drag.x)*s,drag.vb[1]-(e.clientY-drag.y)*s,drag.vb[2],drag.vb[3]])};
+  svg.onpointerup=()=>{if(drag)cam.vb=svg.getAttribute("viewBox").split(" ").map(Number);drag=null};
+  svg.onwheel=e=>{e.preventDefault();const v=svg.getAttribute("viewBox").split(" ").map(Number),f=e.deltaY>0?1.15:1/1.15,r=svg.getBoundingClientRect(),
+    px=v[0]+(e.clientX-r.left)/r.width*v[2],py=v[1]+(e.clientY-r.top)/r.height*v[3];
+    const nv=[px-(px-v[0])*f,py-(py-v[1])*f,v[2]*f,v[3]*f];setVB(svg,nv);cam.vb=nv;};
+}
+const cam0=svg=>svg.clientWidth*2;
+
+function render(dir){
+  timers.forEach(clearTimeout);timers=[];
+  const n=byId[cur],room=$("room"),walk=$("walk");
+  walk.classList.toggle("solo",zoom!==1);walk.classList.toggle("close",zoom===0);
+  document.querySelectorAll(".zbar [data-z]").forEach(b=>b.setAttribute("aria-pressed",String(+b.dataset.z===zoom)));
+  if(zoom>=2){walk.querySelectorAll(".exit").forEach(e=>e.remove());renderMap();
+    $("trail").innerHTML=`<span>PATH&gt;</span>`+trail.map(t=>`<button data-trail="${esc(t)}"${t===cur?' aria-current="step"':""}>${esc(byId[t].title)}</button>`).join("");return}
+  const [bg,fg]=["var(--bg)","var(--ink)"];
+  room.style.setProperty("--fieldbg",bg);room.style.setProperty("--fieldink",fg);
+  const d=DIRS.find(x=>x[0]===dir);room.style.setProperty("--fx",d?d[2]:0);room.style.setProperty("--fy",d?d[3]:0);
+  const q=n.type==="quote"&&(n.text||"").match(/^(.*)\((.*)\)\s*$/);
+  const why=arrivedFrom&&whyOf(arrivedFrom.from,cur);
+  const ex=exitsOf(cur);
+  room.innerHTML=`<p class="kind">[${esc(TYPES[n.type]||"")}]${n.year?" · "+esc(n.year):""}${n.by?" · "+esc(n.by):""}${n.draft?" · draft":""}</p>
+    <h2>${esc(n.title)}</h2>
+    ${n.img?`<img src="${esc(n.img)}" alt="${esc(n.title)}">`:""}
+    ${q?`<blockquote>${esc(q[1])}</blockquote><p>${esc(q[2])}</p>`:n.text?`<p class="body">${esc(n.text)}</p>`:n.type==="person"?`<p>From the people Saron lists on saronpaz.com. Their projects can join this space as works.</p>`:`<p>No words here yet. A branch of the Alter mind map, waiting to be written.</p>`}
+    ${n.diagram?`<pre class="diagram" role="img" aria-label="Diagram: ${esc(n.title)}">${esc(n.diagram)}</pre>`:""}
+    ${why?`<p class="small" style="color:inherit;opacity:.85">Why you came here: ${esc(why)}</p>`:""}
+    ${n.url?`<a href="${esc(n.url)}">${n.type==="person"?"Visit their site":"See the work"} ↗</a>`:""}
+    ${ex.pages>1&&zoom===1?`<button class="more" id="more">Other paths (${ex.total-ex.list.length} more)</button>`:""}`;
+  room.classList.remove("go");void room.offsetWidth;room.classList.add("go");
+  walk.querySelectorAll(".exit").forEach(e=>e.remove());
+  if(zoom===0){$("trail").innerHTML=`<span>PATH&gt;</span>`+trail.map(t=>`<button data-trail="${esc(t)}"${t===cur?' aria-current="step"':""}>${esc(byId[t].title)}</button>`).join("");return}
+  const slots=[];
+  if(n.parent&&byId[n.parent])slots.push({id:n.parent,rel:"back"});else slots.push(null);
+  ex.list.forEach(x=>slots.push(x));
+  DIRS.forEach(([name,arr,dx,dy],k)=>{
+    const s=slots[k],b=document.createElement("button");
+    b.className="exit "+name+(s?"":" empty")+(s&&s.r?" "+REL[s.r.k].cls:"");b.style.setProperty("--dx",dx);b.style.setProperty("--dy",dy);
+    if(s){const m=byId[s.id];b.dataset.go=s.id;b.dataset.dir=name;
+      b.setAttribute("aria-label",`${s.rel==="back"?"Back to":"Go to"} ${m.title}`);
+      b.innerHTML=`<span class="arr" aria-hidden="true">${arr}</span><span class="t"><b>${esc(m.title)}</b><small><i style="background:${dotOf(m)}"></i>${s.rel==="back"?"[BACK]<span class=lbl> part of</span>":`<span class="sym">${esc(relSym(s.r))}</span><span class=lbl> ${esc(relLabel(s.r))} [${esc(TYPES[m.type]||"")}]</span>`}</small></span>`;}
+    else b.tabIndex=-1;
+    walk.appendChild(b);
+    if(s)timers.push(setTimeout(()=>b.classList.add("in"),reduce?0:350+k*140));
+  });
+  $("trail").innerHTML=`<span>PATH&gt;</span>`+trail.map(t=>`<button data-trail="${esc(t)}"${t===cur?' aria-current="step"':""}>${esc(byId[t].title)}</button>`).join("");
+  const m=$("more");if(m)m.onclick=()=>{page++;render(null)};
+}
+
+document.addEventListener("click",e=>{
+  const x=e.target.closest("[data-go]");if(x){if(x.dataset.z)zoom=+x.dataset.z;go(x.dataset.go,x.dataset.dir);return}
+  const ln=e.target.closest("[data-land]");if(ln){const id=ln.dataset.land;
+    if(zoom===4&&id===topOf(id)&&id!==cur){zoom=3;go(id,null);return}
+    if(id===cur){zoom=Math.max(1,zoom-1);render(null);return}
+    go(id,null);return}
+  const z=e.target.closest(".zbar [data-z]");if(z){zoom=+z.dataset.z;render(null);return}
+  const t=e.target.closest("[data-trail]");if(t){go(t.dataset.trail,null)}
+});
+document.addEventListener("keydown",e=>{
+  if(e.target.closest("input,textarea,select"))return;
+  if(e.key==="Enter"&&e.target.closest("[data-land]")){e.target.closest("[data-land]").dispatchEvent(new MouseEvent("click",{bubbles:true}));return}
+  if(e.key==="+"||e.key==="="){zoom=Math.max(0,zoom-1);render(null);return}
+  if(e.key==="-"||e.key==="_"){zoom=Math.min(4,zoom+1);render(null);return}
+  const map={ArrowUp:"up",ArrowDown:"down",ArrowLeft:"left",ArrowRight:"right"}[e.key];if(!map)return;
+  const b=document.querySelector(`.exit.${map}[data-go]`);if(b){e.preventDefault();go(b.dataset.go,map)}
+});
+$("home").onclick=()=>{zoom=1;go("creativeengagers",null)};
+$("zin").onclick=()=>{zoom=Math.max(0,zoom-1);render(null)};
+$("zout").onclick=()=>{zoom=Math.min(4,zoom+1);render(null)};
+$("keybtn").onclick=()=>{const k=$("key"),on=k.classList.toggle("on");$("keybtn").setAttribute("aria-expanded",String(on));$("keybtn").setAttribute("aria-pressed",String(on))};
+$("key").textContent=["KINDS OF RELATION (the frame of each signpost shows it too)",
+ "─┤  part of / includes     thin solid frame   a branch and what grows on it",
+ "══> leads to / comes from  thick frame        one thought grows into the next",
+ "<─> in tension with        double frame       two pulls that need each other",
+ "··> an example of / shown in  dotted frame    a work or post that shows an idea",
+ "~~> draws on / feeds       dashed, wavy name  a source or person behind it",
+ "?─> asks about / asked by  dashed, cut corners an open question",
+ "- - echoes                 faint dashed       they rhyme"].join("\n");
+$("surprise").onclick=()=>{const pool=N.filter(n=>n.type!=="root"&&(n.text||n.type==="person"||n.type==="source"));go(pool[Math.floor(Math.random()*pool.length)].id,"down")};
+window.addEventListener("hashchange",()=>{const h=location.hash.replace(/^#n-/,"");if(byId[h]&&h!==cur)go(h,null)});
+document.querySelectorAll("input[name=kind]").forEach(r=>r.addEventListener("change",()=>{const f=document.querySelector("input[name=kind]:checked").value==="future";$("j-desc-label").textContent=f?"What would it be, and what would it take to make it":"What is it, and how did you make it"}));
+$("joinbtn").addEventListener("click",e=>{e.preventDefault();$("join").scrollIntoView({behavior:reduce?"auto":"smooth"});setTimeout(()=>$("j-title").focus({preventScroll:true}),reduce?0:500)});
+$("joinform").addEventListener("submit",e=>{
+  e.preventDefault();
+  const v=id=>$(id).value.trim(),f=document.querySelector("input[name=kind]:checked").value==="future";
+  const text=`Joining CreativeEngagers\n\nProject: ${v("j-title")} (${f?"imagined, not made yet":"made"})\nBy: ${v("j-name")} (${$("j-public").checked?"show my name":"keep my name private"})\nEmail: ${v("j-email")}\nNear: ${v("j-near")||"-"}\nLink: ${v("j-link")||"-"}\n\n${v("j-desc")}`;
+  $("jout-text").textContent=text;$("jout").classList.add("on");
+  $("jcopy").onclick=()=>navigator.clipboard.writeText(text).then(()=>$("jcopy").textContent="Copied").catch(()=>$("jcopy").textContent="Copy was blocked, select the text instead");
+});
+$("suggest").addEventListener("submit",e=>{
+  e.preventDefault();
+  const v=id=>$(id).value.trim();
+  const text=`Suggestion for the CreativeEngagers map\n\nWhat: ${v("s-title")}\nKind: ${$("s-type").selectedOptions[0].text}\nNear: ${v("s-near")}\nWhy: ${v("s-why")}\nName: ${v("s-name")||"(anonymous)"}\nLink: ${v("s-link")||"-"}`;
+  $("out-text").textContent=text;$("out").classList.add("on");
+  $("copy").onclick=()=>navigator.clipboard.writeText(text).then(()=>$("copy").textContent="Copied").catch(()=>$("copy").textContent="Copy was blocked, select the text instead");
+});
+
+/* phone: swipe to move, pinch to zoom */
+{
+  const walk=$("walk");let t0=null,pinch0=null;
+  const dist=t=>Math.hypot(t[0].clientX-t[1].clientX,t[0].clientY-t[1].clientY);
+  const exitGo=dir=>{const b=document.querySelector(`.exit.${dir}[data-go]`);if(b){go(b.dataset.go,dir);return true}return false};
+  walk.addEventListener("touchstart",e=>{if(zoom>=2)return;if(e.touches.length===2){pinch0=dist(e.touches);t0=null}else if(e.touches.length===1){t0={x:e.touches[0].clientX,y:e.touches[0].clientY,t:Date.now(),top:$("room").scrollTop}}},{passive:true});
+  walk.addEventListener("touchmove",e=>{if(pinch0&&e.touches.length===2){const r=dist(e.touches)/pinch0;
+    if(r<.7){pinch0=null;zoom=Math.min(4,zoom+1);render(null)}else if(r>1.4){pinch0=null;zoom=Math.max(0,zoom-1);render(null)}}},{passive:true});
+  walk.addEventListener("touchend",e=>{if(!t0||zoom>=2){if(!e.touches.length)pinch0=null;return}
+    const c=e.changedTouches[0],dx=c.clientX-t0.x,dy=c.clientY-t0.y,room=$("room");t0=null;
+    if(Math.abs(dx)>60&&Math.abs(dx)>1.5*Math.abs(dy)){exitGo(dx<0?"right":"left");return}
+    if(Math.abs(dy)>80&&Math.abs(dy)>1.5*Math.abs(dx)){
+      if(dy>0&&room.scrollTop<=2)exitGo("up");
+      else if(dy<0&&room.scrollTop+room.clientHeight>=room.scrollHeight-2)exitGo("down")}
+  },{passive:true});
+}
+fetch("ideas.json").then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(build).catch(err=>{$("room").innerHTML="<p>Could not load the space.</p>";console.error(err)});
+}
+</script>
+</body>
+</html>

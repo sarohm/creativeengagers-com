@@ -543,5 +543,63 @@ $("suggest").addEventListener("submit",e=>{
 fetch("ideas.json").then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(build).catch(err=>{$("room").innerHTML="<p>Could not load the space.</p>";console.error(err)});
 }
 </script>
+<!-- FX: visual effects layer. Turn off with the FX button, or ?fx=0. To remove: delete from here to "END FX". -->
+<style id="fx-css">
+#fx-glow,#fx-crt{position:fixed;inset:0;pointer-events:none;display:none}
+html.fx #fx-glow,html.fx #fx-crt{display:block}
+#fx-glow{z-index:-1;background:radial-gradient(420px circle at var(--mx,-999px) var(--my,-999px),rgba(57,255,106,.10),transparent 70%)}
+#fx-crt{z-index:60;background:radial-gradient(ellipse at center,transparent 62%,rgba(0,0,0,.42) 100%)}
+#fx-crt::after{content:"";position:absolute;left:0;right:0;height:22vh;top:-22vh;background:linear-gradient(transparent,rgba(57,255,106,.045),transparent);animation:fxroll 9s linear infinite}
+@keyframes fxroll{to{transform:translateY(144vh)}}
+html.fx .room h2{animation:fxflick .9s steps(2,end) 1}
+@keyframes fxflick{0%{opacity:.4}20%{opacity:1}35%{opacity:.7}50%{opacity:1}}
+html.fx .exit.in{translate:var(--mgx,0) var(--mgy,0);box-shadow:0 0 calc(var(--near,0)*22px) rgba(57,255,106,calc(var(--near,0)*.7));transition:opacity .5s ease,transform .5s ease,background .2s,translate .18s ease-out,box-shadow .18s}
+.fx-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+#fxbtn{min-width:auto}
+@media(prefers-reduced-motion:reduce){#fx-crt::after,html.fx .room h2{animation:none}html.fx .exit.in{translate:none}}
+</style>
+<div id="fx-glow" aria-hidden="true"></div><div id="fx-crt" aria-hidden="true"></div>
+<script>
+(()=>{
+const root=document.documentElement,KEY="ce-fx";
+const q=new URLSearchParams(location.search).get("fx");
+if(q==="0"||q==="1")try{localStorage.setItem(KEY,q)}catch(e){}
+let on=true;try{on=localStorage.getItem(KEY)!=="0"}catch(e){}
+const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const mouse=matchMedia("(hover:hover) and (pointer:fine)").matches;
+const btn=document.createElement("button");btn.id="fxbtn";btn.className="lvl";
+document.querySelector(".zbar").appendChild(btn);
+function set(v){on=v;root.classList.toggle("fx",on);btn.textContent="FX:"+(on?"ON":"OFF");btn.setAttribute("aria-pressed",String(on));
+  btn.setAttribute("aria-label","Visual effects "+(on?"on":"off"));try{localStorage.setItem(KEY,on?"1":"0")}catch(e){}
+  if(!on)document.querySelectorAll(".exit").forEach(x=>{x.style.removeProperty("--mgx");x.style.removeProperty("--mgy");x.style.removeProperty("--near")})}
+btn.onclick=()=>set(!on);set(on);
+
+/* 1. ASCII decode: each new place's title resolves out of terminal noise */
+const G="█▓▒░#@%&*+=-:<>/\\|01";
+function decode(h){
+  if(!on||still||h.dataset.fx)return;h.dataset.fx="1";
+  const txt=h.textContent;if(!txt||txt.length>120)return;
+  h.innerHTML=`<span class="fx-sr"></span><span aria-hidden="true"></span>`;
+  h.firstChild.textContent=txt;const v=h.lastChild,n=txt.length,t0=performance.now(),dur=Math.min(900,300+n*18);
+  (function step(t){const p=Math.min(1,(t-t0)/dur);let s="";
+    for(let i=0;i<n;i++){const c=txt[i];s+=(c===" "||i/n<p*1.15-.15)?c:G[(Math.random()*G.length)|0]}
+    v.textContent=s;if(p<1&&h.isConnected)requestAnimationFrame(step);else v.textContent=txt})(t0);
+}
+new MutationObserver(()=>{const h=document.querySelector("#room h2");if(h)decode(h)}).observe(document.getElementById("room"),{childList:true});
+
+/* 2. Phosphor spotlight + 3. magnetic signposts (mouse only) */
+if(mouse){let mx=-999,my=-999,raf=0;
+  addEventListener("mousemove",e=>{mx=e.clientX;my=e.clientY;if(!raf)raf=requestAnimationFrame(tick)},{passive:true});
+  function tick(){raf=0;if(!on)return;
+    root.style.setProperty("--mx",mx+"px");root.style.setProperty("--my",my+"px");
+    document.querySelectorAll(".exit.in").forEach(x=>{const r=x.getBoundingClientRect(),cx=r.left+r.width/2,cy=r.top+r.height/2,
+      dx=mx-cx,dy=my-cy,inside=Math.abs(dx)<r.width/2+70&&Math.abs(dy)<r.height/2+70,d=Math.hypot(dx,dy);
+      x.style.setProperty("--near",Math.max(0,1-d/260).toFixed(2));
+      if(inside&&!still){x.style.setProperty("--mgx",(dx*.08).toFixed(1)+"px");x.style.setProperty("--mgy",(dy*.08).toFixed(1)+"px")}
+      else{x.style.setProperty("--mgx","0px");x.style.setProperty("--mgy","0px")}})}
+}
+})();
+</script>
+<!-- END FX -->
 </body>
 </html>
