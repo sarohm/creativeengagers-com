@@ -545,7 +545,7 @@ $("suggest").addEventListener("submit",e=>{
 fetch("ideas.json").then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(build).catch(err=>{$("room").innerHTML="<p>Could not load the space.</p>";console.error(err)});
 }
 </script>
-<!-- FX: visual effects layer. Turn off with the FX button, or ?fx=0. To remove: delete from here to "END FX". -->
+<!-- FX: visual effects layer. Turn off for one visit with ?fx=0. To remove: delete from here to "END FX". -->
 <style id="fx-css">
 #fx-glow,#fx-crt{position:fixed;inset:0;pointer-events:none;display:none}
 html.fx #fx-glow,html.fx #fx-crt{display:block}
@@ -557,24 +557,17 @@ html.fx .room h2{animation:fxflick .9s steps(2,end) 1}
 @keyframes fxflick{0%{opacity:.4}20%{opacity:1}35%{opacity:.7}50%{opacity:1}}
 html.fx .exit.in{translate:var(--mgx,0) var(--mgy,0);box-shadow:0 0 calc(var(--near,0)*22px) rgba(57,255,106,calc(var(--near,0)*.7));transition:opacity .5s ease,transform .5s ease,background .2s,translate .18s ease-out,box-shadow .18s}
 .fx-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-#fxbtn{min-width:auto}
 @media(prefers-reduced-motion:reduce){#fx-crt::after,html.fx .room h2{animation:none}html.fx .exit.in{translate:none}}
 </style>
 <div id="fx-glow" aria-hidden="true"></div><div id="fx-crt" aria-hidden="true"></div>
 <script>
 (()=>{
-const root=document.documentElement,KEY="ce-fx";
-const q=new URLSearchParams(location.search).get("fx");
-if(q==="0"||q==="1")try{localStorage.setItem(KEY,q)}catch(e){}
-let on=true;try{on=localStorage.getItem(KEY)!=="0"}catch(e){}
+const root=document.documentElement;
+/* FX are always on. Visitors who ask their device for less motion get the still version. ?fx=0 in the address turns them off for one visit. */
+const on=new URLSearchParams(location.search).get("fx")!=="0";
 const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
 const mouse=matchMedia("(hover:hover) and (pointer:fine)").matches;
-const btn=document.createElement("button");btn.id="fxbtn";btn.className="lvl";
-document.querySelector(".zbar").appendChild(btn);
-function set(v){on=v;root.classList.toggle("fx",on);btn.textContent="FX:"+(on?"ON":"OFF");btn.setAttribute("aria-pressed",String(on));
-  btn.setAttribute("aria-label","Visual effects "+(on?"on":"off"));try{localStorage.setItem(KEY,on?"1":"0")}catch(e){}
-  if(!on)document.querySelectorAll(".exit").forEach(x=>{x.style.removeProperty("--mgx");x.style.removeProperty("--mgy");x.style.removeProperty("--near")})}
-btn.onclick=()=>set(!on);set(on);
+root.classList.toggle("fx",on);
 
 /* 1. ASCII decode: each new place's title resolves out of terminal noise */
 const G="█▓▒░#@%&*+=-:<>/\\|01";
