@@ -12,7 +12,7 @@ new=[
   "rel":{"education":"draws-on","learning-by-doing":"echo","makers-time-to-shine":"echo","creative-engagement":"echo"}},
  {"id":"retreatech-building-entities","title":"RetreaTech: Building Entities","type":"work","parent":"qualities-for-the-ai-era","by":"Saron Paz","src":"saron, 10 Dec 2026",
   "text":"Workshops, series and retreats where the claim is put to the test through processes of development. It starts with building entities and looking at the relations between people and machines through a new prism, one that fits the in-between era we are living in.",
-  "rel":{"qualities-for-the-ai-era":"example","entities-relations-making":"draws-on","dealing-with-the-in-between":"echo","the-third-space":"echo","tools-for-anyone-to-join":"example"}},
+  "url":"https://retreatech.com","rel":{"qualities-for-the-ai-era":"example","entities-relations-making":"draws-on","dealing-with-the-in-between":"echo","the-third-space":"echo","tools-for-anyone-to-join":"example"}},
 ]
 for n in new:
   assert n["id"] not in ids
