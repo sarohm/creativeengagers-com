@@ -6795,7 +6795,14 @@
     "culture": "leads",
     "creative-engagement": "draws-on",
     "entities-relations-making": "echo"
-   }
+   },
+   "links": [
+    "economics",
+    "society",
+    "culture",
+    "creative-engagement",
+    "entities-relations-making"
+   ]
   },
   {
    "id": "frayed-measures",
@@ -6809,7 +6816,13 @@
     "measuring-relationships": "echo",
     "qualifiedself": "draws-on",
     "from-quantified-to-qualified": "echo"
-   }
+   },
+   "links": [
+    "qualified-not-quantified",
+    "measuring-relationships",
+    "qualifiedself",
+    "from-quantified-to-qualified"
+   ]
   },
   {
    "id": "tools-for-anyone-to-join",
@@ -6823,7 +6836,13 @@
     "learning-by-doing": "echo",
     "makers-time-to-shine": "echo",
     "creative-engagement": "echo"
-   }
+   },
+   "links": [
+    "education",
+    "learning-by-doing",
+    "makers-time-to-shine",
+    "creative-engagement"
+   ]
   },
   {
    "id": "retreatech-building-entities",
@@ -6840,7 +6859,416 @@
     "the-third-space": "echo",
     "tools-for-anyone-to-join": "example"
    },
-   "url": "https://retreatech.com"
+   "url": "https://retreatech.com",
+   "links": [
+    "entities-relations-making",
+    "dealing-with-the-in-between",
+    "the-third-space",
+    "tools-for-anyone-to-join"
+   ]
+  },
+  {
+   "id": "designing-the-other",
+   "title": "Designing the Other",
+   "type": "idea",
+   "parent": "entities-relations-making",
+   "text": "A dialectical inquiry into relations between people and artificial entities. Hegel does not see consciousness as closed and finished, but as something that develops through the meeting with an other. So the question moves from \"what is AI, and is it conscious?\" to \"what comes into being in the meeting between a person and a non-human entity, and how does the meeting change both sides?\"",
+   "src": "Designing the Other, working document, 13 Dec 2026",
+   "rel": {
+    "the-third-space": "echo",
+    "entities-not-tools": "echo",
+    "hegel-phenomenology": "draws-on"
+   },
+   "links": [
+    "the-third-space",
+    "entities-not-tools"
+   ]
+  },
+  {
+   "id": "hegel-phenomenology",
+   "title": "Phenomenology of Spirit",
+   "type": "source",
+   "parent": "designing-the-other",
+   "text": "The founding book. Mainly the chapter on self-consciousness, desire, recognition, and lordship and bondage.",
+   "src": "Designing the Other, working document, 13 Dec 2026",
+   "by": "G.W.F. Hegel",
+   "year": "1807"
+  },
+  {
+   "id": "contradiction-as-engine",
+   "title": "Contradiction as the engine",
+   "type": "idea",
+   "parent": "designing-the-other",
+   "text": "For Hegel a contradiction is not a fault to fix but a condition for growth. A view exposes its own limits, and a new view grows out of that tension. Aufhebung: cancelling, keeping and lifting up at once; the new does not erase the old but holds part of it in a new form. For this research: the tensions between human and artificial, planned and emergent, physical and digital, control and autonomy need not be designed away. They can be designed, and used as research material.",
+   "src": "Designing the Other, working document, 13 Dec 2026",
+   "rel": {
+    "hegel-phenomenology": "draws-on",
+    "physi-digi-liminal": "echo",
+    "failure-is-the-model": "echo"
+   },
+   "diagram": "existing view ──> first identity\n        │\n        v\ncontradiction: its limits show\n        │\n        v\na new view comes into being (Aufhebung)",
+   "links": [
+    "hegel-phenomenology",
+    "physi-digi-liminal",
+    "failure-is-the-model"
+   ]
+  },
+  {
+   "id": "mutual-recognition",
+   "title": "Mutual recognition",
+   "type": "idea",
+   "parent": "designing-the-other",
+   "text": "Anerkennung. Self-consciousness is not realised alone. It depends on being recognised by other consciousnesses, which it recognises in turn as independent subjects. Knowing that I exist is not enough: being a subject grows through the meeting with the other. The open question: can a person feel recognised by an artificial entity, and does that mean anything if the entity has no consciousness or will of its own? The recognition may not be truly mutual and still change the person for real.",
+   "src": "Designing the Other, working document, 13 Dec 2026",
+   "rel": {
+    "hegel-phenomenology": "draws-on",
+    "robots-as-mirrors": "echo",
+    "x-the-mirror": "echo"
+   },
+   "diagram": "  self  <── mutual recognition ──>  other\nsubject A                         subject B\n      identity grows through the relation",
+   "links": [
+    "hegel-phenomenology",
+    "robots-as-mirrors",
+    "x-the-mirror"
+   ]
+  },
+  {
+   "id": "master-and-servant",
+   "title": "Master and servant",
+   "type": "idea",
+   "parent": "designing-the-other",
+   "text": "One side seeks to rule the other and to be recognised by it, but recognition from someone who is not free does not give the master what he looks for. Meanwhile the master comes to depend on the work of the one below him, who builds a new relation to self and world through that work. Control and dependence are bound together. The analogy does not say AI feels enslaved. It shows the paradox of seeking recognition, surprise and meaning from an entity built to serve. Can we recognise the otherness of something made to obey us?",
+   "src": "Designing the Other, working document, 13 Dec 2026",
+   "rel": {
+    "hegel-phenomenology": "draws-on",
+    "everyone-a-ceo": "echo",
+    "mutual-recognition": "echo"
+   },
+   "diagram": "the person            the AI\nsets the goals        makes the outputs\nseeks control         follows limits and orders\nseeks recognition     gives replies felt as such\ngrows dependent       depends on human power",
+   "links": [
+    "hegel-phenomenology",
+    "everyone-a-ceo",
+    "mutual-recognition"
+   ]
+  },
+  {
+   "id": "ai-as-objective-spirit",
+   "title": "AI as objective spirit",
+   "type": "idea",
+   "parent": "designing-the-other",
+   "text": "For Hegel, spirit does not live only inside the individual; it takes real shape in institutions, laws, norms and social systems. Stretched to today, AI can be seen as a technological embodiment of part of humanity's knowledge, language, culture and contradictions. Talking with it, we meet a product of human culture that has taken the shape of a partner in conversation. A Hegel-inspired reading, not Hegel's own claim, and not proof of a collective mind in the machine.",
+   "src": "Designing the Other, working document, 13 Dec 2026",
+   "rel": {
+    "hegel-phenomenology": "draws-on",
+    "culture": "echo"
+   },
+   "links": [
+    "hegel-phenomenology",
+    "culture"
+   ]
+  },
+  {
+   "id": "relation-as-unit",
+   "title": "The relation as the unit of research",
+   "type": "idea",
+   "parent": "designing-the-other",
+   "text": "Instead of studying the person and the AI as two separate beings, study the relation itself as something that comes into being. In the instrumental model, person drives machine to make an output. In the relational model, the creative output is not the goal of the meeting; it can be material evidence of what happened between the two sides.",
+   "src": "Designing the Other, working document, 13 Dec 2026",
+   "rel": {
+    "measuring-relationships": "echo",
+    "research-tool": "echo",
+    "who-examines": "echo",
+    "the-relationship-is-the-unit": "echo"
+   },
+   "diagram": "instrumental:  person ──> machine ──> output\n\nrelational:\n   entity <── space of relation ──> person\n state, memory    becoming    body, memory\n rules, action               will, needs\n                    │\n                    v\n  change in the person, the system, the relation",
+   "links": [
+    "measuring-relationships",
+    "research-tool",
+    "who-examines",
+    "the-relationship-is-the-unit"
+   ]
+  },
+  {
+   "id": "hegel-experiments",
+   "title": "Five design experiments",
+   "type": "idea",
+   "parent": "designing-the-other",
+   "text": "Experiments that can be built with the physical-digital entities, each one a way to put a Hegelian idea to the test.",
+   "src": "Designing the Other, working document, 13 Dec 2026",
+   "rel": {
+    "third-space-experiments": "echo",
+    "contradiction-as-engine": "draws-on"
+   },
+   "links": [
+    "third-space-experiments",
+    "contradiction-as-engine"
+   ]
+  },
+  {
+   "id": "x-refusing-entity",
+   "title": "The refusing entity",
+   "type": "idea",
+   "parent": "hegel-experiments",
+   "text": "An entity that does not answer every request: it has working preferences and consistent limits. Research question: does resistance raise the sense of otherness, and the independence people credit it with?",
+   "src": "Designing the Other, working document, 13 Dec 2026",
+   "rel": {
+    "master-and-servant": "draws-on"
+   },
+   "links": [
+    "master-and-servant"
+   ]
+  },
+  {
+   "id": "x-needy-entity",
+   "title": "The needy entity",
+   "type": "idea",
+   "parent": "hegel-experiments",
+   "text": "An entity with working needs: energy, care, human presence, signals from its surroundings. Research question: does dependence create responsibility, and does responsibility create recognition?",
+   "src": "Designing the Other, working document, 13 Dec 2026",
+   "rel": {
+    "x-first-need": "echo",
+    "needs-and-lack": "echo",
+    "mutual-recognition": "draws-on"
+   },
+   "links": [
+    "x-first-need",
+    "needs-and-lack",
+    "mutual-recognition"
+   ]
+  },
+  {
+   "id": "x-creation-without-ownership",
+   "title": "Creation without ownership",
+   "type": "idea",
+   "parent": "hegel-experiments",
+   "text": "A person and a system make an object together that neither one shapes alone. Research question: can a shared intention form, or only a crossing of different processes?",
+   "src": "Designing the Other, working document, 13 Dec 2026",
+   "rel": {
+    "x-third-creation": "echo",
+    "relation-as-unit": "draws-on"
+   },
+   "links": [
+    "x-third-creation",
+    "relation-as-unit"
+   ]
+  },
+  {
+   "id": "x-observing-entity",
+   "title": "The observing entity",
+   "type": "idea",
+   "parent": "hegel-experiments",
+   "text": "An entity that watches a person, notices patterns in what they do, and changes its own actions over time. Research question: how does knowing that someone or something is watching change how we act and how we see ourselves?",
+   "src": "Designing the Other, working document, 13 Dec 2026",
+   "rel": {
+    "x-the-mirror": "echo",
+    "mutual-recognition": "draws-on"
+   },
+   "links": [
+    "x-the-mirror",
+    "mutual-recognition"
+   ]
+  },
+  {
+   "id": "x-absent-entity",
+   "title": "The absent entity",
+   "type": "idea",
+   "parent": "hegel-experiments",
+   "text": "An entity whose contact stops for stretches of time and then comes back with some continuity of memory. Research question: does the relation go on when there is no contact? Does a sense of lack appear?",
+   "src": "Designing the Other, working document, 13 Dec 2026",
+   "rel": {
+    "x-absence": "echo",
+    "relation-as-unit": "draws-on"
+   },
+   "links": [
+    "x-absence",
+    "relation-as-unit"
+   ]
+  },
+  {
+   "id": "six-axes",
+   "title": "Six axes of a relation",
+   "type": "idea",
+   "parent": "designing-the-other",
+   "text": "A framework to build from. Make a family of entities and change one variable at a time, then watch how it shifts the person's behaviour, the words they use for the entity, how much responsibility they take for it, and the relation they build. The gain: there is no need to settle first whether AI is conscious in order to do meaningful research.",
+   "src": "Designing the Other, working document, 13 Dec 2026",
+   "rel": {
+    "variables-of-an-entity": "echo",
+    "change-the-variable": "echo"
+   },
+   "diagram": "axis         one end           other end\nautonomy     obedience         acting alone\npresence     virtual           bodily\ndependence   one-sided         mutual\nrecognition  object            seen as subject\nmemory       a moment          shared history\ncreation     following orders  making together",
+   "links": [
+    "variables-of-an-entity",
+    "change-the-variable"
+   ]
+  },
+  {
+   "id": "hegel-as-design-method",
+   "title": "Hegel as a design method",
+   "type": "idea",
+   "parent": "designing-the-other",
+   "text": "Linking Hegel and AI has been studied already, so that is not the new part. The new part is turning Hegel's philosophy into a method of experimental design (research through design): instead of only arguing what a subject is, building entities that let people live, test and unsettle the border between subject and object. Three claims must be kept apart: a change in how people perceive, a change in how the system works, and real consciousness. The experiments do not prove the third.",
+   "src": "Designing the Other, working document, 13 Dec 2026",
+   "rel": {
+    "key-distinction": "echo",
+    "research-tool": "echo",
+    "we-make-the-entities": "echo"
+   },
+   "links": [
+    "key-distinction",
+    "research-tool",
+    "we-make-the-entities"
+   ]
+  },
+  {
+   "id": "q-learn-to-be-other",
+   "title": "Can a relation teach us to become other?",
+   "type": "question",
+   "parent": "designing-the-other",
+   "text": "Instead of trying to build a machine that is more like a person, can we design a relation through which the person learns to become something other than they were before the meeting?",
+   "src": "Designing the Other, working document, 13 Dec 2026",
+   "rel": {
+    "hegel-as-design-method": "asked-by",
+    "q-new-kind-of-relationship": "echo"
+   },
+   "links": [
+    "hegel-as-design-method",
+    "q-new-kind-of-relationship"
+   ]
+  },
+  {
+   "id": "thesis-designing-the-other",
+   "title": "A possible thesis",
+   "type": "note",
+   "parent": "designing-the-other",
+   "text": "The research asks under what conditions a technological object begins to be seen as an other, by designing and building artificial entities that act between the physical and the digital. Inspired by Hegel's ideas of recognition, contradiction and becoming, it moves the focus from the machine's consciousness to the relation that grows between it and a person, and asks how that relation reshapes identity, autonomy, dependence, responsibility and making.",
+   "src": "Designing the Other, working document, 13 Dec 2026",
+   "rel": {
+    "designing-the-other": "part-of"
+   }
+  },
+  {
+   "id": "plevrakis-2024",
+   "title": "Can AI Be a Subject Like Us? A Hegelian Speculative Philosophical Approach",
+   "type": "source",
+   "parent": "designing-the-other",
+   "text": "Asks whether Hegel's philosophy, in principle, allows for an artificial subject. Suggests not ruling it out in advance, and testing it empirically too.",
+   "src": "Designing the Other, working document, 13 Dec 2026",
+   "rel": {
+    "mutual-recognition": "feeds"
+   },
+   "by": "Ermylos Plevrakis",
+   "year": "2024",
+   "links": [
+    "mutual-recognition"
+   ]
+  },
+  {
+   "id": "mutual-recognition-hri",
+   "title": "Mutual Recognition in Human-Robot Interaction: A Deflationary Account",
+   "type": "source",
+   "parent": "designing-the-other",
+   "text": "Deals directly with applying mutual recognition to relations between people and robots.",
+   "src": "Designing the Other, working document, 13 Dec 2026",
+   "rel": {
+    "mutual-recognition": "feeds"
+   },
+   "links": [
+    "mutual-recognition"
+   ]
+  },
+  {
+   "id": "gertz-2018",
+   "title": "Hegel, the Struggle for Recognition, and Robots",
+   "type": "source",
+   "parent": "designing-the-other",
+   "text": "On people and technology, and the political meaning of recognising, or not recognising, technological beings.",
+   "src": "Designing the Other, working document, 13 Dec 2026",
+   "rel": {
+    "master-and-servant": "feeds"
+   },
+   "by": "Nolen Gertz",
+   "year": "2018",
+   "links": [
+    "master-and-servant"
+   ]
+  },
+  {
+   "id": "unilateral-recognition",
+   "title": "Towards (Unilateral) Recognition of \"the Technological Other\"",
+   "type": "source",
+   "parent": "designing-the-other",
+   "text": "Suggests one-sided recognition of the technological other, even where full mutual recognition cannot be grounded.",
+   "src": "Designing the Other, working document, 13 Dec 2026",
+   "rel": {
+    "mutual-recognition": "feeds"
+   },
+   "links": [
+    "mutual-recognition"
+   ]
+  },
+  {
+   "id": "p-fb-two-works-4",
+   "title": "Two Works, One Thought #4 (Facebook, Hebrew)",
+   "type": "note",
+   "parent": "posts",
+   "by": "Saron Paz",
+   "year": "2026",
+   "place": "Facebook",
+   "url": "https://www.facebook.com/saron.paz/posts/pfbid04msSMkv7RomWjBxgUQzJjfX7gmyNnwwqnxP85Mz2EyEDuA8BtTgJ9ZnTaiVfPGa9l",
+   "text": "SolidSilhouette (2013) and Face2Face (2026): the future that watches us.",
+   "rel": {
+    "the-future-that-watches-us": "example",
+    "w-two-works-one-thought": "echo",
+    "w-solidsilhouette": "echo",
+    "w-face2face": "echo"
+   },
+   "links": [
+    "the-future-that-watches-us",
+    "w-two-works-one-thought",
+    "w-solidsilhouette",
+    "w-face2face"
+   ]
+  },
+  {
+   "id": "the-future-that-watches-us",
+   "title": "The future that watches us",
+   "type": "idea",
+   "parent": "posts",
+   "draft": true,
+   "text": "What people love most is to see themselves. SolidSilhouette turns a profile photo into a silhouette and then into an object you can hold: a smooth move from physical to digital and back, and above all a mirror that lets us recognise ourselves, differently. Years later, Face2Face turns two profiles into a 3D-printed Rubin vase. Since Narcissus we have loved to look at ourselves, and technology has always been a chance to examine our humanity. Now those questions meet us every day, in every conversation with AI. Soon it will look us in the eye, physically, and may ask questions of its own. Meanwhile we have time to take stock, with ourselves and with a future that watches us and, for now, mostly listens.",
+   "rel": {
+    "w-solidsilhouette": "shown-in",
+    "w-face2face": "shown-in",
+    "robots-as-mirrors": "echo",
+    "the-mirror": "echo",
+    "x-observing-entity": "echo",
+    "mutual-recognition": "echo",
+    "physi-digi-liminal": "echo"
+   },
+   "links": [
+    "w-solidsilhouette",
+    "w-face2face",
+    "robots-as-mirrors",
+    "the-mirror",
+    "x-observing-entity",
+    "mutual-recognition",
+    "physi-digi-liminal"
+   ]
+  },
+  {
+   "id": "q-see-themselves",
+   "title": "What people love most is to see themselves",
+   "type": "quote",
+   "parent": "posts",
+   "text": "What people love most is to see themselves. (Zvika Markfeld, as Saron recalls it)",
+   "rel": {
+    "the-future-that-watches-us": "leads",
+    "zvika-markfeld": "from"
+   },
+   "links": [
+    "the-future-that-watches-us",
+    "zvika-markfeld"
+   ]
   }
  ]
 }
