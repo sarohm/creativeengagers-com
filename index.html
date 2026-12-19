@@ -154,6 +154,32 @@ footer{padding:18px max(16px,4vw);display:flex;flex-wrap:wrap;align-items:center
 @media(max-width:600px){form,.paths{grid-template-columns:minmax(0,1fr)}.hdr{margin-inline-start:0}.me img{height:60px}}
 @media(prefers-reduced-motion:reduce){.logo h1::after{animation:none}.exit{transition:none;opacity:1;transform:none}.room.go{animation:none}}
 </style>
+<script>
+/* Analytics: GA4 + Microsoft Clarity, only on creativeengagers.com.
+   Owner opt-out per browser: open the site once with ?notrack (back on with ?track). */
+(function () {
+  var GA4 = 'G-E321S47X0C', CLARITY = 'zvmpu6pr98', KEY = 'ce_notrack';
+  var q = new URLSearchParams(location.search);
+  try {
+    if (q.has('notrack')) localStorage.setItem(KEY, '1');
+    if (q.has('track')) localStorage.removeItem(KEY);
+    if (localStorage.getItem(KEY) === '1') return;
+  } catch (e) {}
+  if (location.hostname !== 'creativeengagers.com' && location.hostname !== 'www.creativeengagers.com') return;
+  var s = document.createElement('script');
+  s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA4;
+  document.head.appendChild(s);
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = function () { dataLayer.push(arguments); };
+  gtag('js', new Date());
+  gtag('config', GA4);
+  (function (c, l, a, r, i, t, y) {
+    c[a] = c[a] || function () { (c[a].q = c[a].q || []).push(arguments); };
+    t = l.createElement(r); t.async = 1; t.src = 'https://www.clarity.ms/tag/' + i;
+    y = l.getElementsByTagName(r)[0]; y.parentNode.insertBefore(t, y);
+  })(window, document, 'clarity', 'script', CLARITY);
+})();
+</script>
 </head>
 <body>
 <header>
