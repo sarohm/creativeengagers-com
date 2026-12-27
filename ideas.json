@@ -1861,10 +1861,17 @@
    "id": "phenomenology",
    "title": "Phenomenology",
    "type": "source",
-   "parent": "unknown",
+   "parent": "known",
    "src": "Alter mind map",
    "url": "https://www.hamichlol.org.il/%D7%A4%D7%A0%D7%95%D7%9E%D7%A0%D7%95%D7%9C%D7%95%D7%92%D7%99%D7%94",
-   "text": "The philosophy of experience as it is lived from the first person: Husserl, Heidegger, Merleau-Ponty."
+   "text": "The philosophy of experience as it is lived from the first person: Husserl, Heidegger, Merleau-Ponty. In this research it is the way to describe the encounter with an artificial entity as it is felt, before it is explained or measured.",
+   "links": [
+    "state-of-encounter",
+    "layer-feeling",
+    "claire-petitmengin-micro-phenomenology",
+    "participatory-sense-making",
+    "hegel-phenomenology"
+   ]
   },
   {
    "id": "skinner-box",
@@ -7269,6 +7276,50 @@
     "the-future-that-watches-us",
     "zvika-markfeld"
    ]
+  },
+  {
+   "id": "relational-aesthetics",
+   "title": "Relational aesthetics",
+   "type": "source",
+   "parent": "known",
+   "by": "Nicolas Bourriaud",
+   "year": "1998",
+   "draft": true,
+   "text": "Nicolas Bourriaud's term (Esthétique relationnelle, 1998) for art whose material is human relations: the work is a situation where people meet, not an object to look at. Here the question moves one step: what happens when one side of the relation is an artificial entity? Claire Bishop's critique (2004) is a useful counterweight: not every encounter is democratic or harmonious.",
+   "links": [
+    "state-of-encounter",
+    "the-encounter-itself",
+    "interactive-installations",
+    "relation-as-unit"
+   ],
+   "rel": {
+    "state-of-encounter": "leads",
+    "the-encounter-itself": "feeds",
+    "interactive-installations": "feeds",
+    "relation-as-unit": "echo"
+   }
+  },
+  {
+   "id": "state-of-encounter",
+   "title": "State of encounter",
+   "type": "idea",
+   "parent": "entities-relations-making",
+   "draft": true,
+   "text": "Bourriaud wrote that art is a state of encounter. In this research the encounter between a person and an entity is the work itself: not the output it leaves behind, but the moment where both sides are changed by meeting. The installations and workshops are ways of building that state, and of staying inside it long enough to describe it.",
+   "links": [
+    "relational-aesthetics",
+    "phenomenology",
+    "the-encounter-itself",
+    "relation-as-unit",
+    "q-new-kind-of-relationship"
+   ],
+   "rel": {
+    "relational-aesthetics": "from",
+    "phenomenology": "draws-on",
+    "the-encounter-itself": "echo",
+    "relation-as-unit": "echo",
+    "q-new-kind-of-relationship": "asks"
+   }
   }
  ]
 }
