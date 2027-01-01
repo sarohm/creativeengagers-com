@@ -1,0 +1,8 @@
+# CreativeEngagers: everyone, people and machines, is welcome to read.
+User-agent: *
+Allow: /
+Disallow: /drafts/
+Disallow: /tools/
+Disallow: /source/
+
+Sitemap: https://creativeengagers.com/sitemap.xml
