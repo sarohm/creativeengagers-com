@@ -4290,7 +4290,8 @@
    "links": [
     "experience-story",
     "experiments",
-    "alternative"
+    "alternative",
+    "darwin-origin-of-species"
    ],
    "rel": {
     "experience-story": "echo",
@@ -7649,6 +7650,34 @@
     "live-lab": "leads",
     "failure-is-the-model": "echo",
     "psychological-safety": "draws-on"
+   }
+  },
+  {
+   "id": "darwin-origin-of-species",
+   "title": "Darwin: On the Origin of Species",
+   "type": "source",
+   "kind": "source",
+   "parent": "known",
+   "by": "Charles Darwin",
+   "year": "1859",
+   "draft": true,
+   "url": "https://en.wikipedia.org/wiki/On_the_Origin_of_Species",
+   "text": "Where Alter's tension between uniformity and multiplicity comes from. Variation between individuals is the raw material of evolution: selection can only work on difference. A system that flattens difference loses its ability to adapt, which is the claim behind Alter: the world moves forward through multiplicity and experimentation, while human systems push towards uniformity.",
+   "links": [
+    "alter",
+    "evolvability",
+    "the-blind-watchmaker",
+    "technological-darwinism",
+    "order-and-chaos",
+    "multipotentialites"
+   ],
+   "rel": {
+    "alter": "feeds",
+    "evolvability": "leads",
+    "the-blind-watchmaker": "echo",
+    "technological-darwinism": "echo",
+    "order-and-chaos": "feeds",
+    "multipotentialites": "feeds"
    }
   }
  ]

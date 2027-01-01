@@ -86,6 +86,7 @@ def page(title, description, path, body, jsonld=None, og_type="article"):
 <title>{e(title)}</title>
 <meta name="description" content="{e(description)}">
 <link rel="canonical" href="{e(url)}">
+<link rel="icon" href="/icons/favicon.ico" sizes="any"><link rel="icon" href="/icons/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest"><meta name="theme-color" content="#071007">
 <meta property="og:site_name" content="CreativeEngagers">
 <meta property="og:title" content="{e(title)}">
 <meta property="og:description" content="{e(description)}">
@@ -100,7 +101,7 @@ def page(title, description, path, body, jsonld=None, og_type="article"):
 <body>
 <a class="skip" href="#content">Skip to content</a>
 <header><a class="home" href="/">CreativeEngagers</a>
-<nav aria-label="Site"><a href="/">The map</a><a href="/index/">Index</a><a href="/about/">About</a></nav></header>
+<nav aria-label="Site"><a href="/">The map</a><a href="/index/">Index</a><a href="/index/#axes">Axes</a><a href="/about/">About</a></nav></header>
 <main id="content">
 {body}
 </main>
@@ -197,6 +198,10 @@ def index_page(N, by, kids):
             kinds.append(f'<h3>{label} <span class="k">({len(items)})</span></h3><ul>' + "".join(f'<li><a href="/n/{e(n["id"])}/">{e(n["title"])}</a></li>' for n in items) + "</ul>")
     if kinds:
         blocks.append('<section id="kinds"><h2>Kinds of knowledge</h2><p>What Saron\'s posts and notes hold, pulled out as hypotheses, tensions and directions. Each links back to the post it came from.</p>' + "".join(kinds) + "</section>")
+    AX = load_axes(by)
+    if AX:
+        blocks.insert(0, '<section id="axes"><h2>Research axes</h2><ul>' + "".join(
+            f'<li><a href="/axis/{e(a["slug"])}/">{e(a["name"])}</a> <span class="k">({len(a["core"])} at the core)</span></li>' for a in AX) + "</ul></section>")
     branches = [by[k] for k in kids.get("creativeengagers", [])]
     def tree(i, dep=0):
         ch = [by[k] for k in kids.get(i, []) if by[k]["type"] in ("idea", "circle", "question")]
@@ -206,7 +211,7 @@ def index_page(N, by, kids):
     body = (f'<p class="kind">[INDEX]</p><h1>Everything on the map</h1>'
             f'<p class="lead">All {total} places of the CreativeEngagers map as plain text: concepts, open questions, people, sources, works, quotes and notes. '
             f'Each one has its own page, and each page opens the same place in the interactive <a href="/">map</a>.</p>'
-            f'<p class="jump">{nav} <a href="#kinds">Kinds of knowledge</a> <a href="#branches">Branches</a></p>' + "".join(blocks) +
+            f'<p class="jump">{nav} <a href="#axes">Research axes</a> <a href="#kinds">Kinds of knowledge</a> <a href="#branches">Branches</a></p>' + "".join(blocks) +
             f'<section id="branches"><h2>Branches</h2>{br}</section>')
     terms = [n for n in N if n["type"] in ("idea", "circle", "question")]
     ld = {"@context": "https://schema.org", "@type": "DefinedTermSet", "@id": TERMSET_ID,
@@ -231,6 +236,54 @@ ABOUT = """<p class="kind">[ABOUT]</p>
 <p>Ideas, research and works: Saron Paz, with the people, artists and thinkers named on the map, each credited on their own page with a link to the original source. Texts marked as drafts were written with Claude from Saron's material and are under Saron's review.</p>
 <p>Founder: Saron Paz · <a href="https://saronpaz.com">saronpaz.com</a> · <a href="https://retreatech.com">RetreaTech</a> · creativeengagers@gmail.com</p>
 """
+
+
+def load_axes(by):
+    f = os.path.join(ROOT, "axes.json")
+    if not os.path.exists(f):
+        return []
+    with open(f, encoding="utf-8") as fh:
+        A = json.load(fh)
+    for a in A:
+        a["core"] = [i for i in a["core"] if i in by]
+    return A
+
+
+def axis_related(a, N, by, kids, cross):
+    core = set(a["core"])
+    out = []
+    for n in N:
+        if n["id"] in core or n["type"] in ("root", "circle"):
+            continue
+        nb = set(cross[n["id"]]) | set(kids.get(n["id"], [])) | ({n.get("parent")} if n.get("parent") else set())
+        k = len(nb & core)
+        if k >= 2 or (k >= 1 and n["type"] in ("work", "source", "quote", "question")):
+            out.append(n)
+    return out
+
+
+def axis_page(a, N, by, kids, cross):
+    rel = axis_related(a, N, by, kids, cross)
+    li = lambda n: f'<li><a href="/n/{e(n["id"])}/">{e(n["title"])}</a> <span class="k">[{e(TYPES.get(n["type"], "").upper())}]</span></li>'
+    groups = []
+    for t, label in GROUPS:
+        items = sorted([n for n in rel if n["type"] == t], key=lambda n: n["title"].lower())
+        if items:
+            groups.append(f'<h3>{label} <span class="k">({len(items)})</span></h3><ul class="cols">' + "".join(li(n) for n in items) + "</ul>")
+    have = {t for t in ("source", "work") if any(n["type"] == t for n in rel)}
+    gaps = [w for t, w in (("source", "theoretical sources"), ("work", "works")) if t not in have]
+    gap = f'<p class="draft">Still thin here: no {" and no ".join(gaps)} yet. This axis is growing.</p>' if gaps else ""
+    others = " · ".join(f'<a href="/axis/{e(b["slug"])}/">{e(b["name"])}</a>' for b in load_axes(by) if b["slug"] != a["slug"])
+    body = (f'<p class="trail"><a href="/index/#axes">Research axes</a></p><p class="kind">[RESEARCH AXIS]</p><h1>{e(a["name"])}</h1>'
+            f'<div class="text"><p>{e(a["text"])}</p></div>{gap}'
+            f'<h2>At the core <span class="k">({len(a["core"])})</span></h2><ul class="cols">' + "".join(li(by[i]) for i in a["core"]) + "</ul>"
+            f'<h2>Connected <span class="k">({len(rel)})</span></h2>' + "".join(groups) +
+            f'<h2>Other axes</h2><p>{others}</p>'
+            '<p class="draft">The axes are a lens across the map, not a new division of it. They were drawn from what is already here, as a draft for Saron\'s review.</p>')
+    ld = {"@context": "https://schema.org", "@type": "CollectionPage", "name": a["name"] + " · research axis of CreativeEngagers",
+          "url": f"{SITE}/axis/{a['slug']}/", "description": a["text"], "author": FOUNDER,
+          "hasPart": [{"@type": "DefinedTerm", "@id": f"{SITE}/n/{i}/", "name": by[i]["title"]} for i in a["core"]]}
+    return page(f'{a["name"]} · CreativeEngagers', a["text"][:158], f"/axis/{a['slug']}/", body, ld, "website")
 
 
 def about_page():
@@ -273,8 +326,9 @@ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;pa
 """
 
 
-def sitemap(N):
+def sitemap(N, axes=()):
     urls = [(SITE + "/", "1.0"), (SITE + "/index/", "0.9"), (SITE + "/about/", "0.9")]
+    urls += [(f"{SITE}/axis/{a}/", "0.8") for a in axes]
     urls += [(f"{SITE}/n/{n['id']}/", "0.7" if n["type"] in ("idea", "circle", "question") else "0.5") for n in N]
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
             "".join(f"  <url><loc>{e(u)}</loc><lastmod>{TODAY}</lastmod><priority>{p}</priority></url>\n" for u, p in urls) +
@@ -312,10 +366,13 @@ def main():
         write(f"n/{n['id']}/index.html", node_page(n, by, kids, cross))
     write("index/index.html", index_page(N, by, kids))
     write("about/index.html", about_page())
+    AX = load_axes(by)
+    for a in AX:
+        write(f"axis/{a['slug']}/index.html", axis_page(a, N, by, kids, cross))
     write("pages.css", CSS)
-    write("sitemap.xml", sitemap(N))
+    write("sitemap.xml", sitemap(N, [a["slug"] for a in AX]))
     write("robots.txt", ROBOTS)
-    print(f"{len(N)} place pages, index, about, sitemap ({len(N)+3} urls), robots.txt")
+    print(f"{len(N)} place pages, {len(AX)} axis pages, index, about, sitemap ({len(N)+3+len(AX)} urls), robots.txt")
 
 
 if __name__ == "__main__":
