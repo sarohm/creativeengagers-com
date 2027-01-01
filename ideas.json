@@ -6074,16 +6074,18 @@
    "by": "Saron Paz",
    "year": "2026",
    "place": "LinkedIn",
-   "url": "https://www.linkedin.com/in/saron-paz-1246b012/recent-activity/shares/",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7483150908147675137/",
    "text": "mondayMakers as a live lab inside a company that is both product team and test subject; failure as the model; psychological safety.",
    "links": [
     "live-lab",
-    "failure-is-the-model"
+    "failure-is-the-model",
+    "live-lab-adapts"
    ],
    "rel": {
     "live-lab": "example",
     "failure-is-the-model": "example"
-   }
+   },
+   "date": "2026-07-15"
   },
   {
    "id": "p-li-fired-twice",
@@ -6093,7 +6095,7 @@
    "by": "Saron Paz",
    "year": "2026",
    "place": "LinkedIn",
-   "url": "https://www.linkedin.com/in/saron-paz-1246b012/recent-activity/shares/",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7480901861512839170/",
    "text": "Opening of a series on why every company needs a maker studio: a need to change the variable turned into a job.",
    "links": [
     "change-the-variable",
@@ -6102,7 +6104,8 @@
    "rel": {
     "change-the-variable": "example",
     "w-mondaymakers": "echo"
-   }
+   },
+   "date": "2026-07-09"
   },
   {
    "id": "p-li-kids-ai-1",
@@ -6112,14 +6115,16 @@
    "by": "Saron Paz",
    "year": "2026",
    "place": "LinkedIn",
-   "url": "https://www.linkedin.com/in/saron-paz-1246b012/recent-activity/shares/",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7442609470343507968/",
    "text": "Senses and the body as the human edge after AI.",
    "links": [
-    "senses-as-advantage"
+    "senses-as-advantage",
+    "only-consumers-in-digital"
    ],
    "rel": {
     "senses-as-advantage": "example"
-   }
+   },
+   "date": "2026-03-25"
   },
   {
    "id": "p-li-kids-ai-2",
@@ -6129,14 +6134,15 @@
    "by": "Saron Paz",
    "year": "2026",
    "place": "LinkedIn",
-   "url": "https://www.linkedin.com/in/saron-paz-1246b012/recent-activity/shares/",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7444428236492537856/",
    "text": "Many skills, combined, instead of one mastered.",
    "links": [
     "jack-of-all-trades"
    ],
    "rel": {
     "jack-of-all-trades": "example"
-   }
+   },
+   "date": "2026-03-30"
   },
   {
    "id": "p-li-kids-ai-3",
@@ -6146,14 +6152,15 @@
    "by": "Saron Paz",
    "year": "2026",
    "place": "LinkedIn",
-   "url": "https://www.linkedin.com/in/saron-paz-1246b012/recent-activity/shares/",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7450161635559768064/",
    "text": "Self-learning and know-how by doing; mentor and apprentice.",
    "links": [
     "learning-by-doing"
    ],
    "rel": {
     "learning-by-doing": "example"
-   }
+   },
+   "date": "2026-04-15"
   },
   {
    "id": "p-li-kids-ai-4",
@@ -6163,14 +6170,15 @@
    "by": "Saron Paz",
    "year": "2026",
    "place": "LinkedIn",
-   "url": "https://www.linkedin.com/in/saron-paz-1246b012/recent-activity/shares/",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7467568218992193537/",
    "text": "Running projects builds the judgment to lead an AI-augmented crew.",
    "links": [
     "projects-build-judgment"
    ],
    "rel": {
     "projects-build-judgment": "example"
-   }
+   },
+   "date": "2026-06-02"
   },
   {
    "id": "p-li-kids-ai-5",
@@ -6180,7 +6188,7 @@
    "by": "Saron Paz",
    "year": "2026",
    "place": "LinkedIn",
-   "url": "https://www.linkedin.com/in/saron-paz-1246b012/recent-activity/shares/",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7470818379260583937/",
    "text": "Innovation between the physical and the digital; the makers community.",
    "links": [
     "physi-digi-liminal",
@@ -6189,7 +6197,8 @@
    "rel": {
     "physi-digi-liminal": "example",
     "makers-time-to-shine": "example"
-   }
+   },
+   "date": "2026-06-11"
   },
   {
    "id": "p-li-lifelong-learning",
@@ -6197,16 +6206,17 @@
    "type": "note",
    "parent": "posts",
    "by": "Saron Paz",
-   "year": "2026",
+   "year": "2025",
    "place": "LinkedIn",
-   "url": "https://www.linkedin.com/in/saron-paz-1246b012/recent-activity/shares/",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7409920382473809920/",
    "text": "IoT health and wellness devices as storytellers.",
    "links": [
     "devices-tell-stories"
    ],
    "rel": {
     "devices-tell-stories": "example"
-   }
+   },
+   "date": "2025-12-25"
   },
   {
    "id": "p-li-human-recentered",
@@ -6216,16 +6226,19 @@
    "by": "Saron Paz",
    "year": "2025",
    "place": "LinkedIn",
-   "url": "https://www.linkedin.com/in/saron-paz-1246b012/recent-activity/shares/",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7402361101981589504/",
    "text": "Robots as mirrors: DoppelGänger, animatronics workshops, the BackOffice robot.",
    "links": [
     "robots-as-mirrors",
-    "humanrecentered"
+    "humanrecentered",
+    "q-where-is-identity",
+    "robot-human-cohabitation"
    ],
    "rel": {
     "robots-as-mirrors": "example",
     "humanrecentered": "example"
-   }
+   },
+   "date": "2025-12-04"
   },
   {
    "id": "p-li-feedback-loops",
@@ -6235,16 +6248,19 @@
    "by": "Saron Paz",
    "year": "2025",
    "place": "LinkedIn",
-   "url": "https://www.linkedin.com/in/saron-paz-1246b012/recent-activity/shares/",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7399718681083084800/",
    "text": "Qualified Self: measuring meetings, and a focus timer as a social device.",
    "links": [
     "qualified-not-quantified",
-    "qualifiedself"
+    "qualifiedself",
+    "q-good-meeting",
+    "cheap-data-costly-meaning"
    ],
    "rel": {
     "qualified-not-quantified": "example",
     "qualifiedself": "example"
-   }
+   },
+   "date": "2025-11-27"
   },
   {
    "id": "p-li-give-take",
@@ -6254,14 +6270,15 @@
    "by": "Saron Paz",
    "year": "2025",
    "place": "LinkedIn",
-   "url": "https://www.linkedin.com/in/saron-paz-1246b012/recent-activity/shares/",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7397304549570420736/",
    "text": "PhysiDigi goes both ways: ActionPainter, sliders, SpacedOut.",
    "links": [
     "physi-digi-liminal"
    ],
    "rel": {
     "physi-digi-liminal": "example"
-   }
+   },
+   "date": "2025-11-20"
   },
   {
    "id": "p-li-ai-buddy",
@@ -6271,14 +6288,16 @@
    "by": "Saron Paz",
    "year": "2025",
    "place": "LinkedIn",
-   "url": "https://www.linkedin.com/in/saron-paz-1246b012/recent-activity/shares/",
+   "url": "https://www.linkedin.com/feed/update/urn:li:activity:7394769001043779585/",
    "text": "Everyone becomes a manager of AI agents; the era of entities.",
    "links": [
-    "everyone-a-ceo"
+    "everyone-a-ceo",
+    "era-of-entities"
    ],
    "rel": {
     "everyone-a-ceo": "example"
-   }
+   },
+   "date": "2025-11-13"
   },
   {
    "id": "p-fb-undoing-work",
@@ -7319,6 +7338,317 @@
     "the-encounter-itself": "echo",
     "relation-as-unit": "echo",
     "q-new-kind-of-relationship": "asks"
+   }
+  },
+  {
+   "id": "p-fb-not-you-1",
+   "title": "It's not you, it's AI #1: Who draws whom (Facebook, Hebrew)",
+   "type": "note",
+   "parent": "posts",
+   "by": "Saron Paz",
+   "date": "2026-12-29",
+   "year": "2026",
+   "place": "Facebook",
+   "url": "https://www.facebook.com/saron.paz/posts/pfbid0LRdp7DGL2V122dkhBtWmTiZA6sEVr9q4vCFQQmBULBA6GpHjQcui5sjZLxxTFXy9l",
+   "draft": true,
+   "text": "Opens the Hebrew series \"It's not you, it's AI: on relationships between him/her and AI\". Bialik's seesaw poem asks who is up and who is down; what if the seesaw itself is the \"you\"? In English AI can stay \"it\", a tool. Hebrew has no \"it\": you must choose he or she, and you are in a relationship. One October evening drawing with AI in Two Hands: fourteen versions, and somewhere in the middle Saron changed too, from giving instructions to negotiating. Alongside it, the English podcast It's Not You, It's AI.",
+   "links": [
+    "no-it-in-hebrew",
+    "both-sides-rebuilt",
+    "q-build-with-not-quite-someone",
+    "w-two-hands",
+    "w-its-not-you-its-ai",
+    "bialik-nad-ned"
+   ],
+   "rel": {
+    "no-it-in-hebrew": "leads",
+    "both-sides-rebuilt": "leads",
+    "q-build-with-not-quite-someone": "asks",
+    "w-two-hands": "shown-in",
+    "w-its-not-you-its-ai": "echo",
+    "bialik-nad-ned": "draws-on"
+   }
+  },
+  {
+   "id": "no-it-in-hebrew",
+   "title": "There is no \"it\" in Hebrew",
+   "type": "idea",
+   "kind": "concept",
+   "parent": "entities",
+   "draft": true,
+   "text": "Language decides the relation before we do. In English an AI can stay \"it\" and be thought of as a tool. Hebrew has no neutral \"it\": you have to call it he or she, and the moment you choose, you are in a relationship. Grammar as the first step from tool to entity.",
+   "links": [
+    "p-fb-not-you-1",
+    "entities-not-tools",
+    "computer-to-entity",
+    "bialik-language-closing-and-disclosing"
+   ],
+   "rel": {
+    "p-fb-not-you-1": "from",
+    "entities-not-tools": "echo",
+    "computer-to-entity": "example",
+    "bialik-language-closing-and-disclosing": "draws-on"
+   }
+  },
+  {
+   "id": "both-sides-rebuilt",
+   "title": "In making together, both sides are rebuilt",
+   "type": "idea",
+   "kind": "hypothesis",
+   "parent": "entities-relations-making",
+   "draft": true,
+   "text": "Hypothesis from a Two Hands evening: after each round Saron told the AI what bothered them, and it was rebuilt, fourteen versions in one evening. But the human side changed too, from instructions to negotiation (\"OK, let's go with the fish\"). If this holds, co-creation with an entity is a relation that changes both partners, not a tool that changes only its output.",
+   "links": [
+    "p-fb-not-you-1",
+    "w-two-hands",
+    "x-creation-without-ownership",
+    "relation-as-unit",
+    "state-of-encounter",
+    "mutual-recognition"
+   ],
+   "rel": {
+    "p-fb-not-you-1": "from",
+    "w-two-hands": "shown-in",
+    "x-creation-without-ownership": "echo",
+    "relation-as-unit": "example",
+    "state-of-encounter": "echo",
+    "mutual-recognition": "draws-on"
+   }
+  },
+  {
+   "id": "q-build-with-not-quite-someone",
+   "title": "What is it to build together with someone who is not quite someone?",
+   "type": "question",
+   "kind": "question",
+   "parent": "open-questions",
+   "draft": true,
+   "text": "The question the series starts from, with no answer yet: what does it mean to make something together with a partner that is not quite a person and not quite a thing?",
+   "links": [
+    "p-fb-not-you-1",
+    "q-new-kind-of-relationship",
+    "entities"
+   ],
+   "rel": {
+    "p-fb-not-you-1": "from",
+    "q-new-kind-of-relationship": "echo",
+    "entities": "asks"
+   }
+  },
+  {
+   "id": "w-two-hands",
+   "title": "Two Hands",
+   "type": "work",
+   "parent": "works",
+   "by": "Saron Paz",
+   "year": "2026",
+   "draft": true,
+   "text": "A platform for creative partnership that Saron built: my line, its line, one drawing. The human draws a line on top and writes what they see and where they pull; the AI does the same below. After each session the AI is rebuilt from the human's feedback.",
+   "links": [
+    "both-sides-rebuilt",
+    "x-creation-without-ownership",
+    "p-fb-not-you-1"
+   ],
+   "rel": {
+    "both-sides-rebuilt": "example",
+    "x-creation-without-ownership": "example"
+   }
+  },
+  {
+   "id": "w-its-not-you-its-ai",
+   "title": "It's Not You, It's AI (podcast)",
+   "type": "work",
+   "parent": "works",
+   "by": "Saron Paz",
+   "year": "2026",
+   "draft": true,
+   "url": "https://podcasts.apple.com/podcast/its-not-you-its-ai/id6852420551",
+   "text": "An English podcast of edited reconstructions of Saron's real conversations with AI. It runs alongside the Hebrew series on relationships between people and AI.",
+   "links": [
+    "w-a-mind-of-its-own",
+    "the-encounter-itself",
+    "entities",
+    "p-fb-not-you-1"
+   ],
+   "rel": {
+    "the-encounter-itself": "example",
+    "entities": "example"
+   }
+  },
+  {
+   "id": "w-a-mind-of-its-own",
+   "title": "A Mind of Its Own (podcast episode 1)",
+   "type": "work",
+   "parent": "w-its-not-you-its-ai",
+   "by": "Saron Paz",
+   "year": "2026",
+   "draft": true,
+   "url": "https://open.spotify.com/episode/6Mok0hts38dDTpvZGJ90vO",
+   "text": "The first episode of It's Not You, It's AI.",
+   "links": [
+    "entities-not-tools"
+   ],
+   "rel": {
+    "entities-not-tools": "example"
+   }
+  },
+  {
+   "id": "bialik-nad-ned",
+   "title": "Bialik: Nad Ned (the seesaw poem)",
+   "type": "source",
+   "kind": "source",
+   "parent": "known",
+   "by": "Hayim Nahman Bialik",
+   "draft": true,
+   "text": "A children's poem about two children on a seesaw: up, down, who is up and who is down, only me and you. Read here as a question about a partner in play: what if the seesaw itself is the \"you\"?",
+   "links": [
+    "p-fb-not-you-1",
+    "play-game"
+   ],
+   "rel": {
+    "play-game": "echo"
+   }
+  },
+  {
+   "id": "q-good-meeting",
+   "title": "What qualifies as a good meeting?",
+   "type": "question",
+   "kind": "question",
+   "parent": "open-questions",
+   "draft": true,
+   "text": "From a mondayMakers experiment: which measurable variables in a meeting (time spoken, interruptions, mood over time, dialog changes) can be compared with what the people in it say they felt? Turning the data into a story people recognise as their own turned out to be the hard part.",
+   "links": [
+    "p-li-feedback-loops",
+    "qualified-not-quantified",
+    "measuring-relationships"
+   ],
+   "rel": {
+    "p-li-feedback-loops": "from",
+    "qualified-not-quantified": "asks",
+    "measuring-relationships": "echo"
+   }
+  },
+  {
+   "id": "cheap-data-costly-meaning",
+   "title": "Data is cheap, meaning is not",
+   "type": "idea",
+   "kind": "tension",
+   "parent": "qualifiedself",
+   "draft": true,
+   "text": "A tension: sensors in every appliance make data easy to collect and pile up, but we rarely ask what human value it holds or what it lets us understand about ourselves. Qualified Self asks to re-evaluate data: its sources, its process and its conclusions.",
+   "links": [
+    "p-li-feedback-loops",
+    "qualified-not-quantified",
+    "frayed-measures"
+   ],
+   "rel": {
+    "p-li-feedback-loops": "from",
+    "qualified-not-quantified": "leads",
+    "frayed-measures": "echo"
+   }
+  },
+  {
+   "id": "q-where-is-identity",
+   "title": "Where is our identity stored?",
+   "type": "question",
+   "kind": "question",
+   "parent": "open-questions",
+   "draft": true,
+   "text": "Robotic entities may help us re-encounter our humanity and open a public debate: what makes us human, where is our identity stored, and what is the core of our awareness of self?",
+   "links": [
+    "p-li-human-recentered",
+    "robots-as-mirrors",
+    "self-awareness",
+    "humanrecentered"
+   ],
+   "rel": {
+    "p-li-human-recentered": "from",
+    "robots-as-mirrors": "asks",
+    "self-awareness": "asks",
+    "humanrecentered": "echo"
+   }
+  },
+  {
+   "id": "robot-human-cohabitation",
+   "title": "Robot-human cohabitation at work",
+   "type": "idea",
+   "kind": "direction",
+   "parent": "entities-relations-making",
+   "draft": true,
+   "text": "A research direction still open at mondayMakers: what practical (still few) and social (many) roles can a robot take in the workplace, and how do people and robots live side by side there?",
+   "links": [
+    "p-li-human-recentered",
+    "w-backoffice",
+    "q-new-employee",
+    "w-mondaymakers"
+   ],
+   "rel": {
+    "p-li-human-recentered": "from",
+    "w-backoffice": "shown-in",
+    "q-new-employee": "asks",
+    "w-mondaymakers": "echo"
+   }
+  },
+  {
+   "id": "era-of-entities",
+   "title": "The era of entities",
+   "type": "idea",
+   "kind": "hypothesis",
+   "parent": "entities",
+   "draft": true,
+   "text": "Hypothesis: after a middle stage of connecting objects to the internet, and with robotics moving fast, we are entering an era of entities. We will no longer pride ourselves on mastering tools, but will have to manage two-way, complex relationships with AI and robotic counterparts, and that needs new human-machine relationship skills.",
+   "links": [
+    "p-li-ai-buddy",
+    "computer-to-entity",
+    "entities-not-tools",
+    "everyone-a-ceo"
+   ],
+   "rel": {
+    "p-li-ai-buddy": "from",
+    "computer-to-entity": "echo",
+    "entities-not-tools": "leads",
+    "everyone-a-ceo": "leads"
+   }
+  },
+  {
+   "id": "only-consumers-in-digital",
+   "title": "In the digital realm we can only be consumers",
+   "type": "idea",
+   "kind": "tension",
+   "parent": "posts",
+   "draft": true,
+   "text": "A tension with screen time as 'digital literacy': soon AI will outdo us in every part of the digital realm, like meeting a fish in the water with goggles and a snorkel. Our advantage is in the physical: the senses, processing them, and acting with voice and touch.",
+   "links": [
+    "p-li-kids-ai-1",
+    "senses-as-advantage",
+    "q-fish-snorkel",
+    "moravec-paradox"
+   ],
+   "rel": {
+    "p-li-kids-ai-1": "from",
+    "senses-as-advantage": "opposite",
+    "q-fish-snorkel": "echo",
+    "moravec-paradox": "draws-on"
+   }
+  },
+  {
+   "id": "live-lab-adapts",
+   "title": "A live lab trains people to adapt",
+   "type": "idea",
+   "kind": "hypothesis",
+   "parent": "posts",
+   "draft": true,
+   "text": "Hypothesis: people who work inside a live lab, used to things changing and to testing, iterating and letting go, meet AI disruption without scrambling. They have been adapting the whole time.",
+   "links": [
+    "p-li-live-lab",
+    "live-lab",
+    "failure-is-the-model",
+    "psychological-safety"
+   ],
+   "rel": {
+    "p-li-live-lab": "from",
+    "live-lab": "leads",
+    "failure-is-the-model": "echo",
+    "psychological-safety": "draws-on"
    }
   }
  ]

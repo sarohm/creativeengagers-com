@@ -26,6 +26,8 @@ GROUPS = [("idea", "Concepts"), ("circle", "Research circles"), ("question", "Op
 REL = {"leads": ("leads to", "comes from"), "opposite": ("in tension with", "in tension with"),
        "example": ("an example of", "shown in"), "draws-on": ("draws on", "feeds"),
        "part-of": ("part of", "includes"), "asks": ("asks about", "asked by"), "echo": ("echoes", "echoes")}
+KINDS = {"concept": "Concept", "question": "Open question", "hypothesis": "Hypothesis", "tension": "Tension",
+         "direction": "Research direction", "source": "Source"}
 INV = {"from": "leads", "shown-in": "example", "feeds": "draws-on", "includes": "part-of", "asked-by": "asks"}
 
 e = lambda s: html.escape(str(s or ""), quote=True)
@@ -131,7 +133,7 @@ def node_ld(n, by):
     else:
         d = {**base, "@type": "Article", "headline": n["title"][:110], "author": FOUNDER,
              "publisher": {"@type": "Organization", "name": "CreativeEngagers", "url": SITE}, "mainEntityOfPage": url}
-        if n.get("year"): d["datePublished"] = str(n["year"])
+        if n.get("date") or n.get("year"): d["datePublished"] = str(n.get("date") or n["year"])
         if safe_url(n.get("url")): d["isBasedOn"] = n["url"]
     d["isPartOf"] = {"@type": "WebSite", "name": "CreativeEngagers", "url": SITE}
     return d
@@ -146,11 +148,12 @@ def node_page(n, by, kids, cross):
     trail = " / ".join(f'<a href="/n/{e(c["id"])}/">{e(c["title"])}</a>' for c in crumbs)
     meta = []
     if n.get("by"): meta.append(f"By {e(n['by'])}")
-    if n.get("year"): meta.append(e(n["year"]))
+    if n.get("date"): meta.append(e(n["date"]))
+    elif n.get("year"): meta.append(e(n["year"]))
     if n.get("place"): meta.append(e(n["place"]))
     src = safe_url(n.get("url"))
     body = [f'<p class="trail">{trail}</p>' if trail else "",
-            f'<p class="kind">[{e(TYPES.get(n["type"], n["type"]).upper())}]</p>',
+            f'<p class="kind">[{e(TYPES.get(n["type"], n["type"]).upper())}{" · " + e(KINDS.get(n["kind"], n["kind"]).upper()) if n.get("kind") and KINDS.get(n["kind"], n["kind"]).lower() != TYPES.get(n["type"], "").lower() else ""}]</p>',
             f'<h1>{e(n["title"])}</h1>']
     if meta: body.append(f'<p class="meta">{" · ".join(meta)}</p>')
     if n.get("img"):
@@ -187,6 +190,13 @@ def index_page(N, by, kids):
                       (f' <span class="k">{e(n.get("by"))}</span>' if n.get("by") and t in ("source", "work") else "") + "</li>"
                       for n in items)
         blocks.append(f'<section id="{t}"><h2>{label} <span class="k">({len(items)})</span></h2><ul class="cols">{lis}</ul></section>')
+    kinds = []
+    for k, label in [("hypothesis", "Hypotheses"), ("tension", "Tensions and disputes"), ("direction", "Research directions")]:
+        items = sorted([n for n in N if n.get("kind") == k], key=lambda n: n["title"].lower())
+        if items:
+            kinds.append(f'<h3>{label} <span class="k">({len(items)})</span></h3><ul>' + "".join(f'<li><a href="/n/{e(n["id"])}/">{e(n["title"])}</a></li>' for n in items) + "</ul>")
+    if kinds:
+        blocks.append('<section id="kinds"><h2>Kinds of knowledge</h2><p>What Saron\'s posts and notes hold, pulled out as hypotheses, tensions and directions. Each links back to the post it came from.</p>' + "".join(kinds) + "</section>")
     branches = [by[k] for k in kids.get("creativeengagers", [])]
     def tree(i, dep=0):
         ch = [by[k] for k in kids.get(i, []) if by[k]["type"] in ("idea", "circle", "question")]
@@ -196,7 +206,7 @@ def index_page(N, by, kids):
     body = (f'<p class="kind">[INDEX]</p><h1>Everything on the map</h1>'
             f'<p class="lead">All {total} places of the CreativeEngagers map as plain text: concepts, open questions, people, sources, works, quotes and notes. '
             f'Each one has its own page, and each page opens the same place in the interactive <a href="/">map</a>.</p>'
-            f'<p class="jump">{nav} <a href="#branches">Branches</a></p>' + "".join(blocks) +
+            f'<p class="jump">{nav} <a href="#kinds">Kinds of knowledge</a> <a href="#branches">Branches</a></p>' + "".join(blocks) +
             f'<section id="branches"><h2>Branches</h2>{br}</section>')
     terms = [n for n in N if n["type"] in ("idea", "circle", "question")]
     ld = {"@context": "https://schema.org", "@type": "DefinedTermSet", "@id": TERMSET_ID,
@@ -244,6 +254,7 @@ header nav{display:flex;gap:16px;margin-inline-start:auto}
 main{max-width:860px;margin:0 auto;padding:28px max(16px,4vw) 48px}
 h1{font-size:clamp(34px,5vw,52px);line-height:1.05;margin:4px 0 12px;font-weight:400}
 h2{font-size:28px;font-weight:400;margin:32px 0 8px;border-bottom:1px solid var(--line)}
+h3{font-size:24px;font-weight:400;margin:20px 0 4px}
 .kind,.meta,.trail,.k,.rel,.draft,.src{color:var(--mute)}
 .trail{font-size:18px;margin:0}.kind{margin:12px 0 0}
 .text p,.lead{max-width:68ch}
