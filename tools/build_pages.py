@@ -101,7 +101,7 @@ def page(title, description, path, body, jsonld=None, og_type="article"):
 <body>
 <a class="skip" href="#content">Skip to content</a>
 <header><a class="home" href="/">CreativeEngagers</a>
-<nav aria-label="Site"><a href="/">The map</a><a href="/index/">Index</a><a href="/index/#axes">Axes</a><a href="/about/">About</a></nav></header>
+<nav aria-label="Site"><a href="/">The map</a><a href="/index/">Index</a><a href="/index/#axes">Axes</a><a href="/notebook/">Notebook</a><a href="/about/">About</a></nav></header>
 <main id="content">
 {body}
 </main>
@@ -157,6 +157,8 @@ def node_page(n, by, kids, cross):
             f'<p class="kind">[{e(TYPES.get(n["type"], n["type"]).upper())}{" · " + e(KINDS.get(n["kind"], n["kind"]).upper()) if n.get("kind") and KINDS.get(n["kind"], n["kind"]).lower() != TYPES.get(n["type"], "").lower() else ""}]</p>',
             f'<h1>{e(n["title"])}</h1>']
     if meta: body.append(f'<p class="meta">{" · ".join(meta)}</p>')
+    if n["type"] not in ("root", "note"):
+        k = status_of(n); body.append(f'<p class="meta"><a class="st st-{k}" href="/notebook/">{e(STATUS[k][0])}</a></p>')
     if n.get("img"):
         body.append(f'<img class="pic" src="/{e(n["img"].lstrip("/"))}" alt="{e(n["title"])}" loading="lazy">')
     body.append(f'<div class="text">{para(n.get("text"))}</div>' if n.get("text") else "")
@@ -323,11 +325,69 @@ ul{padding-inline-start:1.2em}li{margin:3px 0}
 .open{margin-top:32px}
 footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;padding:16px max(16px,4vw);border-top:2px solid var(--ink);color:var(--mute);font-size:19px}
 @media(max-width:600px){body{font-size:19px}.near .rel{display:block;min-width:0}}
+.st{display:inline-block;border:1px solid var(--line);padding:0 .45em;text-decoration:none;font-size:.95em}.st-known{color:var(--ink);border-style:solid}.st-reading{color:var(--ink);border-style:dashed}.st-guess{color:var(--mute);border-style:dotted}
+.legend{list-style:none;padding:0}.legend li{margin:.3em 0}.entry{border-top:1px dashed var(--line);margin-top:2em;padding-top:1em}.entry h3{margin:.8em 0 .2em}
 """
 
 
+STATUS = {"known": ("Established", "published sources, people, quotes and works that exist in the world"),
+          "reading": ("Interpretation", "Saron's own concepts and readings of those sources"),
+          "guess": ("Hypothesis", "open questions, hypotheses and tensions still being tested")}
+
+
+def status_of(n):
+    if n.get("kind") in ("hypothesis", "question", "tension") or n["type"] == "question": return "guess"
+    if n["type"] in ("source", "person", "quote", "work"): return "known"
+    return "reading"
+
+
+def load_notebook(N, by):
+    entries = []
+    try:
+        with open(os.path.join(ROOT, "notebook.json"), encoding="utf-8") as f:
+            for x in json.load(f):
+                entries.append({**x, "nodes": [i for i in x.get("nodes", []) if i in by]})
+    except FileNotFoundError:
+        pass
+    for p in N:  # every dated post is an entry: what it opened
+        if p["type"] != "note" or not p.get("date"): continue
+        out = [i for i in (p.get("links") or []) if i in by]
+        out += [n["id"] for n in N if (n.get("rel") or {}).get(p["id"]) == "from" and n["id"] not in out]
+        entries.append({"date": p["date"], "title": re.sub(r"\s*\((LinkedIn|Facebook)[^)]*\)\s*$", "", p["title"]),
+                        "text": desc(p, 420), "post": p["id"], "nodes": out})
+    return sorted(entries, key=lambda x: x["date"], reverse=True)
+
+
+def notebook_page(N, by):
+    E = load_notebook(N, by)
+    legend = "".join(f'<li><span class="st st-{k}">{e(l)}</span> {e(d)}</li>' for k, (l, d) in STATUS.items())
+    arts = []
+    for x in E:
+        groups = ""
+        for k, (label, _) in STATUS.items():
+            items = [by[i] for i in x["nodes"] if status_of(by[i]) == k]
+            if items:
+                groups += f'<h3><span class="st st-{k}">{e(label)}</span></h3><ul>' + "".join(
+                    f'<li><a href="/n/{e(n["id"])}/">{e(n["title"])}</a></li>' for n in items) + "</ul>"
+        src = ""
+        if x.get("post"):
+            p = by[x["post"]]; u = safe_url(p.get("url"))
+            src = f'<p class="meta"><a href="/n/{e(p["id"])}/">The post in the map</a>' + (f' · <a href="{e(u)}" rel="noopener">original</a>' if u else "") + "</p>"
+        dr = '<p class="draft">Draft text by Claude, for Saron to review.</p>' if x.get("draft") else ""
+        arts.append(f'<article class="entry" id="e-{e(x["date"])}"><p class="kind"><time datetime="{e(x["date"])}">{e(x["date"])}</time></p>'
+                    f'<h2>{e(x["title"])}</h2>{para(x.get("text"))}{src}{groups}{dr}</article>')
+    body = (f'<p class="kind">Research notebook</p><h1>How the ideas move</h1>'
+            f'<p>A dated log of where Saron\'s thinking shifted: each post, drop or reading, and what it opened on the map. '
+            f'Every place it touches is marked by what kind of knowledge it is:</p><ul class="legend">{legend}</ul>' + "".join(arts))
+    ld = {"@context": "https://schema.org", "@type": "Blog", "name": "CreativeEngagers research notebook",
+          "url": SITE + "/notebook/", "author": {"@type": "Person", "name": "Saron Paz", "url": "https://saronpaz.com"},
+          "blogPost": [{"@type": "BlogPosting", "headline": x["title"], "datePublished": x["date"],
+                        "url": f'{SITE}/notebook/#e-{x["date"]}'} for x in E[:30]]}
+    return page("Research notebook · CreativeEngagers", "A dated log of how Saron Paz's research ideas develop, separating established knowledge, interpretation and hypothesis.", "/notebook/", body, ld, "website")
+
+
 def sitemap(N, axes=()):
-    urls = [(SITE + "/", "1.0"), (SITE + "/index/", "0.9"), (SITE + "/about/", "0.9")]
+    urls = [(SITE + "/", "1.0"), (SITE + "/index/", "0.9"), (SITE + "/about/", "0.9"), (SITE + "/notebook/", "0.9")]
     urls += [(f"{SITE}/axis/{a}/", "0.8") for a in axes]
     urls += [(f"{SITE}/n/{n['id']}/", "0.7" if n["type"] in ("idea", "circle", "question") else "0.5") for n in N]
     return ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
@@ -369,6 +429,7 @@ def main():
     AX = load_axes(by)
     for a in AX:
         write(f"axis/{a['slug']}/index.html", axis_page(a, N, by, kids, cross))
+    write("notebook/index.html", notebook_page(N, by))
     write("pages.css", CSS)
     write("sitemap.xml", sitemap(N, [a["slug"] for a in AX]))
     write("robots.txt", ROBOTS)
