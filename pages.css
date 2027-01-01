@@ -10,6 +10,7 @@ header nav{display:flex;gap:16px;margin-inline-start:auto}
 main{max-width:860px;margin:0 auto;padding:28px max(16px,4vw) 48px}
 h1{font-size:clamp(34px,5vw,52px);line-height:1.05;margin:4px 0 12px;font-weight:400}
 h2{font-size:28px;font-weight:400;margin:32px 0 8px;border-bottom:1px solid var(--line)}
+h3{font-size:24px;font-weight:400;margin:20px 0 4px}
 .kind,.meta,.trail,.k,.rel,.draft,.src{color:var(--mute)}
 .trail{font-size:18px;margin:0}.kind{margin:12px 0 0}
 .text p,.lead{max-width:68ch}
